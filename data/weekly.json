@@ -1,5 +1,5 @@
 {
-  "week_of": "2026-11-23",
+  "week_of": "2026-11-30",
   "poems": [
     {
       "title": "Ser Poeta",
@@ -252,23 +252,15 @@
     }
   ],
   "radar": {
-    "updated": "segunda, 23 nov",
+    "updated": "domingo, 29 nov",
     "urgent": [],
     "items": [
-      {
-        "id": "r-vbc",
-        "kind": "Estágio de verão",
-        "title": "Vienna BioCenter Summer School 2027",
-        "status": "Fecha a 11 jan",
-        "detail": "Estágio pago (~820 €/mês) em laboratórios de Viena, de julho a agosto, para estudantes de ciências da vida de todo o mundo. Exige 2 anos completos até 30 de junho de 2027 — confirma com eles se o teu 2.º ano conta.",
-        "url": "https://training.vbc.ac.at/summer-school/"
-      },
       {
         "id": "r-amgen-cambridge",
         "kind": "Estágio de verão",
         "title": "Amgen Scholars Europe — Universidade de Cambridge",
         "status": "Fecha a 1 fev",
-        "detail": "Programa de investigação pago de 5 jul a 4 set de 2027. A página aceita estudantes de medicina que ainda não terminaram o 4.º ano.",
+        "detail": "Programa de investigação pago de 5 jul a 27 ago de 2027 (mais simpósio europeu de 1 a 4 set). Para estudantes de licenciatura numa universidade europeia do Processo de Bolonha; a página de elegibilidade aceitava estudantes de medicina antes de terminarem o 4.º ano.",
         "url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/eligibility"
       },
       {
@@ -276,7 +268,7 @@
         "kind": "Estágio de verão",
         "title": "Amgen Scholars Europe — ETH Zurique, Instituto Pasteur, Karolinska, LMU Munique",
         "status": "Fecha a 1 fev",
-        "detail": "Os mesmos estágios de verão pagos noutras quatro instituições, para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma com cada uma.",
+        "detail": "Os mesmos estágios de verão pagos na ETH Zurique, Instituto Pasteur, Karolinska e LMU Munique (julho a início de setembro de 2027), para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma no site de cada instituição.",
         "url": "https://amgenscholars.com/europe-programme"
       },
       {
@@ -308,7 +300,7 @@
         "kind": "Congresso",
         "title": "iMed Conference — Lisboa",
         "status": "Edição 2027 por anunciar",
-        "detail": "Congresso da associação de estudantes da NOVA Medical School, com a competição de projetos de investigação Innovate (em 2026 fechou a 4 de maio).",
+        "detail": "Congresso da associação de estudantes da NOVA Medical School, com competição de projetos de investigação. As datas da próxima edição ainda não estão publicadas.",
         "url": "https://www.nms.unl.pt/en-us/faculty/news-and-events/events/detalhe/eventid/17998"
       },
       {
