@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated_at": "2026-11-29T06:18:43+00:00",
+ "updated_at": "2026-11-29T19:15:31+00:00",
  "items": [
   {
    "id": "n-20261129-espanha",
@@ -105,6 +105,36 @@
     {
      "name": "Lusa",
      "url": "https://www.lusa.pt/national/article/2026-11-28/48208503/governo-vai-classificar-litoral-de-salir-e-serra-do-bouro-como-monumento-natural"
+    }
+   ]
+  },
+  {
+   "id": "n-20261129-eisenkot",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Netanyahu e Eisenkot reúnem-se, mas sem acordo para um governo de unidade",
+   "summary": "O encontro desta manhã em Telavive terminou sem entendimento anunciado sobre a proposta de rotação na chefia do Governo israelita.",
+   "body": "Segundo um comunicado conjunto, a reunião, na sede militar em Telavive, começou com um briefing de segurança e passou depois à formação de um governo de unidade nacional, numa conversa que as duas partes descreveram como profissional. Não foi anunciado qualquer acordo nem nova data para negociar. Entre os pontos de divergência estão quem governa primeiro e quando se faz a troca, a presença de Itamar Ben-Gvir, que o partido de Eisenkot recusa, e o serviço militar obrigatório para os ultraortodoxos.",
+   "context": "Nenhum bloco chegou aos 61 deputados nas eleições de 27 de outubro, e os partidos que já têm acordos preliminares com Eisenkot somam apenas 36 lugares. Se não houver governo até 6 de dezembro, o prazo pode ser prolongado; se mesmo assim falhar, a tarefa pode passar para Netanyahu ou o país voltar a eleições.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government"
+    }
+   ]
+  },
+  {
+   "id": "n-20261129-afluencia",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Espanha vota com afluência recorde; resultados chegam esta noite",
+   "summary": "As urnas fecharam às 19h de Lisboa depois de um dia com participação bem acima da de 2023.",
+   "body": "Às 13h já tinha votado 45,7% do eleitorado, cerca de cinco pontos acima da mesma hora em 2023, e ao fim da tarde a participação chegava aos 67,7%, um recorde para essa hora numas legislativas. A Catalunha destacou-se, com uma subida de quase nove pontos à hora de almoço. Sánchez falou numa mobilização histórica, Feijóo garantiu que aceitará o resultado e Abascal apelou ao voto em massa.",
+   "context": "Uma participação alta costuma ser lida como sinal de mobilização dos dois blocos, e Sánchez contava com ela para contrariar as sondagens que davam maioria a PP e Vox. Se o resultado for apertado, a contagem final e a distribuição dos 350 deputados podem demorar mais do que uma noite.",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/mundo/espanha-afluencia-expressiva-as-urnas-em-eleicoes-que-podem-mudar-rumo-do-pais_e1782338"
     }
    ]
   }
