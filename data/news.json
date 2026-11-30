@@ -1,140 +1,122 @@
 {
- "date": "2026-11-29",
- "updated_at": "2026-11-29T19:15:31+00:00",
+ "date": "2026-11-30",
+ "updated_at": "2026-11-30T06:16:47+00:00",
  "items": [
   {
-   "id": "n-20261129-espanha",
+   "id": "n-20261130-espanha",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Espanha vai hoje às urnas, com a direita à frente nas últimas sondagens",
-   "summary": "Cerca de 38,7 milhões de eleitores escolhem hoje um novo Parlamento, numas legislativas antecipadas que podem pôr fim a oito anos de governos de Pedro Sánchez.",
-   "body": "As urnas abrem às 9h e fecham às 20h, hora espanhola (8h e 19h em Lisboa), e o quadro geral deverá ser conhecido antes da meia-noite. Estão em jogo os 350 lugares do Congresso, onde a maioria absoluta exige 176, e 209 lugares no Senado. As sondagens publicadas antes do período de proibição davam vantagem a uma soma de PP e Vox, enquanto Sánchez aposta numa mobilização forte da esquerda para contrariar esses números.",
-   "context": "Sánchez antecipou as eleições depois de o Parlamento chumbar as suas medidas para a habitação, que se tornou o tema central da campanha. À esquerda do PSOE concorre pela primeira vez a Frente Amplio, liderada por Ada Colau, que substitui o Sumar, enquanto o Podemos se apresenta sozinho.",
+   "title": "Direita ganha maioria em Espanha e Feijóo prepara-se para governar",
+   "summary": "O PP venceu as legislativas e, somado ao Vox, ultrapassa os 176 deputados necessários para a maioria.",
+   "body": "Com quase todos os votos contados, o PP de Alberto Núñez Feijóo elegeu 134 deputados, o PSOE de Pedro Sánchez 116 e o Vox 52, o que dá aos dois partidos da direita cerca de 186 lugares num parlamento de 350. A participação rondou os 79,5%, a mais alta desde 1982. Sánchez reconheceu a derrota e Feijóo apresentou-se como próximo primeiro-ministro, mas ainda não está definido se o Vox entra no governo ou apenas o apoia de fora.",
+   "context": "Em Espanha, o rei ouve os partidos e propõe um candidato, que precisa de maioria absoluta (176 votos) na primeira votação de investidura ou de mais votos a favor do que contra numa segunda, 48 horas depois. Feijóo tem preferido um governo minoritário do PP com apoio do Vox, mas não fechou a porta a uma coligação.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/mundo/direita-garante-maioria-nas-eleicoes-espanholas-e-pp-apresenta-feijoo-como-novo-primeiro-ministro_e1782338"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/especiais/em-madrid-faltam-casas-e-solucoes-para-resolver-o-problema-uma-nova-marca-de-esquerda-encontrou-na-crise-um-impulso-politico/"
+     "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power"
     }
    ]
   },
   {
-   "id": "n-20261129-orcamento",
+   "id": "n-20261130-orcamento",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Governo vai rever as normas do Orçamento aprovadas por PS e Chega",
-   "summary": "Montenegro anunciou que o Executivo vai separar as alterações ao OE2027 que considera legítimas das que, no seu entender, invadem as competências do Governo.",
-   "body": "Na Guarda, num encontro de autarcas do PSD, o primeiro-ministro disse que o Chega aprovou 121 propostas do PS, 103 delas contra a vontade do Governo, e que o PS aprovou 55 do Chega, 30 delas também contra o Executivo; deu como exemplos as carreiras da PSP e da GNR e a contratação de trabalhadores do PRR. Horas antes, em Coimbra, o líder do PS, José Luís Carneiro, acusou Montenegro de afrontar os portugueses ao recusar aplicar medidas como o IVA zero num cabaz de alimentos, que estimou custar cerca de 100 milhões de euros. Carneiro lembrou que o Orçamento é uma lei de valor reforçado e admitiu que o Presidente, António José Seguro, possa pedir a apreciação da constitucionalidade.",
-   "context": "O OE2027 foi aprovado a 24 de novembro com a abstenção do PS, mas durante a votação na especialidade a oposição juntou maiorias para aprovar várias alterações contra o Governo. A disputa é sobre a separação de poderes: o Governo defende que algumas normas são apenas recomendações e que gerir a administração pública lhe cabe a ele, enquanto o PS sustenta que uma lei aprovada tem de ser cumprida.",
+   "title": "Orçamento de 2027 entra numa semana decisiva antes de chegar a Belém",
+   "summary": "O impasse sobre as normas aprovadas por PS e Chega segue para debate no Parlamento na quinta-feira e, depois, para a decisão do Presidente.",
+   "body": "O Governo diz que não aplicará como obrigatórias algumas normas aprovadas pela oposição, como o IVA zero num cabaz alimentar e o suplemento extraordinário para pensionistas, e recusa pedir a fiscalização do Tribunal Constitucional. O Chega pediu um debate de urgência, marcado para quinta-feira, 3 de dezembro; do lado do PS, o antigo secretário-geral Ferro Rodrigues considerou inédita a recusa do Governo e defendeu que o Orçamento não é feito de recomendações. A versão final do Orçamento deverá chegar a Belém por volta de 9 de dezembro, cabendo a António José Seguro decidir o passo seguinte.",
+   "context": "O Presidente pode promulgar o Orçamento e, mais tarde, pedir ao Tribunal Constitucional que avalie normas concretas (fiscalização sucessiva, que não trava a entrada em vigor), pedir uma fiscalização preventiva no prazo de 8 dias (que suspende a lei até o tribunal decidir) ou vetar politicamente em 20 dias. Em 2012, Cavaco Silva promulgou o Orçamento para 2013 e só depois enviou normas para o Constitucional.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/11/29/oe2027-governo-vai-verificar-todas-normas-orcamentais-aprovadas-por-chega-e-ps/"
+     "url": "https://observador.pt/especiais/parlamento-ainda-pode-mudar-o-orcamento-o-que-fara-seguro-o-imbroglio-orcamental-em-cinco-perguntas-e-respostas/"
     },
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/11/28/carneiro-diz-que-montenegro-tem-de-cumprir-a-lei-e-pede-intervencao-de-seguro/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261129-lego",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "Lego começa a recrutar em Estarreja já em janeiro",
-   "summary": "Uma equipa da Lego instala-se em Estarreja no início de 2027 para as primeiras contratações da futura fábrica de cerca de mil milhões de euros.",
-   "body": "Segundo a presidente da Câmara, Isabel Simões Pinto, os primeiros lugares a preencher são qualificados, sobretudo em engenharia, relações institucionais e compras, com 50 a 60 pessoas a trabalhar até ao fim de 2027 e mil postos até 2032. A construção da fábrica, de 115 mil metros quadrados no EcoParque de Estarreja, deverá arrancar em meados de 2027 e terminar até 2030. A autarquia diz já ter os terrenos para começar a obra e tem até ao fim de 2029 para comprar os restantes, privilegiando acordos amigáveis.",
-   "context": "Será a oitava fábrica da Lego no mundo e o maior investimento de sempre no concelho, anunciado na semana passada. Investimentos industriais deste tamanho contam para a economia não só pelos empregos diretos, mas também pelos fornecedores e serviços que atraem para a região.",
-   "sources": [
+     "url": "https://observador.pt/2026/11/29/inevitavel-ferro-rodrigues-admite-bloco-central-e-acusa-montenegro-de-se-fazer-ao-penalti/"
+    },
+    {
+     "name": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/montenegro-rejeita-recorrer-ao-tc-e-remete-decisao-sobre-oe2027-para-seguro"
+    },
     {
      "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/28/contratacao-para-fabrica-da-lego-que-vai-criar-mil-empregos-em-estarreja-arranca-ja-em-janeiro/"
+     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
     }
    ]
   },
   {
-   "id": "n-20261129-israel",
-   "tema": "mundo",
+   "id": "n-20261130-despedimentos",
+   "tema": "economia",
    "edicao": "manhã",
-   "title": "Netanyahu aceita ser o segundo numa rotação com Eisenkot",
-   "summary": "Para não ficar fora do próximo governo israelita, Netanyahu propôs que Gadi Eisenkot seja primeiro-ministro primeiro, e os dois reúnem-se hoje.",
-   "body": "Na proposta feita no sábado, Netanyahu seria primeiro-ministro alternativo no início do mandato e assumiria a chefia do Governo mais tarde, sem prazos anunciados. Eisenkot, a quem o Presidente Isaac Herzog entregou a tarefa de formar governo, disse que avaliaria em 24 horas se a oferta é séria, e a reunião ficou marcada para esta manhã em Herzliya. O prazo para formar governo termina a 6 de dezembro, com possibilidade de prolongamento por 14 dias.",
-   "context": "Nas eleições de 27 de outubro nenhum bloco chegou à maioria: o liderado pelo Likud elegeu 53 deputados e o de Eisenkot 48, enquanto os partidos árabes subiram de 10 para 19. Num governo rotativo, dois líderes dividem o mandato e trocam de lugar a meio, uma fórmula que Israel já usou e que depende muito da confiança entre as partes.",
+   "title": "Despedimentos coletivos de 2026 entre os piores dos últimos 15 anos",
+   "summary": "O número de trabalhadores abrangidos deverá ultrapassar com folga os sete mil este ano, segundo dados do Governo.",
+   "body": "De acordo com dados do Governo analisados pelo DN, 2026 caminha para um dos valores mais altos de sempre em despedimentos coletivos: excluindo o ano da pandemia, será o terceiro registo mais elevado em 15 anos, com outubro a pesar muito no total. A indústria, a tecnologia e a consultoria estão entre os setores mais afetados. Hoje às 11h o INE divulga a estimativa rápida da inflação de novembro, depois de outubro ter fechado nos 3,8%, o valor mais alto desde maio de 2023.",
+   "context": "Um despedimento coletivo é a saída de vários trabalhadores ao mesmo tempo por motivos de mercado, estruturais ou tecnológicos, e é comunicado à DGERT, o organismo do Ministério do Trabalho que publica estas estatísticas. Inflação alta e despedimentos a subir são sinais de que o abrandamento económico começa a chegar ao emprego.",
    "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/11/29/em-risco-de-ficar-fora-netanyahu-oferece-a-eisenkot-cargo-de-primeiro-ministro-num-governo-rotativo-negociacoes-decorrem-este-domingo/"
-    },
     {
      "name": "DN",
-     "url": "https://www.dn.pt/internacional/israel-netanyahu-oferece-cargo-de-primeiro-ministro-a-eisenkot-num-governo-rotativo-de-unidade-nacional"
+     "url": "https://www.dn.pt/economia/despedimentos-coletivos-em-2026-atingem-dos-piores-valores-de-sempre"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
     }
    ]
   },
   {
-   "id": "n-20261129-abel",
+   "id": "n-20261130-classico",
    "tema": "desporto",
    "edicao": "manhã",
-   "title": "Abel Ferreira ganha a terceira Libertadores com o Palmeiras",
-   "summary": "O Palmeiras venceu o Estudiantes por 1-0 em Montevideu e conquistou a quarta Taça Libertadores da sua história.",
-   "body": "O golo foi do paraguaio Ramón Sosa, aos 52 minutos, um ano depois de o clube ter perdido a final contra o Flamengo. O treinador português junta este título aos de 2020 e 2021 e torna-se o terceiro técnico a vencer pelo menos três Libertadores, depois de Osvaldo Zubeldía e Carlos Bianchi. É também o 12.º troféu de Abel em seis anos no Palmeiras, o que faz dele o treinador mais titulado da história do clube.",
-   "context": "A Libertadores é a principal competição de clubes da América do Sul, o equivalente à Liga dos Campeões. A vitória dá acesso ao Mundial de Clubes, e antes disso o Palmeiras ainda disputa a final da Taça do Brasil com o Grêmio, a 6 de dezembro.",
+   "title": "FC Porto vence o Sporting e fica com 12 pontos de avanço",
+   "summary": "Os portistas ganharam o clássico por 2-0 no Dragão e somam 12 vitórias em 12 jornadas.",
+   "body": "Gabri Veiga e Samu marcaram aos 13 e aos 17 minutos, e o resultado não voltou a mexer, apesar de o Sporting ter tido cerca de três quartos da posse de bola. O FC Porto de Francesco Farioli lidera com 36 pontos, contra 24 do Sporting, terceiro. O Benfica, com 28, recebe o Famalicão a 1 de dezembro.",
+   "context": "O Sporting é agora treinado por Paulo Fonseca, que já orientou o FC Porto. Doze pontos de diferença ao fim de 12 jornadas é uma vantagem rara a esta altura do campeonato, com mais de metade da Liga ainda por disputar.",
    "sources": [
     {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/mundo/palmeiras-de-abel-ferreira-conquista-a-taca-libertadores_d1782297"
+     "name": "DN",
+     "url": "https://www.dn.pt/desporto/fc-porto-vence-sporting-e-aumenta-para-12-pontos-a-vantagem-sobre-os-lees"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/liveblogs/fc-porto-sporting-dragao-recebe-duelo-importante-entre-portistas-e-sportinguistas/"
     }
    ]
   },
   {
-   "id": "n-20261129-salir",
-   "tema": "ambiente",
+   "id": "n-20261130-ormuz",
+   "tema": "mundo",
    "edicao": "manhã",
-   "title": "Litoral de Salir e Serra do Bouro vão ser Monumento Natural",
-   "summary": "O Ministério do Ambiente anunciou a classificação desta faixa costeira das Caldas da Rainha como área protegida.",
-   "body": "A zona fica no concelho das Caldas da Rainha, no distrito de Leiria. A proposta entra em consulta pública a partir de segunda-feira, período em que qualquer pessoa pode enviar comentários antes da decisão final.",
-   "context": "Monumento Natural é uma das categorias de área protegida previstas na lei portuguesa, pensada para locais pequenos com um valor geológico, paisagístico ou natural singular. A classificação permite limitar construções e atividades que possam danificar o que se quer preservar.",
-   "sources": [
-    {
-     "name": "Lusa",
-     "url": "https://www.lusa.pt/national/article/2026-11-28/48208503/governo-vai-classificar-litoral-de-salir-e-serra-do-bouro-como-monumento-natural"
-    }
-   ]
-  },
-  {
-   "id": "n-20261129-eisenkot",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Netanyahu e Eisenkot reúnem-se, mas sem acordo para um governo de unidade",
-   "summary": "O encontro desta manhã em Telavive terminou sem entendimento anunciado sobre a proposta de rotação na chefia do Governo israelita.",
-   "body": "Segundo um comunicado conjunto, a reunião, na sede militar em Telavive, começou com um briefing de segurança e passou depois à formação de um governo de unidade nacional, numa conversa que as duas partes descreveram como profissional. Não foi anunciado qualquer acordo nem nova data para negociar. Entre os pontos de divergência estão quem governa primeiro e quando se faz a troca, a presença de Itamar Ben-Gvir, que o partido de Eisenkot recusa, e o serviço militar obrigatório para os ultraortodoxos.",
-   "context": "Nenhum bloco chegou aos 61 deputados nas eleições de 27 de outubro, e os partidos que já têm acordos preliminares com Eisenkot somam apenas 36 lugares. Se não houver governo até 6 de dezembro, o prazo pode ser prolongado; se mesmo assim falhar, a tarefa pode passar para Netanyahu ou o país voltar a eleições.",
+   "title": "Três petroleiros atingidos por minas no Estreito de Ormuz",
+   "summary": "O Irão diz manter de pé a proposta de reabrir o estreito em dois dias, se os EUA aceitarem as suas exigências.",
+   "body": "Os Guardas da Revolução iranianos disseram que três petroleiros explodiram no domingo depois de embaterem em minas navais em Ormuz, e culparam os navios por usarem rotas não autorizadas. O ministro dos Negócios Estrangeiros, Abbas Araghchi, afirmou que não há avanços nas conversações com Washington, mas que a oferta de reabrir o estreito continua em cima da mesa.",
+   "context": "O Estreito de Ormuz liga o Golfo Pérsico ao oceano Índico e é uma das principais passagens do petróleo e do gás exportados pelo Médio Oriente, por isso qualquer bloqueio pesa nos preços da energia em todo o mundo. Em Portugal, os combustíveis estavam em outubro 17,4% mais caros do que um ano antes, um dos motores da subida da inflação.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government"
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/29/eco-da-semana-inflacao-debate-de-urgencia-sobre-oe2027-e-emprego-nos-eua/"
     }
    ]
   },
   {
-   "id": "n-20261129-afluencia",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Espanha vota com afluência recorde; resultados chegam esta noite",
-   "summary": "As urnas fecharam às 19h de Lisboa depois de um dia com participação bem acima da de 2023.",
-   "body": "Às 13h já tinha votado 45,7% do eleitorado, cerca de cinco pontos acima da mesma hora em 2023, e ao fim da tarde a participação chegava aos 67,7%, um recorde para essa hora numas legislativas. A Catalunha destacou-se, com uma subida de quase nove pontos à hora de almoço. Sánchez falou numa mobilização histórica, Feijóo garantiu que aceitará o resultado e Abascal apelou ao voto em massa.",
-   "context": "Uma participação alta costuma ser lida como sinal de mobilização dos dois blocos, e Sánchez contava com ela para contrariar as sondagens que davam maioria a PP e Vox. Se o resultado for apertado, a contagem final e a distribuição dos 350 deputados podem demorar mais do que uma noite.",
+   "id": "n-20261130-rohingya",
+   "tema": "fora da bolha",
+   "edicao": "manhã",
+   "title": "Nacionalistas birmaneses protestam contra condenação por genocídio dos rohingya",
+   "summary": "Centenas de pessoas, lideradas por monges budistas, marcharam contra a decisão do Tribunal Internacional de Justiça.",
+   "body": "A 19 de novembro, o Tribunal Internacional de Justiça concluiu que Myanmar cometeu genocídio contra a minoria rohingya, maioritariamente muçulmana, durante a ofensiva militar de 2017 no estado de Rakhine, e ordenou que o país julgue os suspeitos, indemnize os sobreviventes e permita o regresso dos refugiados. No domingo, centenas de nacionalistas desfilaram em Bago acusando a decisão de ser antibudista. O presidente Min Aung Hlaing, que chegou ao poder através de um golpe militar, disse que o país não cumprirá as partes da decisão que considera inadequadas.",
+   "context": "O Tribunal Internacional de Justiça, em Haia, é o tribunal da ONU que julga disputas entre Estados, ao contrário do Tribunal Penal Internacional, que julga pessoas. Mais de um milhão de rohingya continuam refugiados no Bangladesh, e o tribunal não tem forma de obrigar Myanmar a cumprir a sentença.",
    "sources": [
     {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/mundo/espanha-afluencia-expressiva-as-urnas-em-eleicoes-que-podem-mudar-rumo-do-pais_e1782338"
+     "name": "Al Jazeera / AFP",
+     "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling"
     }
    ]
   }
