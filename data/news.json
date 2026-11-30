@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated_at": "2026-11-30T06:16:47+00:00",
+ "updated_at": "2026-11-30T19:10:15+00:00",
  "items": [
   {
    "id": "n-20261130-espanha",
@@ -117,6 +117,63 @@
     {
      "name": "Al Jazeera / AFP",
      "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling"
+    }
+   ]
+  },
+  {
+   "id": "n-20261130-sanchez",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Pedro Sánchez deixa a liderança do PSOE depois da derrota",
+   "summary": "Um dia após as legislativas, o líder socialista demitiu-se de secretário-geral e abdicou do lugar de deputado.",
+   "body": "Sánchez anunciou a saída esta manhã, primeiro à direção do partido e depois numa conferência de imprensa, dizendo que o resultado das urnas não deixa margem para dúvidas; também deixa a presidência da Internacional Socialista e não vai ocupar o lugar de deputado por Madrid. Segundo o El País, citado pelo Observador, o PSOE ficará entregue a uma direção provisória até depois das eleições autárquicas e regionais da primavera de 2027, e só então haverá um congresso para escolher o novo líder. Feijóo reagiu com uma mensagem de respeito, e Abascal, do Vox, disse que a saída vem tarde e não deve significar impunidade.",
+   "context": "Sánchez governava Espanha há oito anos, desde que chegou ao poder em 2018 através de uma moção de censura. Em Espanha, o governo cessante continua em funções até o Congresso investir um novo primeiro-ministro, o que deverá acontecer com os votos do PP e do Vox.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/11/30/pedro-sanchez-anuncia-demissao-da-lideranca-do-psoe-apos-derrota-nas-eleicoes-espanholas/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261130-inflacao",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Inflação desce para 3,4% em novembro",
+   "summary": "A estimativa rápida do INE interrompe três meses seguidos de subida, com os combustíveis e os hotéis mais baratos.",
+   "body": "A subida dos preços face a novembro de 2025 abrandou de 3,8% para 3,4%, e a inflação subjacente, que exclui energia e alimentos frescos, desceu para 2,4%. A energia continua a ser o grupo que mais sobe num ano (14,3%, contra 17,4% em outubro), mas os alimentos não transformados aceleraram para 4,4%. Os números definitivos saem a 14 de dezembro.",
+   "context": "A inflação de novembro conta para a atualização das pensões em janeiro, e, segundo o ECO, a maioria deverá subir 3,4%. O alívio veio sobretudo das bombas: segundo o BPI, citado pelo Negócios, a gasolina simples caiu 8% num mês e o gasóleo 2,5%.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/11/30/inflacao-abranda-para-34-em-novembro-com-descida-de-combustiveis-e-hoteis/"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/economia/taxa-de-inflacao-diminuiu-para-3-4-com-descida-dos-combustiveis-e-hoteis_n1782506"
+    },
+    {
+     "name": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/inflacao-abrandou-para-3-4-em-novembro-quebra-ciclo-de-subidas-de-tres-meses"
+    }
+   ]
+  },
+  {
+   "id": "n-20261130-sarkozy",
+   "tema": "mundo",
+   "edicao": "tarde",
+   "title": "Tribunal de recurso mantém pena de cinco anos a Sarkozy",
+   "summary": "O antigo presidente francês voltou a ser condenado por associação criminosa no caso do financiamento líbio da campanha de 2007, mas não volta já à prisão.",
+   "body": "O tribunal de recurso de Paris confirmou os cinco anos de prisão, a multa de 100 mil euros e a perda do direito de voto por cinco anos, e considerou os factos de uma gravidade sem precedentes na Quinta República. Não foi emitida ordem de prisão imediata, e a defesa anunciou recurso para o Tribunal de Cassação, que só avalia questões de direito e deverá demorar vários meses. Segundo a RTP, Sarkozy e dois coarguidos terão ainda de devolver cerca de cinco milhões de euros à Líbia.",
+   "context": "A acusação diz que, em 2005, quando era ministro do Interior, Sarkozy aceitou dinheiro do regime de Kadafi para a campanha presidencial em troca de apoio político. Após a condenação em primeira instância, em setembro de 2025, tornou-se o primeiro presidente francês do pós-guerra a ir para a prisão, onde passou 20 dias antes de ser libertado à espera do recurso.",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/mundo/condenado-a-cinco-anos-de-prisao-sarkozy-vai-recorrer-da-sentenca_n1782577"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/11/30/tribunal-frances-confirma-condenacao-de-nicolas-sarkozy-a-cinco-anos-de-prisao-em-caso-de-financiamento-libio/"
     }
    ]
   }
