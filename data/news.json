@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated_at": "2026-12-01T06:20:00+00:00",
+ "updated_at": "2026-12-01T19:20:00+00:00",
  "items": [
   {
    "id": "n-20261201-kim",
@@ -109,6 +109,55 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
+    }
+   ]
+  },
+  {
+   "id": "n-20261201-israel",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Eisenkot fecha acordo com Bennett e aproxima-se de um governo sem Netanyahu em Israel",
+   "summary": "O partido Yashar, de Gadi Eisenkot, assinou um acordo de coligação com o B'Yachad, de Naftali Bennett, um passo decisivo para formar governo.",
+   "body": "Encarregado pelo Presidente Isaac Herzog de formar governo, Eisenkot tem até 6 de dezembro, com possibilidade de pedir mais duas semanas. Com os parceiros já garantidos, o bloco soma 48 dos 120 deputados, longe dos 61 da maioria, pelo que os analistas esperam um governo minoritário apoiado de fora por partidos árabes como o Ra'am. Eisenkot recusou a proposta de Netanyahu de um governo de unidade com rotação na chefia e acusa-o de querer arrastar o país para novas eleições.",
+   "context": "Nas eleições de 27 de outubro, o bloco de Netanyahu ficou com 53 lugares, a oposição com 48 e os partidos árabes com 19, um impasse que nenhum dos lados resolve sozinho. Eisenkot foi chefe do Estado-Maior do exército israelita e, se falhar, Herzog pode escolher outro candidato antes de se chegar a novas eleições.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
+    }
+   ]
+  },
+  {
+   "id": "n-20261201-inflacao",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Inflação na zona euro desce para 3,7% em novembro; em Portugal fica nos 3,4%",
+   "summary": "A estimativa rápida do Eurostat mostra preços a subir menos do que em outubro, sobretudo porque a energia abrandou.",
+   "body": "A taxa homóloga passou de 4,0% em outubro para 3,7%, com a energia a descer de 21,0% para 18,1%, embora continue a ser o principal motor da inflação; os serviços abrandaram para 3,1% e a alimentação subiu ligeiramente, para 1,7%. Em Portugal, o índice harmonizado deverá ter recuado de 3,9% para 3,4%. Lituânia, Bulgária e Bélgica têm as taxas mais altas e Eslováquia, Malta e Alemanha as mais baixas.",
+   "context": "A subida dos preços da energia vem sobretudo do fecho do Estreito de Ormuz pela guerra com o Irão. Para travar a inflação, o BCE subiu os juros em junho e em setembro, e estes números pesam na próxima decisão.",
+   "sources": [
+    {
+     "name": "Jornal de Negócios",
+     "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-abranda-para-3-7-na-zona-euro-em-novembro-energia-ainda-pressiona"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/economia/inflacao-abranda-para-3-7-na-zona-euro-em-novembro_n1782698"
+    }
+   ]
+  },
+  {
+   "id": "n-20261201-caine",
+   "tema": "cultura",
+   "edicao": "tarde",
+   "title": "Morreu Michael Caine, aos 93 anos",
+   "summary": "O ator britânico, vencedor de dois Óscares, morreu esta manhã em casa, rodeado pela família.",
+   "body": "A família anunciou que morreu em paz, deixando a mulher, Shakira, filhos e netos. Em mais de seis décadas de carreira fez mais de 150 filmes, de «Alfie», «The Italian Job» e «The Ipcress File» ao mordomo Alfred da trilogia Batman de Christopher Nolan. Ganhou os Óscares de melhor ator secundário por «Hannah e as Suas Irmãs» e «As Regras da Casa».",
+   "context": "Nascido numa família operária do sul de Londres, fez do sotaque cockney uma imagem de marca numa altura em que o cinema britânico preferia vozes da classe alta. Tinha anunciado a reforma em 2023.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
     }
    ]
   }
