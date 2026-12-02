@@ -1,165 +1,81 @@
 {
- "date": "2026-12-01",
- "updated_at": "2026-12-01T19:20:00+00:00",
- "items": [
-  {
-   "id": "n-20261201-kim",
-   "tema": "internacional",
-   "edicao": "manhã",
-   "title": "Kim Jong Un faz a primeira visita de Estado de um líder norte-coreano à China desde 1982",
-   "summary": "O líder da Coreia do Norte seguiu de comboio para Pequim, onde vai ter conversações e um banquete com Xi Jinping.",
-   "body": "Kim saiu de Pyongyang na noite de segunda-feira, num comboio privado, acompanhado pela mulher, Ri Sol Ju, e pela ministra dos Negócios Estrangeiros, Choe Son Hui. A agência chinesa Xinhua classificou a viagem como visita de Estado, a primeira de um dirigente norte-coreano desde a de Kim Il Sung em 1982; é o segundo encontro de Kim com Xi este ano, depois da cimeira de junho em Pyongyang. Os serviços secretos sul-coreanos esperam o regresso na quinta-feira.",
-   "context": "A China é de longe o principal parceiro da Coreia do Norte, com cerca de 98% do comércio registado do país em 2025, mas nos últimos anos Kim aproximou-se da Rússia, ao ponto de enviar soldados e munições para a guerra na Ucrânia. Os analistas leem a visita como um reequilíbrio em direção a Pequim e esperam que Xi aborde a relação com os EUA, numa altura em que deverá encontrar Donald Trump na cimeira do G20, em Miami, ainda este mês.",
-   "sources": [
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T06:40:00+00:00",
+  "items": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+      "id": "n-20261202-kiev",
+      "tema": "internacional",
+      "edicao": "manhã",
+      "title": "Ataque russo em larga escala atinge Kiev e outras cidades ucranianas",
+      "summary": "A Rússia lançou mísseis e drones contra várias cidades da Ucrânia, fazendo pelo menos seis mortos e dezenas de feridos.",
+      "body": "O ataque desta terça-feira usou dezenas de mísseis, incluindo balísticos, e cerca de uma centena de drones explosivos, segundo a RTP; vários prédios de habitação foram atingidos. Em Kiev foi decretado alerta vermelho, os moradores foram mandados para abrigos e as autoridades fecharam pontes ao trânsito por precaução. O ministro dos Negócios Estrangeiros, Paulo Rangel, classificou o ataque como uma provocação.",
+      "context": "As pontes sobre o rio Dnipro ligam as duas metades de Kiev e, desde o outono, tornaram-se alvo de ataques russos que tentam perturbar a vida diária na capital. Ataques em massa com drones e mísseis repetem-se sobretudo à medida que o inverno aperta, com a rede elétrica e as infraestruturas civis no centro da estratégia russa.",
+      "sources": [
+        {"name": "DN", "url": "https://www.dn.pt/internacional/kiev-e-outras-cidades-ucranianas-alvo-de-ataque-russo-em-larga-escala"},
+        {"name": "RTP", "url": "https://rtp.pt/noticias/mundo/ataques-russos-fazem-varios-mortos-na-ucrania_v1782795"}
+      ]
     },
     {
-     "name": "AFP",
-     "url": "https://www.yahoo.com/news/world/articles/north-koreas-kim-jong-un-044628466.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-policias",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Governo assina acordo de aumentos com metade das estruturas da PSP e da GNR",
-   "summary": "O Ministério da Administração Interna fechou um acordo salarial com seis sindicatos e associações; outras seis ficaram de fora.",
-   "body": "O acordo, assinado na segunda-feira à tarde em Lisboa, prevê a subida de um nível remuneratório em 2027 (perto de 52 euros) e de outro em 2028, além de aumentos nos suplementos de comando, turno, serviço especial, piquete e residência. Segundo as estruturas signatárias, em 2028 o acréscimo mensal ficará entre 300 e 500 euros, já contando com as atualizações anuais da função pública, e abrange cerca de 43 mil profissionais. Não assinaram, entre outras, a ASPP/PSP, o Sinapol e a APG/GNR.",
-   "context": "As forças de segurança reivindicam há anos melhores salários e suplementos, e o tema pesou nas negociações do Orçamento do Estado para 2027. O ministro Luís Neves destacou o efeito plurianual sobre a remuneração base, mas mesmo os signatários avisaram que falta resolver outras questões, sobretudo o pagamento das horas extraordinárias.",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/pol%C3%ADtica/sindicatos-da-psp-e-gnr-fecham-com-mai-acordo-que-prev-aumento-de-at-500-euros-mensais-em-2028"
+      "id": "n-20261202-seguro",
+      "tema": "nacional",
+      "edicao": "manhã",
+      "title": "No 1.º de Dezembro, Seguro pede aos partidos e ao Governo que acabem com os \"jogos partidários\"",
+      "summary": "No primeiro discurso do Dia da Restauração como Presidente, António José Seguro criticou o Governo e a oposição e apresentou-se como árbitro acima das fações.",
+      "body": "Em Lisboa, Seguro pediu a quem tem responsabilidades públicas que ponha o interesse do país à frente dos cálculos partidários e disse que não cede a nenhum interesse nem se deixa capturar por partidos. O Observador lê no discurso um dos recados mais duros a Luís Montenegro desde a posse, em março, por causa da gestão do Orçamento e do IVA zero, mas também críticas ao Chega e um aviso ao PS para não usar a Presidência. No mesmo dia arrancou a segunda Presidência Aberta, dedicada à coesão social, na margem sul do Tejo.",
+      "context": "O 1.º de Dezembro assinala a Restauração da Independência em 1640, que pôs fim a 60 anos de união dinástica com Espanha. O discurso surge enquanto Governo e partidos negociam, com desacordo, alterações ao Orçamento do Estado para 2027.",
+      "sources": [
+        {"name": "Observador", "url": "https://observador.pt/especiais/seguro-inspirado-em-kennedy-fez-ataque-a-montenegro-sem-poupar-oposicao-o-discurso-do-1o-de-dezembro-nas-entrelinhas/"},
+        {"name": "Jornal de Negócios", "url": "https://jornaldenegocios.pt/economia/politica/detalhe/seguro-deixa-recados-aos-partidos-nao-podemos-gastar-energia-em-jogos-partidarios-que-nada-acrescentam"}
+      ]
     },
     {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/pais/acordo-mai-e-sindicatos-ministro-enaltece-acordo-assinado-sindicatos-nao_v1782623"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-pib",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "INE revê em alta o crescimento da economia no terceiro trimestre",
-   "summary": "O PIB cresceu 0,3% face ao trimestre anterior, uma décima acima da primeira estimativa, e 2,4% face ao mesmo período de 2025.",
-   "body": "Os dados revistos mostram, ainda assim, um abrandamento face ao segundo trimestre, quando a economia tinha crescido 0,9% em cadeia e 2,6% em termos homólogos. O consumo e o investimento perderam fôlego: o contributo da procura interna para o crescimento caiu de 4,1 para 2,8 pontos percentuais, enquanto o efeito negativo do comércio externo diminuiu, porque as importações abrandaram mais do que as exportações.",
-   "context": "Para o conjunto de 2026, Governo, Banco de Portugal e Comissão Europeia apontam para 2,3%, com o FMI (2,1%) e a OCDE (1,8%) mais prudentes. A zona euro cresceu 0,4% em cadeia no mesmo trimestre, num contexto de choque energético que levou o BCE a subir juros em junho e setembro.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/30/ine-reve-em-alta-crescimento-da-economia-no-terceiro-trimestre/"
+      "id": "n-20261202-buffett",
+      "tema": "economia",
+      "edicao": "manhã",
+      "title": "Morreu Warren Buffett, o investidor mais famoso do mundo, aos 96 anos",
+      "summary": "A Berkshire Hathaway anunciou que o seu fundador morreu de forma serena esta terça-feira.",
+      "body": "Buffett morreu cerca de dois meses depois de ter passado a presidência do conselho de administração da Berkshire ao filho, Howard Buffett, ficando como presidente emérito. Greg Abel, que lhe sucedeu na gestão executiva, chamou-lhe o maior investidor de todos os tempos. Durante décadas esteve entre as pessoas mais ricas do planeta e era também conhecido como filantropo.",
+      "context": "Buffett transformou uma fábrica têxtil em decadência num dos maiores conglomerados do mundo, comprando empresas e participações para as manter durante muitos anos. O seu método, o \"value investing\", consiste em procurar empresas sólidas que o mercado avalia abaixo do que realmente valem.",
+      "sources": [
+        {"name": "Observador", "url": "https://observador.pt/2026/12/01/morreu-warren-buffett-o-maior-investidor-de-sempre-e-um-dos-homens-mais-ricos-do-mundo-tinha-96-anos/"},
+        {"name": "ECO", "url": "https://eco.sapo.pt/2026/12/01/investidor-e-filantropo-warren-buffett-morre-aos-96-anos/"}
+      ]
     },
     {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/11/30/lagarde-despede-se-do-parlamento-europeu-e-afasta-compra-de-divida-do-bce-para-ajudar-franca/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-vih",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "Dia Mundial da Luta contra a Sida: mais de metade dos novos casos de VIH em Portugal é detetada tarde",
-   "summary": "OMS e ECDC contaram cerca de 97 mil novos diagnósticos na região europeia em 2025; em Portugal foram 961.",
-   "body": "O relatório anual da OMS Europa e do Centro Europeu de Prevenção e Controlo das Doenças regista 96 971 diagnósticos em 2025, uma taxa cerca de um terço mais baixa do que em 2016, mas com três realidades distintas: no Leste estão quase dois terços dos casos e 63% são detetados tardiamente. Em Portugal, o relatório da DGS e do INSA aponta 961 novos casos em 2025, 53% com diagnóstico tardio, sobretudo em homens heterossexuais, maiores de 50 anos e pessoas nascidas no estrangeiro.",
-   "context": "Fala-se de diagnóstico tardio quando a infeção é descoberta já com o sistema imunitário danificado (menos de 350 linfócitos CD4 por microlitro), o que piora o prognóstico e dá mais tempo para a transmissão. Portugal já cumpre as metas 95-95-95 da ONUSIDA: 95% das pessoas com VIH estão diagnosticadas, quase 98% das seguidas nos hospitais estão em tratamento e 96% destas têm o vírus suprimido.",
-   "sources": [
-    {
-     "name": "OMS Europa",
-     "url": "https://www.who.int/europe/news/item/30-11-2026-one-region--three-hiv-epidemics"
+      "id": "n-20261202-onu",
+      "tema": "mundo",
+      "edicao": "manhã",
+      "title": "Sucessão de Guterres na ONU continua bloqueada e Portugal pode ter de conduzir a escolha",
+      "summary": "Após dez votações sem acordo no Conselho de Segurança, Paulo Rangel diz que Portugal está pronto para liderar o processo em janeiro.",
+      "body": "Na última votação informal, a costa-riquenha Rebeca Grynspan liderou com 11 votos a favor e 4 contra, mas dois dos votos contra vieram de membros com direito de veto. A Libéria, que preside ao Conselho em dezembro, promete tudo fazer para chegar a um nome até ao fim do mês; se falhar, cabe a Portugal, que assume a presidência rotativa em janeiro. O mandato de Guterres termina a 31 de dezembro e ele já recusou prolongá-lo.",
+      "context": "O secretário-geral é nomeado pela Assembleia Geral sob recomendação do Conselho de Segurança, que exige pelo menos nove votos a favor e nenhum veto dos cinco membros permanentes (EUA, Rússia, China, França e Reino Unido). Não há prazo formal: em 1981 foram precisas 16 rondas de votação.",
+      "sources": [
+        {"name": "Observador", "url": "https://observador.pt/2026/12/01/portugal-pronto-para-liderar-eleicao-de-sucessor-de-guterres-em-janeiro-se-impasse-nao-for-resolvido-pela-liberia/"}
+      ]
     },
     {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/11/24/portugal-atingiu-metas-da-onusida-para-diagnostico-e-tratamento-do-vih/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-irao",
-   "tema": "mundo",
-   "edicao": "manhã",
-   "title": "Irão mantém proposta para reabrir Ormuz em dois dias e ameaça novas ações no mar",
-   "summary": "Teerão diz que a oferta continua de pé se Washington aceitar as suas condições, mas promete responder em breve ao bloqueio naval dos EUA.",
-   "body": "O ministro dos Negócios Estrangeiros, Abbas Araghchi, afirmou no domingo que a proposta de reabrir o Estreito de Ormuz no prazo de dois dias continua em cima da mesa, embora sem novidades nas conversas com os EUA. Já o comandante da Marinha iraniana anunciou novas medidas navais contra o bloqueio norte-americano, e os huthis do Iémen reivindicaram um ataque com drones a uma instalação de gás no sul da Arábia Saudita, que a coligação liderada por Riade diz ter causado apenas um pequeno incêndio, sem feridos.",
-   "context": "Ormuz é a passagem entre o Golfo Pérsico e o oceano Índico por onde, em tempo de paz, circula uma parte muito grande do petróleo exportado no mundo, e o seu fecho tem pesado nos preços da energia. No domingo, três petroleiros foram atingidos por minas no estreito, com o Irão a culpar rotas não autorizadas e garantias enganadoras do comando militar dos EUA.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+      "id": "n-20261202-azul-egipcio",
+      "tema": "ciência e cultura",
+      "edicao": "manhã",
+      "title": "Taça romana com azul egípcio, inédita em Portugal, está a ser restaurada na NOVA",
+      "summary": "Uma peça de vidro encontrada numa necrópole romana de Alcácer do Sal revelou um pigmento nunca antes visto neste tipo de objeto.",
+      "body": "A taça apareceu na escavação de uma necrópole da antiga Salacia, antes da construção de um prédio, e tem na base a palavra \"Homobone\" (homem bom) em folha de ouro. Nos laboratórios da NOVA FCT, na Caparica, a equipa confirmou o azul egípcio com espetroscopia de infravermelhos e Raman, técnicas que identificam um material pela forma como a luz interage com as suas moléculas. A coleção deve ficar pronta no próximo ano e a exposição está prevista para o museu municipal, ainda sem data.",
+      "context": "O azul egípcio é considerado o primeiro pigmento sintético da história, fabricado no Antigo Egito aquecendo areia, cobre e cálcio. Os investigadores querem reconstituir a receita e fazer uma réplica para testar métodos de limpeza sem arriscar o original.",
+      "sources": [
+        {"name": "Observador", "url": "https://observador.pt/especiais/nao-e-so-colar-cacos-foi-descoberta-uma-peca-romana-inedita-em-portugal-e-ha-muita-ciencia-no-restauro/"}
+      ]
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+      "id": "n-20261202-jogo",
+      "tema": "saúde",
+      "edicao": "manhã",
+      "title": "Primeiro centro público para a dependência do jogo já acompanha 68 pessoas",
+      "summary": "A unidade do ICAD em Marvila, Lisboa, abriu em junho e recebe utentes de todo o país, alguns em consulta à distância.",
+      "body": "Desde a abertura fez 612 atos clínicos; os utentes são sobretudo homens, entre os 18 e os 68 anos, muitos com emprego, e chegam em geral por pressão de amigos e familiares. Os técnicos dizem que as pessoas só pedem ajuda quando a situação já está muito degradada, havendo casos de dívidas de milhões. O tratamento dura ciclos de quatro meses, com acompanhamento até dois anos.",
+      "context": "O jogo patológico é reconhecido como uma dependência comportamental: ativa os mesmos circuitos de recompensa do cérebro que as drogas e leva a perder o controlo apesar das consequências. Um estudo do ICAD de 2022 estimou que 0,5% das pessoas entre os 15 e os 74 anos têm provável jogo patológico, e em 2025 havia 693 pessoas em tratamento por jogo a dinheiro.",
+      "sources": [
+        {"name": "Observador", "url": "https://observador.pt/especiais/quando-as-pessoas-nos-procuram-ja-esta-tudo-muito-deteriorado-primeiro-centro-publico-para-dependencia-do-jogo-tem-68-utentes/"}
+      ]
     }
-   ]
-  },
-  {
-   "id": "n-20261201-duterte",
-   "tema": "fora da bolha",
-   "edicao": "manhã",
-   "title": "Duterte declara-se inocente no arranque do julgamento no Tribunal Penal Internacional",
-   "summary": "O antigo presidente filipino responde em Haia por crimes contra a humanidade ligados à sua guerra contra a droga.",
-   "body": "Rodrigo Duterte, de 81 anos, compareceu em pessoa na segunda-feira e negou as acusações; a acusação deverá detalhar mais de 80 homicídios cometidos entre 2013 e 2018, quando era presidente da câmara de Davao e depois chefe de Estado. Em outubro, o tribunal considerou-o mentalmente apto para ser julgado, e não se espera um veredicto dos três juízes antes de 2028.",
-   "context": "As organizações de direitos humanos estimam que até 30 mil pessoas tenham sido mortas na campanha antidroga, enquanto a polícia filipina reconhece 6252 mortes. As Filipinas saíram do TPI em 2019, mas o tribunal mantém jurisdição sobre crimes anteriores a essa data, e Duterte continua a ter muitos apoiantes no país.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-israel",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Eisenkot fecha acordo com Bennett e aproxima-se de um governo sem Netanyahu em Israel",
-   "summary": "O partido Yashar, de Gadi Eisenkot, assinou um acordo de coligação com o B'Yachad, de Naftali Bennett, um passo decisivo para formar governo.",
-   "body": "Encarregado pelo Presidente Isaac Herzog de formar governo, Eisenkot tem até 6 de dezembro, com possibilidade de pedir mais duas semanas. Com os parceiros já garantidos, o bloco soma 48 dos 120 deputados, longe dos 61 da maioria, pelo que os analistas esperam um governo minoritário apoiado de fora por partidos árabes como o Ra'am. Eisenkot recusou a proposta de Netanyahu de um governo de unidade com rotação na chefia e acusa-o de querer arrastar o país para novas eleições.",
-   "context": "Nas eleições de 27 de outubro, o bloco de Netanyahu ficou com 53 lugares, a oposição com 48 e os partidos árabes com 19, um impasse que nenhum dos lados resolve sozinho. Eisenkot foi chefe do Estado-Maior do exército israelita e, se falhar, Herzog pode escolher outro candidato antes de se chegar a novas eleições.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-inflacao",
-   "tema": "economia",
-   "edicao": "tarde",
-   "title": "Inflação na zona euro desce para 3,7% em novembro; em Portugal fica nos 3,4%",
-   "summary": "A estimativa rápida do Eurostat mostra preços a subir menos do que em outubro, sobretudo porque a energia abrandou.",
-   "body": "A taxa homóloga passou de 4,0% em outubro para 3,7%, com a energia a descer de 21,0% para 18,1%, embora continue a ser o principal motor da inflação; os serviços abrandaram para 3,1% e a alimentação subiu ligeiramente, para 1,7%. Em Portugal, o índice harmonizado deverá ter recuado de 3,9% para 3,4%. Lituânia, Bulgária e Bélgica têm as taxas mais altas e Eslováquia, Malta e Alemanha as mais baixas.",
-   "context": "A subida dos preços da energia vem sobretudo do fecho do Estreito de Ormuz pela guerra com o Irão. Para travar a inflação, o BCE subiu os juros em junho e em setembro, e estes números pesam na próxima decisão.",
-   "sources": [
-    {
-     "name": "Jornal de Negócios",
-     "url": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/inflacao-abranda-para-3-7-na-zona-euro-em-novembro-energia-ainda-pressiona"
-    },
-    {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/economia/inflacao-abranda-para-3-7-na-zona-euro-em-novembro_n1782698"
-    }
-   ]
-  },
-  {
-   "id": "n-20261201-caine",
-   "tema": "cultura",
-   "edicao": "tarde",
-   "title": "Morreu Michael Caine, aos 93 anos",
-   "summary": "O ator britânico, vencedor de dois Óscares, morreu esta manhã em casa, rodeado pela família.",
-   "body": "A família anunciou que morreu em paz, deixando a mulher, Shakira, filhos e netos. Em mais de seis décadas de carreira fez mais de 150 filmes, de «Alfie», «The Italian Job» e «The Ipcress File» ao mordomo Alfred da trilogia Batman de Christopher Nolan. Ganhou os Óscares de melhor ator secundário por «Hannah e as Suas Irmãs» e «As Regras da Casa».",
-   "context": "Nascido numa família operária do sul de Londres, fez do sotaque cockney uma imagem de marca numa altura em que o cinema britânico preferia vozes da classe alta. Tinha anunciado a reforma em 2023.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/1/british-actor-michael-caine-dies-at-age-93"
-    }
-   ]
-  }
- ]
+  ]
 }
