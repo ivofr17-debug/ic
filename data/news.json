@@ -1,155 +1,110 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T19:20:00+00:00",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T06:25:00+00:00",
   "items": [
     {
-      "id": "n-20261202-kiev",
+      "id": "n-20261203-irao",
       "tema": "internacional",
       "edicao": "manhã",
-      "title": "Ataque russo em larga escala atinge Kiev e outras cidades ucranianas",
-      "summary": "A Rússia lançou mísseis e drones contra várias cidades da Ucrânia, fazendo pelo menos seis mortos e dezenas de feridos.",
-      "body": "O ataque desta terça-feira usou dezenas de mísseis, incluindo balísticos, e cerca de uma centena de drones explosivos, segundo a RTP; vários prédios de habitação foram atingidos. Em Kiev foi decretado alerta vermelho, os moradores foram mandados para abrigos e as autoridades fecharam pontes ao trânsito por precaução. O ministro dos Negócios Estrangeiros, Paulo Rangel, classificou o ataque como uma provocação.",
-      "context": "As pontes sobre o rio Dnipro ligam as duas metades de Kiev e, desde o outono, tornaram-se alvo de ataques russos que tentam perturbar a vida diária na capital. Ataques em massa com drones e mísseis repetem-se sobretudo à medida que o inverno aperta, com a rede elétrica e as infraestruturas civis no centro da estratégia russa.",
+      "title": "Irão ameaça destruir terminais petrolíferos do Golfo se a sua energia for atacada",
+      "summary": "Um alto responsável militar iraniano avisou que, se os EUA e Israel atingirem refinarias ou centrais do Irão, Teerão responde contra as infraestruturas energéticas de toda a região.",
+      "body": "A ameaça surgiu na quarta-feira, no mesmo dia em que um petroleiro foi atacado no Estreito de Ormuz e em que o presidente do Parlamento iraniano, Mohammad Bagher Ghalibaf, disse que o bloqueio naval norte-americano e o atual impasse de «nem guerra, nem paz» não podem durar. Já esta quinta-feira, destroços de um míssil de cruzeiro dos Houthis atingiram um edifício de escritórios em Riade, ferindo quatro pessoas, segundo a Al Jazeera. Em Washington, Trump pediu ao Congresso que aprove um orçamento militar de 1,5 biliões de dólares, numa altura em que o financiamento da guerra ameaça provocar uma paralisação do Estado federal em dezembro.",
+      "context": "Grande parte do petróleo e do gás exportados pelo Golfo passa por Ormuz, um estreito entre o Irão e Omã, e os EUA mantêm um bloqueio aos portos iranianos. Atacar terminais na região teria efeito semelhante ao de fechar o estreito, e a Europa já sentiu esta crise sobretudo no preço do gasóleo e do combustível de aviação.",
       "sources": [
         {
-          "name": "DN",
-          "url": "https://www.dn.pt/internacional/kiev-e-outras-cidades-ucranianas-alvo-de-ataque-russo-em-larga-escala"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+        }
+      ]
+    },
+    {
+      "id": "n-20261203-iva-zero",
+      "tema": "nacional",
+      "edicao": "manhã",
+      "title": "IVA zero volta hoje ao Parlamento, mas o tempo para o aprovar está a esgotar-se",
+      "summary": "O Chega leva a plenário um debate de urgência sobre a recusa do Governo em aplicar normas do Orçamento, enquanto o PSD trava as iniciativas da oposição para salvar o IVA zero.",
+      "body": "O PSD impediu que o projeto do Chega com a lista de alimentos abrangidos fosse discutido hoje, alegando falta da nota de admissibilidade e do prazo de 30 dias exigido pelo regimento, e adiou por uma semana dois pedidos do PS na comissão de Orçamento. Como os plenários estão marcados só até 18 de dezembro, a oposição tem pouca margem antes de 1 de janeiro. O Presidente Seguro, que reuniu ontem com Montenegro no Montijo, repetiu que só decide se envia o Orçamento ao Tribunal Constitucional quando o documento chegar a Belém.",
+      "context": "PS e Chega aprovaram, contra a vontade do Governo, normas como o IVA zero num cabaz de alimentos, mas Montenegro diz que são recomendações que invadem as competências do executivo e não as vai aplicar. A partir de 1 de janeiro, a chamada norma-travão impede o Parlamento de aprovar leis que mexam na receita ou na despesa do ano em curso fora do Orçamento.",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/02/psd-trava-iniciativas-do-chega-e-ps-sobre-iva-zero-e-medida-esta-cada-vez-mais-perto-de-morrer-na-praia/"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/02/enviar-orcamento-para-o-tribunal-constitucional-quando-chegar-a-belem-decido/"
         },
         {
           "name": "RTP",
-          "url": "https://rtp.pt/noticias/mundo/ataques-russos-fazem-varios-mortos-na-ucrania_v1782795"
+          "url": "https://www.rtp.pt/noticias/politica/oe2027-debate-de-urgencia-requerido-pelo-chega-marcado-para-3-de-dezembro_e1781811"
         }
       ]
     },
     {
-      "id": "n-20261202-seguro",
-      "tema": "nacional",
-      "edicao": "manhã",
-      "title": "No 1.º de Dezembro, Seguro pede aos partidos e ao Governo que acabem com os \"jogos partidários\"",
-      "summary": "No primeiro discurso do Dia da Restauração como Presidente, António José Seguro criticou o Governo e a oposição e apresentou-se como árbitro acima das fações.",
-      "body": "Em Lisboa, Seguro pediu a quem tem responsabilidades públicas que ponha o interesse do país à frente dos cálculos partidários e disse que não cede a nenhum interesse nem se deixa capturar por partidos. O Observador lê no discurso um dos recados mais duros a Luís Montenegro desde a posse, em março, por causa da gestão do Orçamento e do IVA zero, mas também críticas ao Chega e um aviso ao PS para não usar a Presidência. No mesmo dia arrancou a segunda Presidência Aberta, dedicada à coesão social, na margem sul do Tejo.",
-      "context": "O 1.º de Dezembro assinala a Restauração da Independência em 1640, que pôs fim a 60 anos de união dinástica com Espanha. O discurso surge enquanto Governo e partidos negociam, com desacordo, alterações ao Orçamento do Estado para 2027.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/especiais/seguro-inspirado-em-kennedy-fez-ataque-a-montenegro-sem-poupar-oposicao-o-discurso-do-1o-de-dezembro-nas-entrelinhas/"
-        },
-        {
-          "name": "Jornal de Negócios",
-          "url": "https://jornaldenegocios.pt/economia/politica/detalhe/seguro-deixa-recados-aos-partidos-nao-podemos-gastar-energia-em-jogos-partidarios-que-nada-acrescentam"
-        }
-      ]
-    },
-    {
-      "id": "n-20261202-buffett",
+      "id": "n-20261203-combustiveis",
       "tema": "economia",
       "edicao": "manhã",
-      "title": "Morreu Warren Buffett, o investidor mais famoso do mundo, aos 96 anos",
-      "summary": "A Berkshire Hathaway anunciou que o seu fundador morreu de forma serena esta terça-feira.",
-      "body": "Buffett morreu cerca de dois meses depois de ter passado a presidência do conselho de administração da Berkshire ao filho, Howard Buffett, ficando como presidente emérito. Greg Abel, que lhe sucedeu na gestão executiva, chamou-lhe o maior investidor de todos os tempos. Durante décadas esteve entre as pessoas mais ricas do planeta e era também conhecido como filantropo.",
-      "context": "Buffett transformou uma fábrica têxtil em decadência num dos maiores conglomerados do mundo, comprando empresas e participações para as manter durante muitos anos. O seu método, o \"value investing\", consiste em procurar empresas sólidas que o mercado avalia abaixo do que realmente valem.",
+      "title": "Bruxelas quer reservas maiores de gasóleo e combustível de aviação para as próximas crises",
+      "summary": "A Comissão Europeia propôs novas regras de reservas de segurança, depois de concluir que a UE não está preparada para falhas prolongadas no abastecimento.",
+      "body": "Cada país teria de ajustar os seus stocks ao risco a que está exposto, com prioridade ao gasóleo e ao jet fuel, uma reserva própria para uso militar e três níveis de crise (alerta precoce, alarme e emergência). Bruxelas estima que a perturbação no gasóleo encareceu as importações em cerca de 40 mil milhões de euros entre março e setembro, e o jet fuel entre 16 e 19 mil milhões. A proposta segue agora para o Parlamento Europeu e para os governos da UE.",
+      "context": "Hoje os países são obrigados a ter reservas equivalentes a 90 dias de importações líquidas de petróleo, mas sem distinguir bem os produtos mais críticos. Portugal, por exemplo, não tinha reservas de jet fuel quando a crise começou, e foi a refinaria de Sines que garantiu o abastecimento.",
       "sources": [
         {
           "name": "Observador",
-          "url": "https://observador.pt/2026/12/01/morreu-warren-buffett-o-maior-investidor-de-sempre-e-um-dos-homens-mais-ricos-do-mundo-tinha-96-anos/"
+          "url": "https://observador.pt/2026/12/02/europa-nao-esta-preparada-para-falhas-prolongadas-no-abastecimento-bruxelas-propoe-mais-stocks-de-diesel-e-jet-fuel/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261203-gaia",
+      "tema": "ciência",
+      "edicao": "manhã",
+      "title": "Últimos dados do telescópio Gaia duplicam os buracos negros conhecidos na nossa galáxia",
+      "summary": "A Agência Espacial Europeia publicou o quarto grande catálogo do Gaia, com mais de duas dezenas de buracos negros «adormecidos» e centenas de novos exoplanetas.",
+      "body": "O catálogo, divulgado ontem, junta os primeiros cinco anos e meio de observações e mais de 400 terabytes de dados sobre cerca de 2,8 mil milhões de estrelas e outros objetos. Entre os buracos negros novos está um com 37 vezes a massa do Sol e outro, a cerca de 650 anos-luz, que orbita uma anã branca. Há ainda mais de 500 exoplanetas confirmados, cerca de 2300 candidatos e centenas de milhares de asteroides.",
+      "context": "Um buraco negro «adormecido» não está a engolir matéria e por isso não emite a radiação que normalmente o denuncia; o Gaia encontra-o pelo pequeno balanço que a sua gravidade provoca na estrela companheira. O telescópio, lançado em 2013, terminou a missão em 2025, mas os seus dados vão continuar a alimentar a astronomia durante anos.",
+      "sources": [
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/02/uma-verdadeira-mina-de-ouro-telescopio-gaia-descobre-26-novos-buracos-negros-na-via-lactea/"
         },
         {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/01/investidor-e-filantropo-warren-buffett-morre-aos-96-anos/"
+          "name": "ESA",
+          "url": "https://www.cosmos.esa.int/web/gaia/news-2026"
         }
       ]
     },
     {
-      "id": "n-20261202-onu",
-      "tema": "mundo",
-      "edicao": "manhã",
-      "title": "Sucessão de Guterres na ONU continua bloqueada e Portugal pode ter de conduzir a escolha",
-      "summary": "Após dez votações sem acordo no Conselho de Segurança, Paulo Rangel diz que Portugal está pronto para liderar o processo em janeiro.",
-      "body": "Na última votação informal, a costa-riquenha Rebeca Grynspan liderou com 11 votos a favor e 4 contra, mas dois dos votos contra vieram de membros com direito de veto. A Libéria, que preside ao Conselho em dezembro, promete tudo fazer para chegar a um nome até ao fim do mês; se falhar, cabe a Portugal, que assume a presidência rotativa em janeiro. O mandato de Guterres termina a 31 de dezembro e ele já recusou prolongá-lo.",
-      "context": "O secretário-geral é nomeado pela Assembleia Geral sob recomendação do Conselho de Segurança, que exige pelo menos nove votos a favor e nenhum veto dos cinco membros permanentes (EUA, Rússia, China, França e Reino Unido). Não há prazo formal: em 1981 foram precisas 16 rondas de votação.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/01/portugal-pronto-para-liderar-eleicao-de-sucessor-de-guterres-em-janeiro-se-impasse-nao-for-resolvido-pela-liberia/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261202-azul-egipcio",
-      "tema": "ciência e cultura",
-      "edicao": "manhã",
-      "title": "Taça romana com azul egípcio, inédita em Portugal, está a ser restaurada na NOVA",
-      "summary": "Uma peça de vidro encontrada numa necrópole romana de Alcácer do Sal revelou um pigmento nunca antes visto neste tipo de objeto.",
-      "body": "A taça apareceu na escavação de uma necrópole da antiga Salacia, antes da construção de um prédio, e tem na base a palavra \"Homobone\" (homem bom) em folha de ouro. Nos laboratórios da NOVA FCT, na Caparica, a equipa confirmou o azul egípcio com espetroscopia de infravermelhos e Raman, técnicas que identificam um material pela forma como a luz interage com as suas moléculas. A coleção deve ficar pronta no próximo ano e a exposição está prevista para o museu municipal, ainda sem data.",
-      "context": "O azul egípcio é considerado o primeiro pigmento sintético da história, fabricado no Antigo Egito aquecendo areia, cobre e cálcio. Os investigadores querem reconstituir a receita e fazer uma réplica para testar métodos de limpeza sem arriscar o original.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/especiais/nao-e-so-colar-cacos-foi-descoberta-uma-peca-romana-inedita-em-portugal-e-ha-muita-ciencia-no-restauro/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261202-jogo",
+      "id": "n-20261203-gaza",
       "tema": "saúde",
       "edicao": "manhã",
-      "title": "Primeiro centro público para a dependência do jogo já acompanha 68 pessoas",
-      "summary": "A unidade do ICAD em Marvila, Lisboa, abriu em junho e recebe utentes de todo o país, alguns em consulta à distância.",
-      "body": "Desde a abertura fez 612 atos clínicos; os utentes são sobretudo homens, entre os 18 e os 68 anos, muitos com emprego, e chegam em geral por pressão de amigos e familiares. Os técnicos dizem que as pessoas só pedem ajuda quando a situação já está muito degradada, havendo casos de dívidas de milhões. O tratamento dura ciclos de quatro meses, com acompanhamento até dois anos.",
-      "context": "O jogo patológico é reconhecido como uma dependência comportamental: ativa os mesmos circuitos de recompensa do cérebro que as drogas e leva a perder o controlo apesar das consequências. Um estudo do ICAD de 2022 estimou que 0,5% das pessoas entre os 15 e os 74 anos têm provável jogo patológico, e em 2025 havia 693 pessoas em tratamento por jogo a dinheiro.",
+      "title": "Tempestade inunda 20 mil tendas em Gaza e médicos temem surto de meningite",
+      "summary": "A chuva forte alagou campos de deslocados e misturou água com esgotos, num território já com falta de medicamentos, vacinas e combustível.",
+      "body": "A defesa civil diz que pelo menos 20 mil tendas ficaram inundadas e que mais de 2 mil edifícios danificados correm risco de colapso. A Sociedade Palestiniana de Socorro Médico declarou estado de emergência e reduziu o serviço das suas 15 clínicas móveis por falta de combustível. Os Médicos Sem Fronteiras pedem a Israel que levante o bloqueio, dizendo que o material de abrigo existe mas não tem autorização para entrar.",
+      "context": "Cerca de 2 milhões de pessoas vivem apertadas em menos de um terço do território, e este é o quarto inverno em tendas desde o início da guerra. Quando os esgotos transbordam e as pessoas vivem amontoadas, aumenta o risco de infeções que passam pela água ou pelo contacto próximo, como algumas formas de meningite, uma inflamação das membranas que envolvem o cérebro.",
       "sources": [
         {
-          "name": "Observador",
-          "url": "https://observador.pt/especiais/quando-as-pessoas-nos-procuram-ja-esta-tudo-muito-deteriorado-primeiro-centro-publico-para-dependencia-do-jogo-tem-68-utentes/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
         }
       ]
     },
     {
-      "id": "n-20261202-nato",
-      "tema": "internacional",
-      "edicao": "tarde",
-      "title": "NATO não chega a acordo sobre abater mísseis e drones russos ainda sobre a Ucrânia",
-      "summary": "A Polónia pediu aos aliados que destruam ameaças russas antes de chegarem ao território da Aliança, mas não houve consenso na reunião de Bruxelas.",
-      "body": "Na reunião de ministros dos Negócios Estrangeiros, o polaco Radek Sikorski pediu uma resposta convincente, depois de três mísseis de cruzeiro russos terem caído no sudeste da Polónia a 20 de novembro; Mark Rutte admitiu que, para já, os 32 membros não estão de acordo. O norte-americano Marco Rubio avisou que a guerra se pode alastrar com consequências difíceis de prever, enquanto França pediu prudência e a Estónia uma posição mais firme. Entretanto, o número de mortos do ataque russo a Kiev desta terça-feira subiu para oito.",
-      "context": "Abater mísseis sobre a Ucrânia significaria que aviões ou defesas da NATO atuariam fora do território aliado, o que muitos membros temem que seja visto por Moscovo como entrada direta na guerra. Kiev já tinha proposto uma zona de exclusão aérea no oeste do país, apoiada por países europeus.",
+      "id": "n-20261203-gemini",
+      "tema": "tecnologia",
+      "edicao": "manhã",
+      "title": "Pais norte-americanos processam a Google para tirar a IA Gemini das escolas",
+      "summary": "Famílias de oito estados dizem que a Google ativou o seu assistente de IA nas ferramentas escolares sem avisar e que isso prejudica o pensamento crítico dos alunos.",
+      "body": "A ação coletiva deu entrada num tribunal federal do Texas e não pede indemnizações: quer que a Google retire o Gemini das ferramentas para escolas ou deixe os pais decidir se fica ligado. Segundo a queixa, a ativação aconteceu em agosto, sem aviso a pais ou diretores. A Google responde que as escolas controlam a tecnologia nas aulas e que vai analisar as acusações.",
+      "context": "Os Chromebooks da Google estão em cerca de 80% das salas de aula dos EUA, por isso as escolhas da empresa chegam a milhões de alunos. Em novembro, a Google passou a desligar o Gemini por defeito nas contas de estudantes, e os dois maiores distritos escolares do país, Nova Iorque e Los Angeles, já tinham suspendido por um ano o uso de IA generativa pelos alunos.",
       "sources": [
         {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/02/polonia-pede-a-nato-que-avalie-destruir-misseis-e-drones-russos/"
-        },
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/02/nato-sem-consenso-para-abater-misseis-russos-sobre-a-ucrania/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261202-uls",
-      "tema": "saúde",
-      "edicao": "tarde",
-      "title": "Parlamento aprova na generalidade concurso público para escolher os presidentes das ULS",
-      "summary": "O projeto da Iniciativa Liberal passou com o voto contra do PSD e segue agora para discussão na especialidade.",
-      "body": "A proposta prevê um concurso para cada presidente de Unidade Local de Saúde, avaliado pela CReSAP, que enviaria ao Governo três finalistas; o Governo escolheria um deles, não necessariamente o mais bem classificado. Os administradores teriam de ter formação em gestão da saúde ou pelo menos três anos de experiência de gestão no setor, e o presidente escolheria o resto da equipa. O PSD diz que a medida só cria burocracia, o PS teme concursos demasiado lentos e o Chega diz que a escolha entre três ainda deixa margem para influência política.",
-      "context": "As 39 ULS juntam hospitais e centros de saúde de cada região sob uma só administração, nomeada pelo Governo. A oposição acusa este e o anterior Governo de nomearem pessoas próximas dos partidos, e há neste momento cinco ULS sem presidente.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/02/parlamento-aprova-proposta-da-il-para-que-presidentes-das-unidades-locais-de-saude-sejam-escolhidos-por-concurso-publico/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261202-sanchez",
-      "tema": "internacional",
-      "edicao": "tarde",
-      "title": "Polícia espanhola vê indícios de envolvimento de Pedro Sánchez no caso Leire e pede que seja investigado",
-      "summary": "Um relatório da Guarda Civil enviado a um juiz da Audiência Nacional atribui ao primeiro-ministro em funções um papel relevante numa alegada operação para descredibilizar investigações judiciais.",
-      "body": "A unidade de investigação da Guarda Civil (UCO) diz que Sánchez conhecia a atividade do grupo, participou em decisões e foi um dos seus beneficiários, apontando 22 conjuntos de factos, incluindo reuniões. O juiz Santiago Pedraz pediu ao Ministério Público que se pronuncie antes de decidir se Sánchez passa a ser investigado. O PSOE diz-se tranquilo.",
-      "context": "O caso tem o nome de Leire Díez, militante socialista suspeita de tentar desacreditar investigações que envolvem familiares de Sánchez e antigos dirigentes do PSOE. O relatório surge três dias depois das legislativas de 29 de novembro, que o PSOE perdeu; Sánchez já deixou a liderança do partido e governa em funções até à posse do novo executivo.",
-      "sources": [
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/02/policia-ve-indicios-de-envolvimento-de-sanchez-em-caso-que-atinge-psoe-e-pede-investigacao/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
         }
       ]
     }
