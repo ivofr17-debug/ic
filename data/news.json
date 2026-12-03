@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03T06:25:00+00:00",
+  "updated_at": "2026-12-03T19:09:52+00:00",
   "items": [
     {
       "id": "n-20261203-irao",
@@ -105,6 +105,63 @@
         {
           "name": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
+        }
+      ]
+    },
+    {
+      "id": "n-20261203-debate",
+      "tema": "nacional",
+      "edicao": "tarde",
+      "title": "Debate de urgência não muda nada: Governo mantém que IVA zero e pensões são só recomendações",
+      "summary": "No debate pedido pelo Chega, Ventura chamou «traição» à recusa do Governo, o PS pediu que as dúvidas vão ao Tribunal Constitucional e o executivo afastou uma crise política.",
+      "body": "O ministro Carlos Abreu Amorim defendeu no plenário que a Constituição separa as funções do Parlamento e do Governo e acusou PS e Chega de formarem um bloco para travar o programa do executivo; antes, Leitão Amaro tinha dito que a legislatura deve chegar a 2029. O PS, pela voz de Eurico Brilhante Dias, disse que não desiste do IVA zero mas recusou apoiar a lista de alimentos proposta pelo Chega, e insistiu que, se o Governo tem dúvidas jurídicas, deve pedir a fiscalização ao Constitucional em vez de ignorar a lei. O debate terminou sem qualquer votação.",
+      "context": "Em causa estão duas normas do Orçamento para 2027 aprovadas por PS e Chega contra o Governo: o IVA zero num cabaz de alimentos, pago com o fim da taxa reduzida de IRS para rendas até 2300 euros, e a obrigação de transformar qualquer bónus aos pensionistas num aumento permanente. O Governo estima que o IVA zero custe cerca de 200 milhões de euros e diz que a inflação nos alimentos já não é a de 2023, quando a medida foi criada.",
+      "sources": [
+        {
+          "name": "RTP",
+          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123"
+        },
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/03/governo-insiste-que-iva-zero-e-pensoes-sao-apenas-recomendacoes-e-afasta-crise-politica/"
+        },
+        {
+          "name": "DN",
+          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-chega-defende-que-rejeitar-iva-zero-traio-ao-pas-ps-recusa-campeonato-de-listas"
+        }
+      ]
+    },
+    {
+      "id": "n-20261203-habitacao",
+      "tema": "economia",
+      "edicao": "tarde",
+      "title": "Casas 60% mais caras desde 2021, e o Banco de Portugal admite risco de correção",
+      "summary": "Dados do INE mostram que o preço mediano por metro quadrado passou de cerca de 1300 para 2076 euros em quatro anos, no mesmo dia em que a vice-governadora do Banco de Portugal falou no risco de os preços caírem.",
+      "body": "Entre 2021 e 2025, as rendas dos novos contratos subiram 47%, e Lisboa tem a renda mediana mais alta das cidades analisadas, perto de 14,6 euros por metro quadrado; Setúbal, Funchal e Sintra foram as que mais encareceram na venda, com subidas acima de 75%. Quem não reside em Portugal paga em média cerca de 35% mais por metro quadrado. Numa conferência em Lisboa, Clara Raposo, do Banco de Portugal, disse que a subida forte e contínua dos preços, somada ao crescimento do crédito às famílias, aumenta o risco de uma correção, embora não preveja uma queda abrupta.",
+      "context": "Uma «correção» é uma descida dos preços depois de um período em que subiram mais depressa do que os rendimentos, e pode deixar famílias com dívidas maiores do que o valor da casa. Os novos empréstimos para habitação até abrandaram ligeiramente em outubro, mas o peso da casa no orçamento continua a ser um dos principais problemas do custo de vida, sobretudo para quem procura casa em Lisboa.",
+      "sources": [
+        {
+          "name": "ECO",
+          "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
+        },
+        {
+          "name": "Observador",
+          "url": "https://observador.pt/2026/12/03/vice-governadora-do-bdp-alerta-para-risco-de-correcao-na-habitacao/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261203-kyiv",
+      "tema": "internacional",
+      "edicao": "tarde",
+      "title": "Míssil russo atinge centro comercial em Kiev e mata pelo menos quatro pessoas",
+      "summary": "O ataque em Obolon, no norte da capital, fecha três dias seguidos de bombardeamentos pesados contra a Ucrânia, numa altura em que as negociações de paz estão paradas.",
+      "body": "Segundo o presidente da câmara, Vitali Klitschko, o míssil caiu no telhado do centro comercial e provocou um incêndio; 20 pessoas foram levadas para hospitais. Na véspera, os ataques russos tinham matado pelo menos 24 pessoas no país, danificado a Ópera Nacional e atingido ligeiramente a embaixada alemã, enquanto pontes, linhas de comboio e a rede elétrica foram alvo em sete regiões. A Ucrânia respondeu com drones contra uma refinaria no Tartaristão, a mais de mil quilómetros da fronteira.",
+      "context": "Há vários invernos que a Rússia concentra ataques na rede energética ucraniana para deixar as cidades sem luz e aquecimento, e a Ucrânia ataca refinarias para cortar receitas a Moscovo. O secretário de Estado norte-americano, Marco Rubio, avisou ontem que a guerra pode alastrar, lembrando que já caíram mísseis e drones na Polónia e noutros países vizinhos.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
         }
       ]
     }
