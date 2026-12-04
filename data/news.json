@@ -1,167 +1,106 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T19:09:52+00:00",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T06:29:07+00:00",
   "items": [
     {
-      "id": "n-20261203-irao",
+      "id": "n-20261204-rubio",
       "tema": "internacional",
       "edicao": "manhã",
-      "title": "Irão ameaça destruir terminais petrolíferos do Golfo se a sua energia for atacada",
-      "summary": "Um alto responsável militar iraniano avisou que, se os EUA e Israel atingirem refinarias ou centrais do Irão, Teerão responde contra as infraestruturas energéticas de toda a região.",
-      "body": "A ameaça surgiu na quarta-feira, no mesmo dia em que um petroleiro foi atacado no Estreito de Ormuz e em que o presidente do Parlamento iraniano, Mohammad Bagher Ghalibaf, disse que o bloqueio naval norte-americano e o atual impasse de «nem guerra, nem paz» não podem durar. Já esta quinta-feira, destroços de um míssil de cruzeiro dos Houthis atingiram um edifício de escritórios em Riade, ferindo quatro pessoas, segundo a Al Jazeera. Em Washington, Trump pediu ao Congresso que aprove um orçamento militar de 1,5 biliões de dólares, numa altura em que o financiamento da guerra ameaça provocar uma paralisação do Estado federal em dezembro.",
-      "context": "Grande parte do petróleo e do gás exportados pelo Golfo passa por Ormuz, um estreito entre o Irão e Omã, e os EUA mantêm um bloqueio aos portos iranianos. Atacar terminais na região teria efeito semelhante ao de fechar o estreito, e a Europa já sentiu esta crise sobretudo no preço do gasóleo e do combustível de aviação.",
+      "title": "Rubio terá dito aos aliados da NATO que a Rússia não leva a sério as negociações de paz",
+      "summary": "Segundo a Reuters, o secretário de Estado norte-americano disse aos homólogos da NATO, em Bruxelas, que Moscovo não tem negociado com seriedade o fim da guerra na Ucrânia.",
+      "body": "Quatro pessoas a par da reunião de ministros dos Negócios Estrangeiros contaram à Reuters que Marco Rubio considerou difícil chegar a um acordo e defendeu que Kiev precisa de apoio continuado para negociar em melhor posição; o Departamento de Estado não comentou. A avaliação contrasta com a de Trump e dos enviados Steve Witkoff e Jared Kushner, que garantem que Moscovo quer um acordo e que na quinta-feira se reuniram em Washington com conselheiros de segurança do Reino Unido, França e Alemanha. Na mesma reunião da NATO, a proposta da Polónia e da Ucrânia de abater mísseis russos ainda sobre território ucraniano foi recebida com pouco entusiasmo pela maioria dos ministros, segundo a Al Jazeera.",
+      "context": "Nas últimas semanas, mísseis de cruzeiro russos entraram no espaço aéreo polaco e a Ucrânia atacou navios russos longe da frente, o que aumentou o receio de a guerra alastrar a países da Aliança. Rubio avisou em Bruxelas que um alastramento traria perigos quase inimagináveis, e vários aliados, como a Suécia e a Finlândia, lembraram que abater mísseis na zona de guerra levanta problemas legais e pode arrastar a NATO para o conflito.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination"
+          "name": "Reuters (republicado no Daily Maverick)",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-04-rubio-says-russia-not-serious-about-ukraine-peace-deal-sources-say/"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked"
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats"
         }
       ]
     },
     {
-      "id": "n-20261203-iva-zero",
+      "id": "n-20261204-oe2027",
       "tema": "nacional",
       "edicao": "manhã",
-      "title": "IVA zero volta hoje ao Parlamento, mas o tempo para o aprovar está a esgotar-se",
-      "summary": "O Chega leva a plenário um debate de urgência sobre a recusa do Governo em aplicar normas do Orçamento, enquanto o PSD trava as iniciativas da oposição para salvar o IVA zero.",
-      "body": "O PSD impediu que o projeto do Chega com a lista de alimentos abrangidos fosse discutido hoje, alegando falta da nota de admissibilidade e do prazo de 30 dias exigido pelo regimento, e adiou por uma semana dois pedidos do PS na comissão de Orçamento. Como os plenários estão marcados só até 18 de dezembro, a oposição tem pouca margem antes de 1 de janeiro. O Presidente Seguro, que reuniu ontem com Montenegro no Montijo, repetiu que só decide se envia o Orçamento ao Tribunal Constitucional quando o documento chegar a Belém.",
-      "context": "PS e Chega aprovaram, contra a vontade do Governo, normas como o IVA zero num cabaz de alimentos, mas Montenegro diz que são recomendações que invadem as competências do executivo e não as vai aplicar. A partir de 1 de janeiro, a chamada norma-travão impede o Parlamento de aprovar leis que mexam na receita ou na despesa do ano em curso fora do Orçamento.",
+      "title": "Governo diz-se em sintonia com Seguro e quer o Orçamento em vigor a 1 de janeiro",
+      "summary": "O ministro da Presidência garantiu que o Executivo partilha com o Presidente a prioridade de pôr o OE2027 em vigor a tempo, numa altura em que ganha força a hipótese de o documento seguir para o Tribunal Constitucional.",
+      "body": "Depois do Conselho de Ministros de quinta-feira, António Leitão Amaro afastou a ideia de crise política e disse que a legislatura deve durar até 2029, mas o Governo mantém que não vai aplicar medidas aprovadas pela oposição, como o IVA zero num cabaz de alimentos, que Luís Montenegro trata como simples recomendações. António José Seguro tem pedido ao Governo e ao Parlamento que resolvam entre si estas divergências de interpretação e diz que, se isso não acontecer, encontrará uma solução dentro dos seus poderes quando o diploma chegar a Belém.",
+      "context": "O OE2027 foi aprovado a 24 de novembro com a abstenção do PS, mas inclui normas que PS e Chega aprovaram contra a vontade do Governo, que as considera inconstitucionais. Se o Presidente pedir a fiscalização preventiva, o Tribunal Constitucional analisa o texto antes da promulgação, o que pode atrasar a entrada em vigor; se a dúvida só for levada ao Tribunal depois, a decisão poderá demorar meses.",
       "sources": [
         {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/02/psd-trava-iniciativas-do-chega-e-ps-sobre-iva-zero-e-medida-esta-cada-vez-mais-perto-de-morrer-na-praia/"
-        },
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/02/enviar-orcamento-para-o-tribunal-constitucional-quando-chegar-a-belem-decido/"
+          "name": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/03/oe2027-governo-em-plena-sintonia-com-seguro-sobre-importancia-da-aprovacao-e-entrada-em-vigor/"
         },
         {
           "name": "RTP",
-          "url": "https://www.rtp.pt/noticias/politica/oe2027-debate-de-urgencia-requerido-pelo-chega-marcado-para-3-de-dezembro_e1781811"
-        }
-      ]
-    },
-    {
-      "id": "n-20261203-combustiveis",
-      "tema": "economia",
-      "edicao": "manhã",
-      "title": "Bruxelas quer reservas maiores de gasóleo e combustível de aviação para as próximas crises",
-      "summary": "A Comissão Europeia propôs novas regras de reservas de segurança, depois de concluir que a UE não está preparada para falhas prolongadas no abastecimento.",
-      "body": "Cada país teria de ajustar os seus stocks ao risco a que está exposto, com prioridade ao gasóleo e ao jet fuel, uma reserva própria para uso militar e três níveis de crise (alerta precoce, alarme e emergência). Bruxelas estima que a perturbação no gasóleo encareceu as importações em cerca de 40 mil milhões de euros entre março e setembro, e o jet fuel entre 16 e 19 mil milhões. A proposta segue agora para o Parlamento Europeu e para os governos da UE.",
-      "context": "Hoje os países são obrigados a ter reservas equivalentes a 90 dias de importações líquidas de petróleo, mas sem distinguir bem os produtos mais críticos. Portugal, por exemplo, não tinha reservas de jet fuel quando a crise começou, e foi a refinaria de Sines que garantiu o abastecimento.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/02/europa-nao-esta-preparada-para-falhas-prolongadas-no-abastecimento-bruxelas-propoe-mais-stocks-de-diesel-e-jet-fuel/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261203-gaia",
-      "tema": "ciência",
-      "edicao": "manhã",
-      "title": "Últimos dados do telescópio Gaia duplicam os buracos negros conhecidos na nossa galáxia",
-      "summary": "A Agência Espacial Europeia publicou o quarto grande catálogo do Gaia, com mais de duas dezenas de buracos negros «adormecidos» e centenas de novos exoplanetas.",
-      "body": "O catálogo, divulgado ontem, junta os primeiros cinco anos e meio de observações e mais de 400 terabytes de dados sobre cerca de 2,8 mil milhões de estrelas e outros objetos. Entre os buracos negros novos está um com 37 vezes a massa do Sol e outro, a cerca de 650 anos-luz, que orbita uma anã branca. Há ainda mais de 500 exoplanetas confirmados, cerca de 2300 candidatos e centenas de milhares de asteroides.",
-      "context": "Um buraco negro «adormecido» não está a engolir matéria e por isso não emite a radiação que normalmente o denuncia; o Gaia encontra-o pelo pequeno balanço que a sua gravidade provoca na estrela companheira. O telescópio, lançado em 2013, terminou a missão em 2025, mas os seus dados vão continuar a alimentar a astronomia durante anos.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/02/uma-verdadeira-mina-de-ouro-telescopio-gaia-descobre-26-novos-buracos-negros-na-via-lactea/"
-        },
-        {
-          "name": "ESA",
-          "url": "https://www.cosmos.esa.int/web/gaia/news-2026"
-        }
-      ]
-    },
-    {
-      "id": "n-20261203-gaza",
-      "tema": "saúde",
-      "edicao": "manhã",
-      "title": "Tempestade inunda 20 mil tendas em Gaza e médicos temem surto de meningite",
-      "summary": "A chuva forte alagou campos de deslocados e misturou água com esgotos, num território já com falta de medicamentos, vacinas e combustível.",
-      "body": "A defesa civil diz que pelo menos 20 mil tendas ficaram inundadas e que mais de 2 mil edifícios danificados correm risco de colapso. A Sociedade Palestiniana de Socorro Médico declarou estado de emergência e reduziu o serviço das suas 15 clínicas móveis por falta de combustível. Os Médicos Sem Fronteiras pedem a Israel que levante o bloqueio, dizendo que o material de abrigo existe mas não tem autorização para entrar.",
-      "context": "Cerca de 2 milhões de pessoas vivem apertadas em menos de um terço do território, e este é o quarto inverno em tendas desde o início da guerra. Quando os esgotos transbordam e as pessoas vivem amontoadas, aumenta o risco de infeções que passam pela água ou pelo contacto próximo, como algumas formas de meningite, uma inflamação das membranas que envolvem o cérebro.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak"
-        }
-      ]
-    },
-    {
-      "id": "n-20261203-gemini",
-      "tema": "tecnologia",
-      "edicao": "manhã",
-      "title": "Pais norte-americanos processam a Google para tirar a IA Gemini das escolas",
-      "summary": "Famílias de oito estados dizem que a Google ativou o seu assistente de IA nas ferramentas escolares sem avisar e que isso prejudica o pensamento crítico dos alunos.",
-      "body": "A ação coletiva deu entrada num tribunal federal do Texas e não pede indemnizações: quer que a Google retire o Gemini das ferramentas para escolas ou deixe os pais decidir se fica ligado. Segundo a queixa, a ativação aconteceu em agosto, sem aviso a pais ou diretores. A Google responde que as escolas controlam a tecnologia nas aulas e que vai analisar as acusações.",
-      "context": "Os Chromebooks da Google estão em cerca de 80% das salas de aula dos EUA, por isso as escolhas da empresa chegam a milhões de alunos. Em novembro, a Google passou a desligar o Gemini por defeito nas contas de estudantes, e os dois maiores distritos escolares do país, Nova Iorque e Los Angeles, já tinham suspendido por um ano o uso de IA generativa pelos alunos.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools"
-        }
-      ]
-    },
-    {
-      "id": "n-20261203-debate",
-      "tema": "nacional",
-      "edicao": "tarde",
-      "title": "Debate de urgência não muda nada: Governo mantém que IVA zero e pensões são só recomendações",
-      "summary": "No debate pedido pelo Chega, Ventura chamou «traição» à recusa do Governo, o PS pediu que as dúvidas vão ao Tribunal Constitucional e o executivo afastou uma crise política.",
-      "body": "O ministro Carlos Abreu Amorim defendeu no plenário que a Constituição separa as funções do Parlamento e do Governo e acusou PS e Chega de formarem um bloco para travar o programa do executivo; antes, Leitão Amaro tinha dito que a legislatura deve chegar a 2029. O PS, pela voz de Eurico Brilhante Dias, disse que não desiste do IVA zero mas recusou apoiar a lista de alimentos proposta pelo Chega, e insistiu que, se o Governo tem dúvidas jurídicas, deve pedir a fiscalização ao Constitucional em vez de ignorar a lei. O debate terminou sem qualquer votação.",
-      "context": "Em causa estão duas normas do Orçamento para 2027 aprovadas por PS e Chega contra o Governo: o IVA zero num cabaz de alimentos, pago com o fim da taxa reduzida de IRS para rendas até 2300 euros, e a obrigação de transformar qualquer bónus aos pensionistas num aumento permanente. O Governo estima que o IVA zero custe cerca de 200 milhões de euros e diz que a inflação nos alimentos já não é a de 2023, quando a medida foi criada.",
-      "sources": [
-        {
-          "name": "RTP",
-          "url": "https://www.rtp.pt/noticias/politica/ventura-diz-que-recusa-do-iva-zero-e-uma-traicao-ao-pais-governo-insiste-que-lei-fundamental-esta-do-seu-lado_e1783123"
-        },
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/03/governo-insiste-que-iva-zero-e-pensoes-sao-apenas-recomendacoes-e-afasta-crise-politica/"
+          "url": "https://www.rtp.pt/noticias/politica/medidas-da-oposicao-recusa-de-montenegro-leva-oposicao-a-reacender-discussao-do-orcamento_e1781811"
         },
         {
           "name": "DN",
-          "url": "https://www.dn.pt/pol%C3%ADtica/oe2027-chega-defende-que-rejeitar-iva-zero-traio-ao-pas-ps-recusa-campeonato-de-listas"
+          "url": "https://www.dn.pt/edicao-diaria/leia-aqui-o-dn-desta-sexta-feira-4-de-dezembro"
         }
       ]
     },
     {
-      "id": "n-20261203-habitacao",
+      "id": "n-20261204-orcamento-ue",
       "tema": "economia",
-      "edicao": "tarde",
-      "title": "Casas 60% mais caras desde 2021, e o Banco de Portugal admite risco de correção",
-      "summary": "Dados do INE mostram que o preço mediano por metro quadrado passou de cerca de 1300 para 2076 euros em quatro anos, no mesmo dia em que a vice-governadora do Banco de Portugal falou no risco de os preços caírem.",
-      "body": "Entre 2021 e 2025, as rendas dos novos contratos subiram 47%, e Lisboa tem a renda mediana mais alta das cidades analisadas, perto de 14,6 euros por metro quadrado; Setúbal, Funchal e Sintra foram as que mais encareceram na venda, com subidas acima de 75%. Quem não reside em Portugal paga em média cerca de 35% mais por metro quadrado. Numa conferência em Lisboa, Clara Raposo, do Banco de Portugal, disse que a subida forte e contínua dos preços, somada ao crescimento do crédito às famílias, aumenta o risco de uma correção, embora não preveja uma queda abrupta.",
-      "context": "Uma «correção» é uma descida dos preços depois de um período em que subiram mais depressa do que os rendimentos, e pode deixar famílias com dívidas maiores do que o valor da casa. Os novos empréstimos para habitação até abrandaram ligeiramente em outubro, mas o peso da casa no orçamento continua a ser um dos principais problemas do custo de vida, sobretudo para quem procura casa em Lisboa.",
+      "edicao": "manhã",
+      "title": "Costa apresenta a 11 de dezembro nova proposta para o orçamento europeu até 2034",
+      "summary": "Depois de a primeira versão não ter reunido consenso entre os 27, o presidente do Conselho Europeu vai rever a proposta antes da cimeira que começa a 17 de dezembro.",
+      "body": "A proposta de 21 de novembro previa cerca de 1,58 biliões de euros (a preços de 2025) para 2028–2034, menos 10,2% do que a Comissão tinha proposto, com cortes maiores na competitividade, na ação externa e na defesa e espaço, e mais contidos na coesão e na agricultura. Os chamados frugais, como a Alemanha e os Países Baixos, querem um orçamento ainda menor, enquanto os Amigos da Coesão, entre os quais Portugal, rejeitam novos cortes; Montenegro já disse que a proposta ainda não chega. Para Portugal estão previstos 34,9 mil milhões de euros, cerca de 400 milhões abaixo de versões anteriores.",
+      "context": "O quadro financeiro plurianual é o orçamento de longo prazo da UE: fixa quanto se gasta e em quê durante sete anos, e é daí que saem os fundos de coesão e da política agrícola de que Portugal depende. Precisa da unanimidade dos 27 e do aval do Parlamento Europeu, que já criticou os cortes.",
       "sources": [
         {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/03/preco-das-casas-ficou-60-mais-caro-desde-2021-setubal-lidera-com-subida-de-78/"
-        },
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/03/vice-governadora-do-bdp-alerta-para-risco-de-correcao-na-habitacao/"
+          "name": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/03/costa-apresenta-na-proxima-semana-proposta-revista-para-orcamento-da-uniao-europeia-ate-2034/"
         }
       ]
     },
     {
-      "id": "n-20261203-kyiv",
-      "tema": "internacional",
-      "edicao": "tarde",
-      "title": "Míssil russo atinge centro comercial em Kiev e mata pelo menos quatro pessoas",
-      "summary": "O ataque em Obolon, no norte da capital, fecha três dias seguidos de bombardeamentos pesados contra a Ucrânia, numa altura em que as negociações de paz estão paradas.",
-      "body": "Segundo o presidente da câmara, Vitali Klitschko, o míssil caiu no telhado do centro comercial e provocou um incêndio; 20 pessoas foram levadas para hospitais. Na véspera, os ataques russos tinham matado pelo menos 24 pessoas no país, danificado a Ópera Nacional e atingido ligeiramente a embaixada alemã, enquanto pontes, linhas de comboio e a rede elétrica foram alvo em sete regiões. A Ucrânia respondeu com drones contra uma refinaria no Tartaristão, a mais de mil quilómetros da fronteira.",
-      "context": "Há vários invernos que a Rússia concentra ataques na rede energética ucraniana para deixar as cidades sem luz e aquecimento, e a Ucrânia ataca refinarias para cortar receitas a Moscovo. O secretário de Estado norte-americano, Marco Rubio, avisou ontem que a guerra pode alastrar, lembrando que já caíram mísseis e drones na Polónia e noutros países vizinhos.",
+      "id": "n-20261204-zolgensma",
+      "tema": "saúde",
+      "edicao": "manhã",
+      "title": "Reguladores investigam risco de tumores associado a terapia genética para a atrofia muscular espinhal",
+      "summary": "A FDA e a Agência Europeia do Medicamento estão a avaliar casos de tumores malignos em doentes tratados com o Zolgensma, que custa cerca de dois milhões de euros por dose.",
+      "body": "A FDA abriu a investigação depois de a Novartis lhe comunicar nove casos de tumores malignos, diz que o risco também se aplica a formulações mais recentes e mantém que os benefícios continuam a superar os riscos. Segundo o Infarmed, a EMA recebeu informação sobre dois casos que sugerem que o ADN do vetor se integrou no genoma do doente; em Portugal não há casos notificados. A Novartis diz que a terapia foi dada a mais de 6000 doentes em sete anos e que este risco potencial já consta da informação do medicamento.",
+      "context": "Na atrofia muscular espinhal falta uma proteína (SMN) essencial à sobrevivência dos neurónios motores; o Zolgensma usa um vírus modificado (AAV9) para levar uma cópia funcional do gene, numa única infusão. Estes vetores costumam ficar fora dos cromossomas, por isso a integração no ADN é rara, mas se acontecer no sítio errado pode ativar genes que favorecem o cancro.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre"
+          "name": "Observador (com DN)",
+          "url": "https://observador.pt/2026/12/03/reguladores-dos-eua-e-da-europa-investigam-zolgensma-medicamento-que-ja-foi-o-mais-caro-do-mundo-por-risco-de-desenvolvimento-de-tumores/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261204-talento",
+      "tema": "ciência",
+      "edicao": "manhã",
+      "title": "Bruxelas reforça com 700 milhões o plano para atrair cientistas para a Europa",
+      "summary": "Ursula von der Leyen anunciou mais verbas para o Conselho Europeu de Investigação, no âmbito da iniciativa Escolher a Europa.",
+      "body": "O anúncio foi feito numa conferência em Munique; segundo a presidente da Comissão, o orçamento da iniciativa, lançada em maio de 2025, passou de 500 milhões para 1,85 mil milhões de euros. O programa alargou-se entretanto da investigação à inovação, ao empreendedorismo e ao ensino superior, e a Comissão contabiliza mais de mil milhões investidos pelos Estados-membros em iniciativas próprias. Von der Leyen alertou ainda para ameaças à liberdade académica, dando como exemplo os ataques russos a universidades e laboratórios na Ucrânia.",
+      "context": "O Conselho Europeu de Investigação financia projetos escolhidos apenas pelo mérito científico e as suas bolsas estão entre as mais disputadas da Europa, também em medicina. A UE quer usar estas verbas para competir com os Estados Unidos e a China na captação de investigadores.",
+      "sources": [
+        {
+          "name": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/03/von-der-leyen-anuncia-700-milhoes-de-euros-para-atrair-talento-cientifico-para-uniao-europeia/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261204-palavra",
+      "tema": "sociedade",
+      "edicao": "manhã",
+      "title": "«Habitação» é a palavra do ano de 2026",
+      "summary": "A palavra venceu a votação pública da Porto Editora com um terço dos votos, à frente de «combustível» e «farmar».",
+      "body": "«Habitação» teve 33,5% dos votos, «combustível» 19,2% e «farmar» 9,5%; as outras finalistas foram «eclipse», «exames», «tempestades», «volta», «estreito», «chat» e «drones». A Porto Editora justificou o resultado com o peso que o tema ganhou no debate público e no dia a dia das pessoas, num ano marcado por protestos pelo país. A votação decorreu entre 2 e 30 de novembro.",
+      "context": "A iniciativa existe desde 2009, quando ganhou «esmiuçar», e em 2025 a escolhida foi «apagão», depois do corte geral de eletricidade de abril. Como as finalistas são escolhidas a partir do que mais se disse e escreveu, a lista funciona como um pequeno retrato do ano.",
+      "sources": [
+        {
+          "name": "Jornal de Negócios",
+          "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/habitacao-e-palavra-do-ano"
         }
       ]
     }

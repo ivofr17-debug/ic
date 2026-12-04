@@ -1,31 +1,31 @@
 {
- "updated": "1 dez",
+ "updated": "4 dez",
  "items": [
   {
-   "id": "c-hipertensao-telemedicina",
+   "id": "c-jejum-adolescentes",
    "journal": "JAMA Network Open",
-   "date": "25 nov 2026",
-   "title": "Hipertensão: medir a tensão em casa, com ajuste por telemedicina e comprimido único, baixou mais a pressão do que os cuidados habituais",
-   "pergunta": "Um esquema simplificado — medição da pressão arterial em casa enviada à equipa, revisão por telemedicina a cada duas semanas, ajuste de doses por um algoritmo e comprimidos que juntam vários fármacos num só (combinação fixa) — controla melhor a hipertensão do que o acompanhamento habitual?",
-   "desenho": "Ensaio clínico aleatorizado e aberto (doentes e médicos sabiam o grupo), em 4 centros hospitalares na China, com seguimento de 6 meses. Ambos os grupos receberam um aparelho de medição em casa; o grupo de controlo teve as alterações de medicação decididas pelo médico assistente.",
-   "participantes": "364 adultos dos 18 aos 75 anos com hipertensão essencial (sem causa identificável) já tratada mas com a pressão acima do alvo no consultório: 180 no grupo de intervenção e 184 nos cuidados habituais.",
-   "resultado": "A pressão sistólica (a 'máxima') medida no consultório desceu 9,7 mmHg com a intervenção vs 5,8 mmHg nos cuidados habituais: diferença de −3,9 mmHg (IC 95% −7,5 a −0,3). A diastólica desceu mais 3,1 mmHg (IC 95% −5,6 a −0,7). A proporção com a tensão controlada aos 6 meses foi de 73,3% vs 67,4%, diferença não significativa. Mais doentes deixaram o tratamento por efeitos adversos no grupo de intervenção (8,3% vs 0,5%).",
-   "limitacao": "Durou só 6 meses e foi aberto, por isso não mostra se o efeito se mantém nem se evita enfartes ou AVC; como a intervenção é um pacote, também não se sabe que componente fez a diferença.",
-   "importa": "A hipertensão não controlada é das causas evitáveis mais importantes de doença cardiovascular, e este tipo de seguimento à distância pode ser aplicado nos cuidados de saúde primários.",
-   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857142"
+   "date": "3 dez 2026",
+   "title": "Obesidade na adolescência: comer só numa janela de 8 horas baixou o IMC, mas comer mais cedo não foi claramente melhor do que mais tarde",
+   "pergunta": "Em jovens com obesidade, fazer todas as refeições numa janela de 8 horas mais cedo (7h–15h) reduz mais o peso relativo do que fazê-lo mais tarde (12h–20h)? Esta estratégia chama-se alimentação com restrição horária: não se contam calorias, limita-se só o horário em que se come.",
+   "desenho": "Ensaio clínico aleatorizado (os participantes foram distribuídos ao acaso, 1:1, por um dos dois horários), num único hospital pediátrico nos EUA, durante 24 semanas e sem restrição calórica. A análise seguiu o princípio de intenção de tratar (cada jovem conta no grupo para que foi sorteado, mesmo que não cumpra).",
+   "participantes": "94 jovens dos 12 aos 20 anos (mediana 15,9 anos) com IMC igual ou acima do percentil 95 para a idade e sexo: 48 no horário cedo e 46 no horário tardio. 74 (78,7%) completaram as 24 semanas.",
+   "resultado": "O IMC expresso em percentagem do percentil 95 (medida usada em pediatria porque o IMC normal muda com a idade) desceu 4,7% no grupo cedo (IC 95% −6,4 a −2,9) e 2,8% no grupo tardio (IC 95% −4,6 a −1,1). A diferença entre grupos, de 1,8 pontos a favor do horário cedo (IC 95% −0,2 a 3,9; p = 0,08), não foi estatisticamente significativa.",
+   "limitacao": "Não houve um grupo de controlo com cuidados habituais, por isso não se sabe que parte da descida se deve ao horário restrito e não, por exemplo, ao simples facto de estar num estudo; além disso, a amostra foi pequena (abaixo dos 120 planeados) e cerca de um em cada cinco desistiu.",
+   "importa": "Sugere que limitar o horário das refeições é uma opção praticável em adolescentes com obesidade, mas ainda não prova que funcione melhor do que o acompanhamento habitual nem que a hora do dia faça diferença.",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857288"
   },
   {
-   "id": "c-phda-gravidez",
-   "journal": "BMJ",
-   "date": "25 nov 2026",
-   "title": "Medicamentos para a PHDA durante a gravidez não aumentaram o risco de autismo, PHDA ou outras perturbações do neurodesenvolvimento nos filhos",
-   "pergunta": "As crianças cujas mães tomaram medicamentos para a perturbação de hiperatividade e défice de atenção (PHDA) durante a gravidez têm mais risco de perturbações do neurodesenvolvimento, como autismo, PHDA, deficiência intelectual ou dificuldades de aprendizagem?",
-   "desenho": "Estudo de coorte observacional (acompanha um grupo ao longo do tempo, sem sortear tratamentos) com os registos de saúde nacionais da Dinamarca, Noruega e Suécia, com crianças nascidas entre 2000 e 2021 e seguidas em média 9 a 10 anos. A análise foi ajustada para fatores como a idade, escolaridade e PHDA da mãe, tabagismo na gravidez e outros medicamentos.",
-   "participantes": "3 643 376 crianças, das quais 7595 (0,2%) foram expostas a medicamentos para a PHDA durante a gravidez e 2389 no segundo ou terceiro trimestre; os fármacos mais usados foram o metilfenidato (69%), as anfetaminas (20%) e a atomoxetina (7%).",
-   "resultado": "Nem a exposição em qualquer momento da gravidez nem a exposição no segundo ou terceiro trimestre se associaram a mais risco de perturbações do neurodesenvolvimento, quer no conjunto dos fármacos quer por tipo de medicamento. Houve alguns riscos ligeiramente aumentados para fármacos específicos no fim da gravidez, que os autores admitem poder dever-se ao acaso.",
-   "limitacao": "Sendo observacional, não exclui que fatores não medidos, como a gravidade da PHDA da mãe ou a genética, influenciem os resultados; e, como poucas grávidas estavam expostas, as conclusões são frágeis para as perturbações mais raras.",
-   "importa": "Muitas mulheres com PHDA suspendem a medicação quando engravidam por receio de prejudicar o bebé, e estes dados sugerem que esse receio, por si só, não justifica parar o tratamento.",
-   "url": "https://doi.org/10.1136/bmj-2026-101236"
+   "id": "c-tdcs-phda",
+   "journal": "JAMA Network Open",
+   "date": "3 dez 2026",
+   "title": "PHDA: estimulação elétrica cerebral feita em casa não melhorou a memória de trabalho, mas os pais notaram menos desatenção",
+   "pergunta": "Em crianças e adolescentes com PHDA sem medicação, a estimulação transcraniana por corrente contínua (tDCS: uma corrente elétrica fraca aplicada por elétrodos no couro cabeludo) sobre o córtex pré-frontal dorsolateral, combinada com treino de memória de trabalho, melhora a memória e os sintomas?",
+   "desenho": "Ensaio de fase 2a (exploratório, para testar segurança e sinais de eficácia), aleatorizado, duplamente cego e controlado com estimulação simulada (sham: a corrente só é ligada nos segundos iniciais e finais, para dar a mesma sensação sem efeito). Decorreu em três centros na Alemanha e em Coimbra; cada participante fez 10 sessões em casa, de 20 minutos a 2 mA, com supervisão remota.",
+   "participantes": "44 jovens dos 10 aos 18 anos (mediana 12 anos, 71% rapazes) foram aleatorizados; 38 entraram na análise (17 com estimulação real e 21 com simulada).",
+   "resultado": "No desfecho principal, a precisão num teste de memória de trabalho (n-back, em que é preciso lembrar se um estímulo é igual ao que apareceu n passos antes), não houve diferença: −0,12 (IC 95% −0,45 a 0,22; p = 0,49). A desatenção avaliada pelos pais foi 3,9 pontos mais baixa com a estimulação real (IC 95% −6,08 a −1,72; p = 0,001). Não houve efeitos adversos graves; o mais comum foi comichão.",
+   "limitacao": "Amostra muito pequena e o único resultado positivo foi um desfecho secundário avaliado pelos pais, que perdeu significado estatístico no seguimento depois de corrigido para comparações múltiplas.",
+   "importa": "Mostra que esta técnica pode ser feita em casa com segurança, mas o efeito sobre a PHDA ainda é só uma pista que precisa de ensaios maiores antes de ser alternativa aos fármacos.",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857287"
   }
  ]
 }
