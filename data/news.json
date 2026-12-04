@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T06:29:07+00:00",
+  "updated_at": "2026-12-04T19:09:14+00:00",
   "items": [
     {
       "id": "n-20261204-rubio",
@@ -101,6 +101,51 @@
         {
           "name": "Jornal de Negócios",
           "url": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/habitacao-e-palavra-do-ano"
+        }
+      ]
+    },
+    {
+      "id": "n-20261204-ocde",
+      "tema": "economia",
+      "edicao": "tarde",
+      "title": "OCDE melhora previsão de crescimento de Portugal para 2,3% este ano",
+      "summary": "Nas novas previsões, divulgadas esta sexta-feira, a OCDE subiu o crescimento esperado para 2026 e 2027 e aponta para contas públicas equilibradas nos dois anos.",
+      "body": "A organização espera agora 2,3% de crescimento em 2026 (contra 1,8% em junho), 1,8% em 2027 — abaixo dos 2,1% previstos pelo Governo — e 1,9% em 2028, com a dívida a descer para cerca de 79% do PIB nesse ano. A inflação deverá ficar nos 3,2% este ano, puxada pela energia, e recuar para 2,6% em 2027 e 2% em 2028. O consumo deve sustentar a economia, graças à subida dos salários reais e aos cortes no IRS, enquanto o investimento sente o fim do PRR.",
+      "context": "O Orçamento do Estado para 2027 começou com um pequeno excedente previsto, mas o Governo passou a admitir um défice de 0,2% depois das alterações aprovadas no Parlamento. A recuperação deste ano veio sobretudo do segundo trimestre, depois de as tempestades do início do ano terem travado a atividade.",
+      "sources": [
+        {
+          "name": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/ocde-reve-em-alta-crescimento-da-economia-portuguesa-e-preve-saldo-orcamental-nulo-este-ano-e-no-proximo/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261204-continuados",
+      "tema": "saúde",
+      "edicao": "tarde",
+      "title": "Fecharam 244 camas de cuidados continuados em 2026, o número mais alto desde 2021",
+      "summary": "Segundo a Associação Nacional de Cuidados Continuados, a falta de vagas agravou-se este ano, sobretudo em Lisboa e Vale do Tejo.",
+      "body": "Só nos últimos três meses encerraram mais de 40 lugares, e em seis anos foram 682 camas, a maioria de internamentos de longa duração. A associação diz que só o Norte e o Centro melhoraram e que algumas obras financiadas pelo PRR ficaram sem verbas por falharem os prazos. Em novembro já tinha pedido ao Governo que pague um valor considerado justo às unidades para reabrir as camas fechadas.",
+      "context": "No fim de outubro, cerca de 1200 doentes com alta clínica continuavam internados em hospitais do SNS à espera de vaga na Rede Nacional de Cuidados Continuados Integrados. Estes internamentos ditos sociais ocupam camas hospitalares e são uma das causas apontadas para a pressão nas urgências.",
+      "sources": [
+        {
+          "name": "Observador (Lusa)",
+          "url": "https://observador.pt/2026/12/04/fecharam-244-camas-de-cuidados-continuados-em-2026/"
+        }
+      ]
+    },
+    {
+      "id": "n-20261204-sarov",
+      "tema": "internacional",
+      "edicao": "tarde",
+      "title": "Cinco mortos num incidente num centro de investigação nuclear russo",
+      "summary": "O instituto de física experimental de Sarov, que pertence à Rosatom, confirmou cinco mortos sem explicar o que aconteceu.",
+      "body": "O centro descreveu apenas um «incidente», disse que a área afetada não trabalha com material nuclear e garantiu que não há risco para as pessoas nem para o ambiente. Os serviços de emergência indicaram que a radiação se mantém em níveis normais e as autoridades locais dizem que o centro funciona normalmente. As causas e a hora do acidente não foram divulgadas.",
+      "context": "Sarov é uma cidade fechada a cerca de 400 quilómetros de Moscovo e o instituto, conhecido pela sigla VNIIEF, é o principal centro de conceção de armas nucleares da Rússia desde a era soviética. Não é a primeira vez que a Rosatom perde funcionários num acidente pouco explicado: em 2019, cinco morreram numa explosão durante um teste de armas no mar Branco.",
+      "sources": [
+        {
+          "name": "Al Jazeera (com Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre"
         }
       ]
     }
