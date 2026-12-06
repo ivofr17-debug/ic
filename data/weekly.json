@@ -1,358 +1,387 @@
 {
-  "week_of": "2026-11-30",
-  "poems": [
-    {
-      "title": "Autopsicografia",
-      "author": "Fernando Pessoa",
-      "source": "Presença, 1932",
-      "text": "O poeta é um fingidor.\nFinge tão completamente\nQue chega a fingir que é dor\nA dor que deveras sente.\n\nE os que lêem o que escreve,\nNa dor lida sentem bem,\nNão as duas que ele teve,\nMas só a que eles não têm.\n\nE assim nas calhas da roda\nGira, a entreter a razão,\nEsse comboio de corda\nQue se chama o coração."
-    },
-    {
-      "title": "Soneto 18",
-      "author": "William Shakespeare",
-      "source": "Shake-speares Sonnets, 1609",
-      "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date:\n\nSometime too hot the eye of heaven shines,\nAnd often is his gold complexion dim'd,\nAnd every fair from fair sometime declines,\nBy chance, or nature's changing course, untrim'd:\n\nBut thy eternal summer shall not fade\nNor lose possession of that fair thou ow'st,\nNor shall death brag thou wandr'st in his shade,\nWhen in eternal lines to time thou grow'st,\n\nSo long as men can breathe or eyes can see,\nSo long lives this, and this gives life to thee."
-    },
-    {
-      "title": "O Palácio da Ventura",
-      "author": "Antero de Quental",
-      "source": "Sonetos Completos, 1886",
-      "text": "Sonho que sou um cavaleiro andante.\nPor desertos, por sóis, por noite escura,\nPaladino do amor, busco anelante\nO palácio encantado da Ventura!\n\nMas já desmaio, exausto e vacilante,\nQuebrada a espada já, rota a armadura...\nE eis que súbito o avisto, fulgurante\nNa sua pompa e aérea formosura!\n\nCom grandes golpes bato à porta e brado:\nEu sou o Vagabundo, o Deserdado...\nAbri-vos, portas d'ouro, ante meus ais!\n\nAbrem-se as portas d'ouro, com fragor...\nMas dentro encontro só, cheio de dor,\nSilêncio e escuridão – e nada mais!"
-    },
-    {
-      "title": "Correspondances",
-      "author": "Charles Baudelaire",
-      "source": "Les Fleurs du mal, 1857",
-      "text": "La Nature est un temple où de vivants piliers\nLaissent parfois sortir de confuses paroles ;\nL'homme y passe à travers des forêts de symboles\nQui l'observent avec des regards familiers.\n\nComme de longs échos qui de loin se confondent\nDans une ténébreuse et profonde unité,\nVaste comme la nuit et comme la clarté,\nLes parfums, les couleurs et les sons se répondent.\n\nIl est des parfums frais comme des chairs d'enfants,\nDoux comme les hautbois, verts comme les prairies,\n— Et d'autres, corrompus, riches et triomphants,\n\nAyant l'expansion des choses infinies,\nComme l'ambre, le musc, le benjoin et l'encens,\nQui chantent les transports de l'esprit et des sens."
-    },
-    {
-      "title": "Alma minha gentil, que te partiste",
-      "author": "Luís de Camões",
-      "source": "Rimas, 1595",
-      "text": "Alma minha gentil, que te partiste\nTão cedo desta vida, descontente,\nRepousa lá no Céu eternamente\nE viva eu cá na terra sempre triste.\n\nSe lá no assento etéreo, onde subiste,\nMemória desta vida se consente,\nNão te esqueças daquele amor ardente\nQue já nos olhos meus tão puro viste.\n\nE se vires que pode merecer-te\nAlgũa cousa a dor que me ficou\nDa mágoa, sem remédio, de perder-te,\n\nRoga a Deus, que teus anos encurtou,\nQue tão cedo de cá me leve a ver-te,\nQuão cedo de meus olhos te levou."
-    },
-    {
-      "title": "Bright star",
-      "author": "John Keats",
-      "source": "escrito c. 1819, publicado em 1838",
-      "text": "Bright star, would I were stedfast as thou art—\nNot in lone splendour hung aloft the night,\nAnd watching, with eternal lids apart,\nLike nature's patient sleepless Eremite,\n\nThe moving waters at their priestlike task\nOf pure ablution round earth's human shores,\nOr gazing on the new soft-fallen masque\nOf snow upon the mountains and the moors—\n\nNo—yet still stedfast, still unchangeable,\nPillow'd upon my fair love's ripening breast,\nTo feel for ever its soft fall and swell,\nAwake for ever in a sweet unrest,\n\nStill, still to hear her tender-taken breath,\nAnd so live ever—or else swoon to death."
-    },
-    {
-      "title": "Ozymandias",
-      "author": "Percy Bysshe Shelley",
-      "source": "The Examiner, 1818",
-      "text": "I met a traveller from an antique land\nWho said: \"Two vast and trunkless legs of stone\nStand in the desert... Near them, on the sand,\nHalf sunk, a shattered visage lies, whose frown,\nAnd wrinkled lip, and sneer of cold command,\nTell that its sculptor well those passions read\nWhich yet survive, stamped on these lifeless things,\nThe hand that mocked them and the heart that fed;\nAnd on the pedestal these words appear:\n'My name is Ozymandias, king of kings:\nLook on my works, ye Mighty, and despair!'\nNothing beside remains. Round the decay\nOf that colossal wreck, boundless and bare\nThe lone and level sands stretch far away.\""
-    }
+ "week_of": "2026-12-07",
+ "poems": [
+  {
+   "title": "Sete anos de pastor Jacob servia",
+   "author": "Luís de Camões",
+   "source": "Rimas, 1595",
+   "text": "Sete anos de pastor Jacob servia\nLabão, pai de Raquel, serrana bela;\nmas não servia ao pai, servia a ela,\ne a ela só por prémio pretendia.\n\nOs dias, na esperança de um só dia,\npassava, contentando-se com vê-la;\nporém o pai, usando de cautela\nem lugar de Raquel lhe dava Lia.\n\nVendo o triste pastor que com enganos\nlhe fora assi negada a sua pastora,\ncomo se a não tivera merecida;\n\ncomeça de servir outros sete anos,\ndizendo: — Mais servira, se não fora\npara tão longo amor tão curta a vida."
+  },
+  {
+   "title": "Remember",
+   "author": "Christina Rossetti",
+   "source": "Goblin Market and Other Poems, 1862",
+   "text": "Remember me when I am gone away,\nGone far away into the silent land;\nWhen you can no more hold me by the hand,\nNor I half turn to go yet turning stay.\nRemember me when no more day by day\nYou tell me of our future that you plann'd:\nOnly remember me; you understand\nIt will be late to counsel then or pray.\nYet if you should forget me for a while\nAnd afterwards remember, do not grieve:\nFor if the darkness and corruption leave\nA vestige of the thoughts that once I had,\nBetter by far you should forget and smile\nThan that you should remember and be sad."
+  },
+  {
+   "title": "De Tarde",
+   "author": "Cesário Verde",
+   "source": "O Livro de Cesário Verde, 1887",
+   "text": "Naquele pic-nic de burguesas,\nHouve uma coisa simplesmente bela,\nE que, sem ter história nem grandezas,\nEm todo o caso dava uma aguarela.\n\nFoi quando tu, descendo do burrico,\nFoste colher, sem imposturas tolas,\nA um granzoal azul de grão-de-bico\nUm ramalhete rubro de papoulas.\n\nPouco depois, em cima duns penhascos,\nNós acampamos, inda o Sol se via;\nE houve talhadas de melão, damascos,\nE pão-de-ló molhado em malvasia.\n\nMas, todo púrpuro a sair da renda\nDos teus dois seios como duas rolas,\nEra o supremo encanto da merenda\nO ramalhete rubro das papoulas!"
+  },
+  {
+   "title": "When You Are Old",
+   "author": "W. B. Yeats",
+   "source": "The Rose, 1893",
+   "text": "When you are old and grey and full of sleep,\nAnd nodding by the fire, take down this book,\nAnd slowly read, and dream of the soft look\nYour eyes had once, and of their shadows deep;\n\nHow many loved your moments of glad grace,\nAnd loved your beauty with love false or true,\nBut one man loved the pilgrim soul in you,\nAnd loved the sorrows of your changing face;\n\nAnd bending down beside the glowing bars,\nMurmur, a little sadly, how Love fled\nAnd paced upon the mountains overhead\nAnd hid his face amid a crowd of stars."
+  },
+  {
+   "title": "Fanatismo",
+   "author": "Florbela Espanca",
+   "source": "Livro de Soror Saudade, 1923",
+   "text": "Minh'alma, de sonhar-te, anda perdida.\nMeus olhos andam cegos de te vêr!\nNão és sequer razão do meu viver,\nPois que tu és já toda a minha vida!\n\nNão vejo nada assim enlouquecida...\nPasso no mundo, meu Amôr, a lêr\nNo misterioso livro do teu sêr\nA mesma história tantas vezes lida!\n\n«Tudo no mundo é fragil, tudo passa...»\nQuando me dizem isto, toda a graça\nDuma bôca divina fala em mim!\n\nE, olhos postos em ti, digo de rastros:\n«Ah! Podem voar mundos, morrer astros,\nQue tu és como Deus: Principio e Fim!...»"
+  },
+  {
+   "title": "Já Bocage não sou!…",
+   "author": "Manuel Maria Barbosa du Bocage",
+   "source": "Sonetos, c. 1805",
+   "text": "Já Bocage não sou!... À cova escura\nMeu estro vai parar desfeito em vento...\nEu aos Céus ultrajei! O meu tormento\nLeve me torne sempre a terra dura:\n\nConheço agora já quão vã figura\nEm prosa e verso fez meu louco intento;\nMusa!... Tivera algum merecimento\nSe um raio da razão seguisse pura!\n\nEu me arrependo; a língua quase fria\nBrade em alto pregão à mocidade,\nQue atrás do som fantástico corria:\n\nOutro Aretino fui... A santidade\nManchei!... Oh! Se me creste, gente impia,\nRasga meus versos, crê na eternidade!"
+  },
+  {
+   "title": "Mar Português",
+   "author": "Fernando Pessoa",
+   "source": "Mensagem, 1934 (grafia original)",
+   "text": "Ó mar salgado, quanto do teu sal\nSão lágrimas de Portugal!\nPor te cruzarmos, quantas mães choraram,\nQuantos filhos em vão rezaram!\nQuantas noivas ficaram por casar\nPara que fosses nosso, ó mar!\n\nValeu a pena? Tudo vale a pena\nSe a alma não é pequena.\nQuem quere passar além do Bojador\nTem que passar além da dor.\nDeus ao mar o perigo e o abysmo deu,\nMas nelle é que espelhou o céu."
+  }
+ ],
+ "obras": [
+  {
+   "id": "o-henrietta-lacks",
+   "kind": "Livro",
+   "title": "A Vida Imortal de Henrietta Lacks",
+   "author": "Rebecca Skloot",
+   "year": "2010",
+   "teaser": "Em 1951, médicos do Johns Hopkins tiraram células do tumor de uma mulher de 31 anos sem lhe pedir autorização. Essas células ainda hoje se dividem em laboratórios de todo o mundo — e a família só soube mais de 20 anos depois.",
+   "context": [
+    "Henrietta Lacks morreu de cancro do colo do útero. As células da biópsia, chamadas HeLa, foram as primeiras células humanas a multiplicar-se sem parar em cultura, no laboratório de George Gey. Skloot conta a história da ciência que nasceu delas e da família, pobre e sem acesso aos lucros, que ficou para trás.",
+    "É jornalismo de ciência, escrito ao longo de mais de uma década de entrevistas com os filhos de Henrietta. Foi um dos livros de não-ficção mais lidos da sua década e é muitas vezes usado em cursos de bioética.",
+    "As células HeLa ajudaram a criar a vacina da poliomielite e entram na história do tamoxifeno, da quimioterapia e da fertilização in vitro. O livro é o caso perfeito para pensar em consentimento informado, propriedade de amostras biológicas e confiança entre doentes e investigadores."
+   ],
+   "image": null,
+   "link": null
+  },
+  {
+   "id": "o-gross-clinic",
+   "kind": "Pintura",
+   "title": "A Clínica Gross",
+   "author": "Thomas Eakins",
+   "year": "1875",
+   "teaser": "Um cirurgião de cabelo branco vira-se para a plateia com o bisturi ensanguentado na mão, enquanto a equipa lhe abre a coxa de um doente. A comissão da grande exposição de 1876 achou-a demasiado chocante para a galeria de arte.",
+   "context": [
+    "Samuel D. Gross, um dos cirurgiões mais famosos de Filadélfia, dá uma aula enquanto opera uma osteomielite (infeção do osso) da coxa. Um assistente aplica clorofórmio ao doente; uma mulher, provavelmente a mãe, tapa a cara. Eakins pintou-se a si próprio na bancada, a desenhar.",
+    "Eakins era um pintor realista de Filadélfia e quis mostrar com esta tela tudo o que sabia fazer. O quadro, enorme (2,4 m de altura), acabou na exposição de um hospital militar modelo e não na de arte; a Jefferson Medical College recebeu-o em 1878. Desde 2007 pertence à Pennsylvania Academy of the Fine Arts e ao Philadelphia Museum of Art, que o compraram com a ajuda de mais de 3400 doadores.",
+    "É um retrato da cirurgia mesmo antes da assepsia: operam de casaco, sem luvas nem máscara, num anfiteatro cheio de estudantes. Compara-a com uma fotografia de um bloco operatório atual — e com A Lição de Anatomia de Rembrandt."
+   ],
+   "image": null,
+   "link": {
+    "label": "Ver na PAFA",
+    "url": "https://pafa.org/museum/collection/item/portrait-dr-samuel-d-gross-gross-clinic"
+   }
+  },
+  {
+   "id": "o-dia-do-eter",
+   "kind": "História",
+   "title": "«Meus senhores, isto não é uma fraude»",
+   "author": "Boston, EUA, 1846",
+   "year": "1846",
+   "teaser": "Numa manhã de outubro, um dentista pôs um doente a respirar vapores de éter num anfiteatro cheio de médicos céticos. O cirurgião cortou-lhe o pescoço — e o doente não gritou.",
+   "context": [
+    "A 16 de outubro de 1846, no Massachusetts General Hospital, William Morton anestesiou com éter Edward Gilbert Abbott, um pintor de casas. O cirurgião John Collins Warren tirou-lhe um tumor do pescoço, com uma incisão abaixo da mandíbula, e no fim disse à plateia: «Gentlemen, this is no humbug».",
+    "Até aí, operar era uma corrida contra a dor e o choque, e os cirurgiões eram valorizados pela rapidez. O anfiteatro ficou conhecido como Ether Dome. Morton quis o crédito todo, mas houve disputas: o médico Crawford Long já tinha usado éter em cirurgias em 1842, sem o publicar.",
+    "É o dia que muitos consideram o nascimento da anestesia moderna, ainda hoje celebrado como Ether Day. Lembra também que uma descoberta só muda a medicina quando é demonstrada e publicada."
+   ],
+   "image": null,
+   "link": null
+  },
+  {
+   "id": "o-contos-montanha",
+   "kind": "Livro",
+   "title": "Contos da Montanha",
+   "author": "Miguel Torga",
+   "year": "1941",
+   "teaser": "Contos curtos e duros sobre gente de Trás-os-Montes: pastores, contrabandistas, mulheres que esperam. Quem os escreveu passava os dias a observar ouvidos e gargantas num consultório em Coimbra.",
+   "context": [
+    "São histórias de aldeias isoladas, onde a terra, a fome, o orgulho e a religião decidem tudo. Torga voltou ao mesmo mundo em Novos Contos da Montanha (1944).",
+    "Miguel Torga é o pseudónimo de Adolfo Correia da Rocha (1907–1995), nascido em São Martinho de Anta. Aos 13 anos foi mandado para uma fazenda de café de um tio no Brasil; voltou, estudou medicina em Coimbra e foi otorrinolaringologista a partir de 1941. Recebeu o primeiro Prémio Camões, em 1989.",
+    "É a prova de que se pode ser médico e um dos grandes escritores do país. E muitos dos doentes que vais ver nas consultas vêm deste Portugal interior que Torga descreve."
+   ],
+   "image": null,
+   "link": null
+  },
+  {
+   "id": "o-goya-arrieta",
+   "kind": "Pintura",
+   "title": "Autorretrato com o Dr. Arrieta",
+   "author": "Francisco de Goya",
+   "year": "1820",
+   "teaser": "Goya pintou-se quase a morrer, agarrado aos lençóis, enquanto o seu médico o ampara e lhe chega um copo aos lábios. É um quadro de agradecimento.",
+   "context": [
+    "No fim de 1819, Goya, já surdo há décadas, teve uma «doença aguda e perigosa». O amigo e médico Eugenio García Arrieta tratou-o e salvou-o. Na inscrição em baixo, Goya agradece-lhe o acerto e o cuidado e diz que pintou a tela aos 73 anos.",
+    "Foi pintado em 1820 e está hoje no Minneapolis Institute of Art. Atrás da cama aparecem figuras escuras que muitos ligam às Pinturas Negras que Goya faria a seguir; outros leem o quadro como uma imagem de esperança. Goya viveu ainda cerca de oito anos.",
+    "É talvez o retrato mais bonito da relação médico-doente na história da arte, pintado do lado de quem está na cama. Arrieta, aliás, partiu nesse mesmo ano para África para estudar a peste."
+   ],
+   "image": null,
+   "link": {
+    "label": "Ver no Minneapolis Institute of Art",
+    "url": "https://collections.artsmia.org/art/1226/self-portrait-with-dr-arrieta-francisco-jose-de-goya-y-lucientes"
+   }
+  },
+  {
+   "id": "o-expedicao-balmis",
+   "kind": "História",
+   "title": "A vacina que atravessou o oceano em braços de crianças",
+   "author": "Espanha, América e Ásia, 1803–1806",
+   "year": "1803",
+   "teaser": "Como levar uma vacina através do Atlântico sem frigoríficos? Em 1803, um médico espanhol embarcou 22 órfãos e passou a infeção de um para o outro durante a viagem.",
+   "context": [
+    "A 30 de novembro de 1803 a corveta María Pita saiu da Corunha com o médico Francisco Javier de Balmis e 22 rapazes órfãos, dos 3 aos 10 anos. A vacina de Jenner só se mantinha viva numa infeção ativa, por isso vacinavam-se duas crianças de cada vez e, dias depois, usava-se a pústula delas para vacinar as seguintes.",
+    "A expedição passou pelas Canárias, Porto Rico, Venezuela, Cuba e México; daí atravessou o Pacífico até às Filipinas, com mais 25 órfãos mexicanos, e chegou à China. Isabel Zendal, reitora do orfanato da Corunha, cuidou das crianças durante a viagem. O próprio Jenner escreveu que a história não tinha exemplo de filantropia tão nobre e tão vasto.",
+    "É considerada a primeira campanha internacional de vacinação. Também levanta perguntas que continuam atuais: a ética de usar crianças sem família como «frigorífico vivo» e o que é preciso para levar uma vacina a quem está longe."
+   ],
+   "image": null,
+   "link": null
+  },
+  {
+   "id": "o-meditacoes",
+   "kind": "Livro",
+   "title": "Meditações",
+   "author": "Marco Aurélio",
+   "year": "c. 170–180",
+   "teaser": "O homem mais poderoso do mundo escrevia à noite, num acampamento militar, notas para si próprio sobre como não se deixar levar pela raiva, pela vaidade e pelo medo da morte. Nunca as quis publicar.",
+   "context": [
+    "São 12 livros de apontamentos curtos, escritos em grego pelo imperador romano, em boa parte durante as campanhas na fronteira do Danúbio. Não têm título original: o manuscrito chama-lhes «Coisas para si mesmo».",
+    "Marco Aurélio seguia o estoicismo, a filosofia que ensina a distinguir o que depende de nós do que não depende. O seu reinado foi marcado por guerras e por uma grande epidemia, e o médico Galeno, o autor mais influente da medicina durante séculos, serviu na sua corte.",
+    "Lê-se aos bocados, um parágrafo por dia. É um bom antídoto para épocas de exames e, mais tarde, para turnos difíceis: muitos médicos citam-no quando falam de lidar com a incerteza e com a morte."
+   ],
+   "image": null,
+   "link": null
+  }
+ ],
+ "aprende": [
+  {
+   "id": "a-estacoes",
+   "serie": "",
+   "part": 1,
+   "total": 1,
+   "minutes": 2,
+   "title": "As estações do ano não acontecem porque a Terra se afasta do Sol",
+   "body": "O eixo da Terra está inclinado cerca de 23,4°. Ao longo do ano, cada hemisfério passa meses virado mais para o Sol: recebe a luz mais a pique e tem dias mais longos — é verão. Seis meses depois acontece o contrário.",
+   "example_label": "Exemplo",
+   "example": "No início de janeiro a Terra está no ponto da órbita mais próximo do Sol. Mesmo assim, é pleno inverno em Lisboa e pleno verão em Sydney.",
+   "note": "O solstício de dezembro, por volta de 21, é o dia mais curto do ano no hemisfério norte."
+  },
+  {
+   "id": "a-sal-gelo",
+   "serie": "",
+   "part": 1,
+   "total": 1,
+   "minutes": 2,
+   "title": "Porque é que se deita sal nas estradas geladas",
+   "body": "Água com sal dissolvido só congela abaixo de 0 °C: as partículas dissolvidas dificultam que as moléculas de água se arrumem em cristais de gelo. O sal dissolve-se na película de água à superfície do gelo e transforma-a em salmoura, que continua líquida.",
+   "example_label": "Exemplo",
+   "example": "Num gelado feito em casa, mistura-se gelo com sal à volta do recipiente: a mistura fica bem abaixo de 0 °C e congela as natas mais depressa do que gelo sozinho.",
+   "note": "É também por isso que a água do mar congela a cerca de −2 °C. Com frio muito intenso, o sal comum deixa de chegar."
+  },
+  {
+   "id": "a-bruto-liquido",
+   "serie": "O teu primeiro salário",
+   "part": 1,
+   "total": 3,
+   "minutes": 2,
+   "title": "O salário que te anunciam é bruto — o que recebes é menos",
+   "body": "Do salário bruto saem dois descontos: 11% para a Segurança Social e a retenção na fonte de IRS, que depende do valor que ganhas e da tua situação familiar. O que cai na conta é o líquido.",
+   "example_label": "Exemplo (números simplificados)",
+   "example": "Bruto de 1000 €: saem 110 € para a Segurança Social e, imagina, 50 € de retenção de IRS. Recebes cerca de 840 €.",
+   "note": "Esses 11% contam para a tua reforma e dão-te direito a subsídio de doença, de desemprego e parental."
+  },
+  {
+   "id": "a-tsu-empresa",
+   "serie": "O teu primeiro salário",
+   "part": 2,
+   "total": 3,
+   "minutes": 2,
+   "title": "A empresa paga à Segurança Social mais do que tu",
+   "body": "No regime geral, além dos 11% que te descontam, a entidade empregadora paga mais 23,75% sobre o teu salário bruto. Ao todo, 34,75% do bruto vai para a Segurança Social.",
+   "example_label": "Exemplo",
+   "example": "Um salário bruto de 1000 € custa à empresa pelo menos 1237,50 € por mês, antes de seguros e outros custos.",
+   "note": "É por isso que, numa negociação, o «custo para a empresa» é sempre bem maior do que o bruto que vês no contrato."
+  },
+  {
+   "id": "a-14-meses",
+   "serie": "O teu primeiro salário",
+   "part": 3,
+   "total": 3,
+   "minutes": 2,
+   "title": "Em Portugal, o salário anual divide-se em 14 pagamentos",
+   "body": "Além dos 12 salários, o Código do Trabalho dá direito a um subsídio de Natal, igual a um mês de retribuição e pago até 15 de dezembro, e a um subsídio de férias, pago antes de as gozares.",
+   "example_label": "Exemplo",
+   "example": "Com 1000 € brutos por mês recebes 14 000 € brutos por ano. Se entrares em julho, o subsídio de Natal desse ano é proporcional: cerca de metade.",
+   "note": "Numa oferta de emprego, confirma se o valor é mensal (×14) ou anual — a diferença é grande."
+  },
+  {
+   "id": "a-formar-governo",
+   "serie": "",
+   "part": 1,
+   "total": 1,
+   "minutes": 2,
+   "title": "Nas legislativas não se vota no primeiro-ministro",
+   "body": "Elegem-se deputados. Depois, o Presidente da República ouve os partidos com assento parlamentar e, tendo em conta os resultados, nomeia o primeiro-ministro, que escolhe os ministros. O Governo apresenta o seu Programa à Assembleia da República — e cai se o Parlamento não o aprovar.",
+   "example_label": "Exemplo",
+   "example": "Em 2015, a coligação PSD/CDS foi a mais votada e formou governo, mas o Programa foi rejeitado no Parlamento. O PS formou então governo com o apoio parlamentar de BE, PCP e PEV.",
+   "note": "Um Governo também cai se a Assembleia aprovar uma moção de censura por maioria absoluta ou se rejeitar um voto de confiança."
+  },
+  {
+   "id": "a-inflacao-2",
+   "serie": "",
+   "part": 1,
+   "total": 1,
+   "minutes": 2,
+   "title": "Porque é que o BCE quer 2% de inflação, e não 0%",
+   "body": "Uma pequena inflação positiva funciona como margem de segurança contra a deflação, que é mais difícil de combater porque as taxas de juro não podem descer muito abaixo de zero. Além disso, os índices de preços tendem a exagerar ligeiramente a inflação e os salários raramente descem.",
+   "example_label": "Exemplo",
+   "example": "Se o alvo fosse 0%, uma crise podia facilmente empurrar os preços para queda contínua: as pessoas adiam compras, as empresas vendem menos e cortam empregos.",
+   "note": "O alvo é simétrico e a médio prazo: inflação persistentemente abaixo de 2% preocupa o BCE tanto como acima."
+  }
+ ],
+ "radar": {
+  "updated": "domingo, 6 dez",
+  "urgent": [],
+  "items": [
+   {
+    "id": "r-vbc",
+    "kind": "Estágio de verão",
+    "title": "Vienna BioCenter Summer School 2027",
+    "status": "Fecha a 11 jan",
+    "detail": "Nove semanas de investigação paga em Viena (cerca de 820 € líquidos por mês, alojamento e viagem pagos). Pede pelo menos dois anos de curso completos e é para ciências da vida: medicina não é referida, por isso confirma antes de te candidatares.",
+    "url": "https://training.vbc.ac.at/summer-school/"
+   },
+   {
+    "id": "r-amgen-cambridge",
+    "kind": "Estágio de verão",
+    "title": "Amgen Scholars Europe — Universidade de Cambridge",
+    "status": "Fecha a 1 fev",
+    "detail": "Programa de investigação pago de 5 jul a 4 set de 2027, com o simpósio europeu incluído. Para estudantes de licenciatura numa universidade europeia; a página de elegibilidade aceitava estudantes de medicina antes de terminarem o 4.º ano.",
+    "url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/eligibility"
+   },
+   {
+    "id": "r-amgen-europa",
+    "kind": "Estágio de verão",
+    "title": "Amgen Scholars Europe — ETH Zurique, Instituto Pasteur, Karolinska, LMU Munique",
+    "status": "Fecha a 1 fev",
+    "detail": "Os mesmos estágios de verão pagos noutras quatro instituições (de finais de junho/julho a início de setembro de 2027), para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma no site de cada instituição.",
+    "url": "https://amgenscholars.com/europe-programme"
+   },
+   {
+    "id": "r-gimm",
+    "kind": "Estágio",
+    "title": "Estágios no GIMM — Gulbenkian Institute for Molecular Medicine",
+    "status": "Candidaturas abertas todo o ano",
+    "detail": "Estágios de investigação em Lisboa para estudantes de licenciatura e mestrado: primeiro arranjas um laboratório com vaga, depois candidatas-te. O acordo com a faculdade pode levar até 6 meses — para o verão, convém começar já.",
+    "url": "https://gimm.pt/?p=217"
+   },
+   {
+    "id": "r-embl",
+    "kind": "Estágio",
+    "title": "Estágios de licenciatura no EMBL",
+    "status": "Candidaturas abertas todo o ano",
+    "detail": "Escreves diretamente ao líder do grupo com CV, motivação e datas. Bolsa e alojamento dependem do laboratório.",
+    "url": "https://www.embl.org/about/info/undergraduates/how-to-apply/"
+   },
+   {
+    "id": "r-aims",
+    "kind": "Congresso",
+    "title": "AIMS Meeting 2027 — Lisboa",
+    "status": "8–11 abr 2027 · inscrições por anunciar",
+    "detail": "Congresso internacional de estudantes de medicina em Lisboa, com competição científica para participantes. Os prazos de resumos ainda não foram publicados.",
+    "url": "https://www.aimsmeeting.org/"
+   },
+   {
+    "id": "r-gulbenkian-nt",
+    "kind": "Bolsa",
+    "title": "Bolsas Gulbenkian Novos Talentos",
+    "status": "Edição 2027 por anunciar (em 2026: 1–30 set)",
+    "detail": "Até 4500 € por ano para alunos do 2.º ao 4.º ano com média mínima de 16,5. As áreas são ciências básicas, humanidades e ciências sociais — medicina não aparece na lista, por isso confirma com a Gulbenkian.",
+    "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2025/05/Regulamento-Bolsa-Gulbenkian-Novos-Talentos-2026.pdf"
+   },
+   {
+    "id": "r-imed",
+    "kind": "Congresso",
+    "title": "iMed Conference — Lisboa",
+    "status": "Edição 2027 por anunciar",
+    "detail": "Congresso da associação de estudantes da NOVA Medical School, com competições científicas. A última edição anunciada na página da faculdade foi em outubro.",
+    "url": "https://www.nms.unl.pt/en-us/faculty/news-and-events/events/detalhe/eventid/17998"
+   }
+  ]
+ },
+ "historico": {
+  "poemas": [
+   "Ser Poeta — Florbela Espanca",
+   "Para ser grande, sê inteiro — Ricardo Reis (Fernando Pessoa)",
+   "Amor é um fogo que arde sem se ver — Luís de Camões",
+   "\"Hope\" is the thing with feathers — Emily Dickinson",
+   "Na mão de Deus — Antero de Quental",
+   "Inscripção — Camilo Pessanha",
+   "Fim — Mário de Sá-Carneiro",
+   "Autopsicografia — Fernando Pessoa",
+   "Soneto 18 — William Shakespeare",
+   "O Palácio da Ventura — Antero de Quental",
+   "Correspondances — Charles Baudelaire",
+   "Alma minha gentil, que te partiste — Luís de Camões",
+   "Bright star — John Keats",
+   "Ozymandias — Percy Bysshe Shelley",
+   "Sete anos de pastor Jacob servia — Luís de Camões",
+   "Remember — Christina Rossetti",
+   "De Tarde — Cesário Verde",
+   "When You Are Old — W. B. Yeats",
+   "Fanatismo — Florbela Espanca",
+   "Já Bocage não sou!… — Manuel Maria Barbosa du Bocage",
+   "Mar Português — Fernando Pessoa"
   ],
   "obras": [
-    {
-      "id": "o-frankenstein",
-      "kind": "Livro",
-      "title": "Frankenstein",
-      "author": "Mary Shelley",
-      "year": "1818",
-      "teaser": "Um estudante de ciências descobre como dar vida a matéria morta — e foge, horrorizado, da criatura que fez. Mary Shelley começou a escrevê-lo com 18 anos.",
-      "context": [
-        "Victor Frankenstein constrói um ser a partir de restos de cadáveres e abandona-o no momento em que ele abre os olhos. A criatura, inteligente e rejeitada por todos, acaba por se vingar de quem a criou.",
-        "Nasceu de um desafio entre amigos para escrever histórias de fantasmas, num verão chuvoso junto ao lago de Genebra. Na época discutiam-se as experiências com eletricidade em corpos mortos, e o livro é muitas vezes considerado o primeiro romance de ficção científica.",
-        "É talvez o livro mais citado em discussões de ética médica: o que deve um criador àquilo que cria, e onde está o limite entre poder fazer e dever fazer."
-      ],
-      "image": null,
-      "link": null
-    },
-    {
-      "id": "o-crianca-doente",
-      "kind": "Pintura",
-      "title": "A Criança Doente",
-      "author": "Edvard Munch",
-      "year": "1885–86",
-      "teaser": "Uma rapariga ruiva, encostada a uma almofada branca, olha para longe; ao lado, uma mulher baixa a cabeça. Munch pintou e raspou esta tela vezes sem conta antes de a mostrar.",
-      "context": [
-        "A tela recorda os últimos momentos da irmã mais velha de Munch, Sophie, que morreu de tuberculose em 1877, com 15 anos. A dificuldade em respirar está no próprio quadro: ela aparece amparada para conseguir respirar.",
-        "Quando foi exposta em Kristiania (hoje Oslo), em 1886, a crítica achou-a inacabada. Hoje é considerada a obra com que Munch se afirmou. O original está no Nasjonalmuseet, em Oslo, e Munch voltou ao tema em mais cinco pinturas ao longo de 40 anos.",
-        "É um retrato da tuberculose antes dos antibióticos, quando entrava nas famílias e levava os mais novos. Ajuda a perceber o peso que a doença teve na arte e na medicina do século XIX."
-      ],
-      "image": null,
-      "link": {
-        "label": "Ver no Nasjonalmuseet",
-        "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00839"
-      }
-    },
-    {
-      "id": "o-semmelweis",
-      "kind": "História",
-      "title": "Semmelweis e as mãos lavadas",
-      "author": "Viena, 1847",
-      "year": "1847",
-      "teaser": "Numa maternidade de Viena, as mães morriam muito mais na enfermaria dos médicos do que na das parteiras. Um assistente húngaro descobriu porquê e mandou toda a gente lavar as mãos.",
-      "context": [
-        "O Hospital Geral de Viena tinha duas clínicas de obstetrícia. Na Primeira, onde ensinavam os médicos e estudantes, a febre puerperal matava cerca de três vezes mais mulheres do que na Segunda, a das parteiras. Ignaz Semmelweis reparou que os estudantes vinham diretamente das autópsias para os partos.",
-        "Em 1847 obrigou a lavar as mãos numa solução de cal clorada antes de examinar as grávidas. Em 1848 a mortalidade na Primeira Clínica caiu para cerca de 1,3%, ao nível da das parteiras. Mesmo assim, muitos colegas rejeitaram a ideia: ainda não se conheciam os micróbios, e a explicação punha a culpa nos próprios médicos.",
-        "É a origem da regra mais básica do controlo de infeção, e um caso clássico de como os dados certos podem ser ignorados quando contrariam o que a profissão acredita sobre si própria."
-      ],
-      "image": null,
-      "link": null
-    },
-    {
-      "id": "o-montanha-magica",
-      "kind": "Livro",
-      "title": "A Montanha Mágica",
-      "author": "Thomas Mann",
-      "year": "1924",
-      "teaser": "Hans Castorp vai visitar o primo a um sanatório nos Alpes durante três semanas. Fica sete anos.",
-      "context": [
-        "Num sanatório para tuberculosos em Davos, Castorp é diagnosticado com uma mancha no pulmão e deixa-se ficar. Entre radiografias, temperaturas medidas quatro vezes por dia e longas discussões sobre política, morte e amor, o tempo perde a forma.",
-        "Thomas Mann teve a ideia ao visitar a mulher, internada num sanatório de Davos em 1912. O romance retrata a Europa antes da Primeira Guerra Mundial, que interrompe tudo no fim do livro.",
-        "Mostra a medicina da tuberculose antes dos antibióticos — repouso, ar da montanha e espera — e o que é viver como doente crónico, com a vida em suspenso."
-      ],
-      "image": null,
-      "link": null
-    },
-    {
-      "id": "o-fado-malhoa",
-      "kind": "Pintura",
-      "title": "O Fado",
-      "author": "José Malhoa",
-      "year": "1910",
-      "teaser": "Numa sala pobre de Lisboa, um fadista toca guitarra portuguesa e uma mulher ouve-o, meio deitada, de cigarro na mão. Tornou-se a imagem do fado.",
-      "context": [
-        "Malhoa pintou um fadista e uma mulher do bairro em casa, num ambiente íntimo e sem nada de idealizado. Para os conseguir retratar teve de conquistar a confiança de fadistas reais, que acabaram por posar para ele.",
-        "Malhoa (1855–1933) foi um dos grandes nomes do naturalismo português e pintou sobretudo o quotidiano popular. O quadro pertence às coleções municipais de Lisboa e esteve exposto no Museu do Fado, em Alfama.",
-        "Está a poucos quilómetros de ti: dá para ir ver ao vivo. É um bom ponto de partida para perceber como uma pintura ajudou a fixar a ideia de \"portugalidade\"."
-      ],
-      "image": null,
-      "link": {
-        "label": "Ver no Museu do Fado",
-        "url": "https://www.museudofado.pt/en/permanent-exhibition-en"
-      }
-    },
-    {
-      "id": "o-penicilina",
-      "kind": "História",
-      "title": "O bolor que mudou a medicina",
-      "author": "Londres, 1928",
-      "year": "1928",
-      "teaser": "Alexander Fleming voltou de férias e encontrou uma placa de bactérias estragada por um bolor. À volta do bolor, as bactérias tinham morrido.",
-      "context": [
-        "No St Mary's Hospital, em Londres, Fleming estudava o Staphylococcus aureus. Em setembro de 1928 reparou que um bolor do género Penicillium impedia as colónias de crescer e chamou \"penicilina\" à substância que ele produzia.",
-        "Fleming não conseguiu purificá-la em quantidade e o trabalho parou. Só a partir de 1939 uma equipa de Oxford, liderada por Howard Florey e Ernst Chain, a transformou num medicamento, a tempo de salvar milhares de soldados na Segunda Guerra Mundial. Os três partilharam o Nobel de Medicina em 1945.",
-        "Mostra que uma descoberta precisa de quem a desenvolva — e porque é que hoje se fala tanto de resistência aos antibióticos, que o próprio Fleming já previa."
-      ],
-      "image": null,
-      "link": null
-    },
-    {
-      "id": "o-being-mortal",
-      "kind": "Livro",
-      "title": "Being Mortal (Ser Mortal)",
-      "author": "Atul Gawande",
-      "year": "2014",
-      "teaser": "Um cirurgião admite que a medicina foi treinada para adiar a morte, não para ajudar a viver bem até ao fim.",
-      "context": [
-        "Gawande mistura casos de doentes, a história de lares e cuidados paliativos e a doença do próprio pai, para mostrar como os tratamentos agressivos no fim da vida muitas vezes tiram mais do que dão.",
-        "Gawande é cirurgião em Boston e escritor; este é o seu livro mais conhecido. A pergunta central é simples: o que é mais importante para este doente, e o que está disposto a sacrificar por isso?",
-        "É leitura quase obrigatória antes da clínica: ensina a ter as conversas difíceis que nenhuma cadeira do curso ensina bem."
-      ],
-      "image": null,
-      "link": null
-    }
+   "A Morte de Ivan Ilitch",
+   "A Lição de Anatomia do Dr. Nicolaes Tulp",
+   "O mapa de John Snow e a bomba de Broad Street",
+   "O Homem Que Confundiu a Mulher com um Chapéu",
+   "O Médico (The Doctor)",
+   "Egas Moniz e um Nobel polémico",
+   "Ensaio sobre a Cegueira",
+   "Frankenstein",
+   "A Criança Doente",
+   "Semmelweis e as mãos lavadas",
+   "A Montanha Mágica",
+   "O Fado",
+   "O bolor que mudou a medicina",
+   "Being Mortal (Ser Mortal)",
+   "A Vida Imortal de Henrietta Lacks",
+   "A Clínica Gross",
+   "«Meus senhores, isto não é uma fraude»",
+   "Contos da Montanha",
+   "Autorretrato com o Dr. Arrieta",
+   "A vacina que atravessou o oceano em braços de crianças",
+   "Meditações"
   ],
   "aprende": [
-    {
-      "id": "a-taeg",
-      "serie": "Crédito sem mistério",
-      "part": 1,
-      "total": 3,
-      "minutes": 2,
-      "title": "Ao comparar empréstimos, olha para a TAEG, não para a TAN",
-      "body": "A TAN é só a taxa de juro. A TAEG junta-lhe todos os custos obrigatórios do empréstimo — comissões, seguros exigidos, impostos — e diz quanto pagas mesmo por ano.",
-      "example_label": "Exemplo",
-      "example": "Dois créditos com a mesma TAN de 8%: um tem comissão de abertura e seguro obrigatório, o outro não. A TAEG do primeiro sai bem mais alta, e é esse o mais caro.",
-      "note": "Por lei, a TAEG tem de aparecer em qualquer publicidade a crédito ao consumo."
-    },
-    {
-      "id": "a-euribor-spread",
-      "serie": "Crédito sem mistério",
-      "part": 2,
-      "total": 3,
-      "minutes": 2,
-      "title": "No crédito à habitação com taxa variável, pagas Euribor + spread",
-      "body": "A Euribor é a taxa a que os bancos da zona euro emprestam dinheiro entre si e muda com o mercado. O spread é a margem do banco e fica fixa no contrato. A tua taxa é a soma das duas.",
-      "example_label": "Exemplo",
-      "example": "Com Euribor a 2% e spread de 1%, pagas 3%. Se a Euribor subir para 3,5%, passas a pagar 4,5%, sem que o banco mude nada no contrato.",
-      "note": "Por isso é que a prestação da casa muda quando o BCE sobe ou desce as taxas de juro."
-    },
-    {
-      "id": "a-fgd",
-      "serie": "Crédito sem mistério",
-      "part": 3,
-      "total": 3,
-      "minutes": 2,
-      "title": "Se o teu banco falir, o dinheiro está garantido até 100 000 €",
-      "body": "O Fundo de Garantia de Depósitos devolve os depósitos até 100 000 € por depositante e por banco. Conta tudo o que tens nesse banco somado: à ordem, a prazo e juros.",
-      "example_label": "Exemplo",
-      "example": "Com 125 000 € num só banco, só 100 000 € estão garantidos. Com 60 000 € num banco e 60 000 € noutro, estão garantidos os 120 000 €.",
-      "note": "Ações, fundos de investimento e PPR não são depósitos: não entram nesta garantia."
-    },
-    {
-      "id": "a-gelo-flutua",
-      "serie": "",
-      "part": 1,
-      "total": 1,
-      "minutes": 2,
-      "title": "Porque é que o gelo flutua (e porque isso importa)",
-      "body": "Quase todas as substâncias ficam mais densas ao solidificar. A água não: ao congelar, as moléculas organizam-se numa rede com espaços vazios, e o gelo fica cerca de 9% menos denso do que a água líquida.",
-      "example_label": "Exemplo",
-      "example": "Uma garrafa de água cheia esquecida no congelador racha: o gelo ocupa mais volume do que a água que lhe deu origem.",
-      "note": "Como o gelo fica à superfície, lagos e mares gelam de cima para baixo e a vida continua por baixo."
-    },
-    {
-      "id": "a-garantia-3-anos",
-      "serie": "",
-      "part": 1,
-      "total": 1,
-      "minutes": 2,
-      "title": "Um telemóvel ou portátil comprado novo tem 3 anos de garantia",
-      "body": "Desde 2022 (Decreto-Lei 84/2021), os bens móveis comprados em Portugal têm 3 anos de garantia legal a contar da entrega. É a loja que responde, mesmo que a garantia do fabricante seja mais curta.",
-      "example_label": "Exemplo",
-      "example": "O ecrã do portátil avaria aos 2 anos e meio sem culpa tua: tens direito a reparação ou substituição gratuitas, ou, em certos casos, a redução do preço ou devolução do dinheiro.",
-      "note": "Se surgir o defeito no 3.º ano, pode caber-te provar que já vinha de origem; se a loja recusar, há os centros de arbitragem de consumo."
-    },
-    {
-      "id": "a-regra-72",
-      "serie": "",
-      "part": 1,
-      "total": 1,
-      "minutes": 2,
-      "title": "A regra dos 72: quanto tempo leva o dinheiro a duplicar",
-      "body": "Divide 72 pela taxa de rendimento anual: dá, aproximadamente, o número de anos que um valor leva a duplicar com juros compostos (juros que também rendem juros).",
-      "example_label": "Exemplo",
-      "example": "A 6% ao ano, 72 ÷ 6 = 12 anos para duplicar. A 3%, são 24 anos. Funciona ao contrário também: com inflação de 3%, o poder de compra de uma nota cai para metade em cerca de 24 anos.",
-      "note": "É uma aproximação: funciona bem para taxas entre 2% e 10%."
-    },
-    {
-      "id": "a-pib",
-      "serie": "",
-      "part": 1,
-      "total": 1,
-      "minutes": 2,
-      "title": "O que mede, afinal, o PIB",
-      "body": "O Produto Interno Bruto é o valor de tudo o que se produz de bens e serviços finais num país, num ano. Quando se diz que \"a economia cresceu 2%\", fala-se do PIB a preços constantes, ou seja, descontando a subida dos preços.",
-      "example_label": "Exemplo",
-      "example": "Se num ano se produz exatamente o mesmo, mas tudo fica 3% mais caro, o PIB em euros sobe 3% — mas o crescimento real é zero.",
-      "note": "O PIB não mede tudo: o trabalho doméstico não pago ou a poluição não entram na conta."
-    }
-  ],
-  "radar": {
-    "updated": "domingo, 29 nov",
-    "urgent": [],
-    "items": [
-      {
-        "id": "r-amgen-cambridge",
-        "kind": "Estágio de verão",
-        "title": "Amgen Scholars Europe — Universidade de Cambridge",
-        "status": "Fecha a 1 fev",
-        "detail": "Programa de investigação pago de 5 jul a 27 ago de 2027 (mais simpósio europeu de 1 a 4 set). Para estudantes de licenciatura numa universidade europeia do Processo de Bolonha; a página de elegibilidade aceitava estudantes de medicina antes de terminarem o 4.º ano.",
-        "url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/eligibility"
-      },
-      {
-        "id": "r-amgen-europa",
-        "kind": "Estágio de verão",
-        "title": "Amgen Scholars Europe — ETH Zurique, Instituto Pasteur, Karolinska, LMU Munique",
-        "status": "Fecha a 1 fev",
-        "detail": "Os mesmos estágios de verão pagos na ETH Zurique, Instituto Pasteur, Karolinska e LMU Munique (julho a início de setembro de 2027), para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma no site de cada instituição.",
-        "url": "https://amgenscholars.com/europe-programme"
-      },
-      {
-        "id": "r-gimm",
-        "kind": "Estágio",
-        "title": "Estágios no GIMM — Gulbenkian Institute for Molecular Medicine",
-        "status": "Candidaturas abertas todo o ano",
-        "detail": "Estágios de investigação em Lisboa para estudantes de licenciatura e mestrado: primeiro arranjas um laboratório com vaga, depois candidatas-te. O acordo com a faculdade pode levar até 6 meses — para o verão, convém começar já.",
-        "url": "https://gimm.pt/?p=217"
-      },
-      {
-        "id": "r-embl",
-        "kind": "Estágio",
-        "title": "Estágios de licenciatura no EMBL",
-        "status": "Candidaturas abertas todo o ano",
-        "detail": "Escreves diretamente ao líder do grupo com CV, motivação e datas. Bolsa e alojamento dependem do laboratório.",
-        "url": "https://www.embl.org/about/info/undergraduates/how-to-apply/"
-      },
-      {
-        "id": "r-aims",
-        "kind": "Congresso",
-        "title": "AIMS Meeting 2027 — Lisboa",
-        "status": "Edição 2027 por anunciar",
-        "detail": "Congresso internacional de estudantes de medicina organizado na FMUL, com competições científicas e clínicas.",
-        "url": "https://www.aimsmeeting.org/"
-      },
-      {
-        "id": "r-imed",
-        "kind": "Congresso",
-        "title": "iMed Conference — Lisboa",
-        "status": "Edição 2027 por anunciar",
-        "detail": "Congresso da associação de estudantes da NOVA Medical School, com competição de projetos de investigação. As datas da próxima edição ainda não estão publicadas.",
-        "url": "https://www.nms.unl.pt/en-us/faculty/news-and-events/events/detalhe/eventid/17998"
-      },
-      {
-        "id": "r-inesctec",
-        "kind": "Estágio de verão",
-        "title": "Estágios de Verão em Investigação — INESC TEC",
-        "status": "Edição 2027 por anunciar",
-        "detail": "Estágios não remunerados no Porto, sobretudo em engenharia; só interessam os temas de saúde. Em 2026 as candidaturas foram de 22 abr a 19 mai.",
-        "url": "https://www.inesctec.pt/en/events/inesc-tec-summer-research-internships"
-      }
-    ]
-  },
-  "historico": {
-    "poemas": [
-      "Ser Poeta — Florbela Espanca",
-      "Para ser grande, sê inteiro — Ricardo Reis (Fernando Pessoa)",
-      "Amor é um fogo que arde sem se ver — Luís de Camões",
-      "\"Hope\" is the thing with feathers — Emily Dickinson",
-      "Na mão de Deus — Antero de Quental",
-      "Inscripção — Camilo Pessanha",
-      "Fim — Mário de Sá-Carneiro",
-      "Autopsicografia — Fernando Pessoa",
-      "Soneto 18 — William Shakespeare",
-      "O Palácio da Ventura — Antero de Quental",
-      "Correspondances — Charles Baudelaire",
-      "Alma minha gentil, que te partiste — Luís de Camões",
-      "Bright star — John Keats",
-      "Ozymandias — Percy Bysshe Shelley"
-    ],
-    "obras": [
-      "A Morte de Ivan Ilitch",
-      "A Lição de Anatomia do Dr. Nicolaes Tulp",
-      "O mapa de John Snow e a bomba de Broad Street",
-      "O Homem Que Confundiu a Mulher com um Chapéu",
-      "O Médico (The Doctor)",
-      "Egas Moniz e um Nobel polémico",
-      "Ensaio sobre a Cegueira",
-      "Frankenstein",
-      "A Criança Doente",
-      "Semmelweis e as mãos lavadas",
-      "A Montanha Mágica",
-      "O Fado",
-      "O bolor que mudou a medicina",
-      "Being Mortal (Ser Mortal)"
-    ],
-    "aprende": [
-      "Porque é que subir de escalão no IRS não te faz ganhar menos",
-      "O IRS que te descontam no recibo não é o imposto final",
-      "Porque é que te pedem o NIF em cada fatura",
-      "Porque é que o céu é azul (e o pôr do sol é laranja)",
-      "Como nasce uma lei na Assembleia da República",
-      "O que pode o Presidente da República fazer a uma lei",
-      "Quem controla a inflação na zona euro — e como",
-      "Ao comparar empréstimos, olha para a TAEG, não para a TAN",
-      "No crédito à habitação com taxa variável, pagas Euribor + spread",
-      "Se o teu banco falir, o dinheiro está garantido até 100 000 €",
-      "Porque é que o gelo flutua (e porque isso importa)",
-      "Um telemóvel ou portátil comprado novo tem 3 anos de garantia",
-      "A regra dos 72: quanto tempo leva o dinheiro a duplicar",
-      "O que mede, afinal, o PIB"
-    ]
-  }
+   "Porque é que subir de escalão no IRS não te faz ganhar menos",
+   "O IRS que te descontam no recibo não é o imposto final",
+   "Porque é que te pedem o NIF em cada fatura",
+   "Porque é que o céu é azul (e o pôr do sol é laranja)",
+   "Como nasce uma lei na Assembleia da República",
+   "O que pode o Presidente da República fazer a uma lei",
+   "Quem controla a inflação na zona euro — e como",
+   "Ao comparar empréstimos, olha para a TAEG, não para a TAN",
+   "No crédito à habitação com taxa variável, pagas Euribor + spread",
+   "Se o teu banco falir, o dinheiro está garantido até 100 000 €",
+   "Porque é que o gelo flutua (e porque isso importa)",
+   "Um telemóvel ou portátil comprado novo tem 3 anos de garantia",
+   "A regra dos 72: quanto tempo leva o dinheiro a duplicar",
+   "O que mede, afinal, o PIB",
+   "As estações do ano não acontecem porque a Terra se afasta do Sol",
+   "Porque é que se deita sal nas estradas geladas",
+   "O salário que te anunciam é bruto — o que recebes é menos",
+   "A empresa paga à Segurança Social mais do que tu",
+   "Em Portugal, o salário anual divide-se em 14 pagamentos",
+   "Nas legislativas não se vota no primeiro-ministro",
+   "Porque é que o BCE quer 2% de inflação, e não 0%"
+  ]
+ }
 }
