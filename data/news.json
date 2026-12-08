@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated_at": "2026-12-08T06:50:00+00:00",
+ "updated_at": "2026-12-08T19:09:21+00:00",
  "items": [
   {
    "id": "n-20261208-ormuz",
@@ -105,6 +105,63 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-tap",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Governo quer vender a TAP por inteiro e Chega impõe cinco condições",
+   "summary": "Montenegro defende passar já à privatização total da companhia aérea; Ventura acusa-o de procurar uma crise, mas não fecha a porta.",
+   "body": "Na segunda-feira, o primeiro-ministro disse que, se dependesse só dele e do Governo, a venda de 100% da TAP já estaria decidida, chamando à proposta da Lufthansa uma oportunidade de ouro, embora queira primeiro um debate alargado. Esta tarde, André Ventura acusou-o de criar uma crise artificial e admitiu suspeitar de um negócio pouco claro, mas disse que o Chega pode aceitar a venda total se houver cinco garantias públicas: manter as rotas para as comunidades emigrantes, devolver aos contribuintes os 3,2 mil milhões de euros injetados, acabar com as nomeações políticas, preservar o hub de Lisboa e aplicar a receita num plano de investimento social. O PS não diz não, mas critica a pressa e pede garantias semelhantes.",
+   "context": "Em outubro, o Governo escolheu a Lufthansa para comprar até cerca de metade do capital da TAP; vender o resto obriga a um novo concurso, e a oferta alemã avalia a empresa inteira em cerca de 2,55 mil milhões de euros. A TAP recebeu uma ajuda pública de vários milhares de milhões durante a pandemia, aprovada por Bruxelas com um plano de reestruturação, e por isso o retorno desse dinheiro está no centro do debate.",
+   "sources": [
+    {
+     "name": "Jornal de Negócios (Lusa)",
+     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/chega-pede-cinco-garantias-para-admitir-aceitar-privatizacao-total-da-tap"
+    },
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/08/ventura-acusa-montenegro-de-tentar-criar-nova-crise-artificial-e-suspeita-de-negociata/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/pol%C3%ADtica/tap-volta-ao-centro-do-jogo-poltico-governo-quer-vender-tudo-ps-trava-e-ventura-ainda-em-silncio"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-israel",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Netanyahu chama apoiantes à rua contra o governo de Eisenkot",
+   "summary": "O primeiro-ministro israelita em gestão convocou um protesto para amanhã à porta do Knesset e pede aos deputados que chumbem o novo executivo.",
+   "body": "Num vídeo divulgado hoje, Benjamin Netanyahu prometeu uma oposição dura e disse esperar impedir a tomada de posse do governo que Gadi Eisenkot, antigo chefe do Estado-Maior, anunciou no domingo, mesmo antes do fim do prazo. Eisenkot tem até 14 de dezembro para submeter o executivo a um voto de confiança no parlamento e está a negociar com o partido ultraortodoxo Judaísmo Unido da Torá cedências sobre o serviço militar obrigatório, de que precisa para chegar à maioria. O ministro da Defesa, Israel Katz, aliado de Netanyahu, acusa-o de ter pressa para evitar novos ataques ao Irão.",
+   "context": "Nas eleições de 27 de outubro, o bloco de Eisenkot elegeu 48 deputados e o de Netanyahu 46, num parlamento de 120 em que a maioria exige 61, e os partidos árabes tiveram um recorde de 19 lugares. Se o voto de confiança passar, o novo governo toma posse de imediato e põe fim a anos de Netanyahu no poder; o ainda primeiro-ministro continua a responder em tribunal em três processos de corrupção.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-qatar",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Qatar acusa o Irão de atacar um navio de gás e Teerão relata mais um petroleiro em chamas",
+   "summary": "Um dos mediadores da guerra entre os EUA e o Irão viu um metaneiro seu ser atingido no Golfo e exigiu a Teerão que pare com os atos hostis.",
+   "body": "A transportadora Nakilat contou que o metaneiro Umm Slal, que leva gás natural liquefeito, foi atingido por um objeto não identificado na noite de segunda-feira quando atravessava o Golfo; o navio ficou danificado, mas ninguém da tripulação se feriu. Hoje, o Ministério dos Negócios Estrangeiros do Qatar condenou o ataque como uma violação do direito internacional e disse reservar-se o direito de tomar medidas para se proteger. A marinha iraniana relatou ainda um quinto petroleiro em chamas depois de tocar numa mina, a leste do estreito, e repetiu que Ormuz só reabre se as suas exigências forem aceites.",
+   "context": "O Qatar é um dos maiores exportadores mundiais de gás natural liquefeito e tem tentado, com o Paquistão, mediar o fim da guerra; dias antes, o seu primeiro-ministro tinha estado com o chefe da diplomacia iraniana no Fórum de Doha. Segundo a Organização Marítima Internacional, houve pelo menos 150 incidentes com navios mercantes na região desde março.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
     }
    ]
   }
