@@ -1,142 +1,112 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T19:25:00+00:00",
-  "items": [
+ "date": "2026-12-08",
+ "updated_at": "2026-12-08T06:50:00+00:00",
+ "items": [
+  {
+   "id": "n-20261208-ormuz",
+   "tema": "internacional",
+   "edicao": "manhã",
+   "title": "Minas incendeiam petroleiros em Ormuz e Trump diz que já não precisa de negociar com o Irão",
+   "summary": "Teerão relata quatro petroleiros em chamas depois de tocarem em minas no estreito, enquanto Washington e o Irão trocam condições para a paz sem se sentarem à mesa.",
+   "body": "Segundo a Guarda Revolucionária, três petroleiros arderam após atingirem minas navais, e o exército iraniano relatou um quarto, que tinha desligado os sistemas de identificação numa zona interdita. Donald Trump afirmou que o Irão chegou ao fim da linha e que os EUA já não precisam de negociar; o chefe da diplomacia iraniana, Abbas Araghchi, propõe reabrir Ormuz em dois dias se Washington aceitar sete condições, entre elas levantar o bloqueio naval aos portos iranianos e as sanções. O Brent caiu pela quarta sessão seguida, para cerca de 89,6 dólares por barril.",
+   "context": "Por Ormuz passa grande parte do petróleo exportado pelos países do Golfo, por isso qualquer perturbação no estreito pesa nos preços da energia em todo o mundo. O cessar-fogo de junho caiu pouco depois de assinado e as negociações estão travadas pelo programa nuclear e pelos bloqueios navais dos dois lados; segundo o chefe da energia atómica iraniana, o líder supremo, Mojtaba Khamenei, ainda não autorizou conversações sobre o nuclear.",
+   "sources": [
     {
-      "id": "n-20261207-israel",
-      "tema": "internacional",
-      "edicao": "manhã",
-      "title": "Eisenkot forma governo minoritário e o Parlamento israelita vota esta semana",
-      "summary": "Gadi Eisenkot comunicou no domingo ao Presidente Herzog que tem governo, a menos de três horas do fim do prazo, num passo que pode afastar Netanyahu do poder.",
-      "body": "O novo executivo não tem maioria própria: assenta no bloco de Eisenkot, com menos de 50 dos 120 deputados, e conta com o apoio de fora de partidos árabes, sem os integrar no governo. Os ultraortodoxos do Judaísmo Unido da Torá ficaram de fora por falta de acordo sobre o serviço militar, mas as conversas continuam. O Knesset tem até ao próximo domingo para votar a confiança, e basta haver mais votos a favor do que contra; Netanyahu convocou um protesto e milhares de apoiantes juntaram-se à porta do Parlamento.",
-      "context": "Nas eleições de outubro nenhum bloco chegou aos 61 deputados, e Herzog acabou por entregar a Eisenkot, antigo chefe do Estado-Maior, o mandato para formar governo. Um governo minoritário depende de apoios caso a caso, e o próprio Eisenkot admitiu aos seus deputados que, sem alargar a base, Israel pode voltar a eleições.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/06/eu-consegui-eisenkot-forma-governo-minoritario-em-israel-e-abre-porta-a-saida-de-netanyahu/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-        }
-      ]
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
     },
     {
-      "id": "n-20261207-tap",
-      "tema": "nacional",
-      "edicao": "manhã",
-      "title": "Governo quer vender já a TAP inteira à Lufthansa",
-      "summary": "O secretário de Estado das Infraestruturas defendeu que a privatização total da TAP deve avançar de imediato e pediu à oposição que explique porque não.",
-      "body": "Hugo Espírito Santo, falando no congresso das agências de viagens em Marraquexe, disse que a Lufthansa tem uma proposta firme de 2552 milhões de euros pela totalidade do capital e que, por isso, o contexto mudou em relação ao ano passado. A Lufthansa já comprou 44,9% da companhia, venda que o governante considera ter corrido bem. À esquerda, o líder do PCP, Paulo Raimundo, classificou o processo como um ataque aos recursos públicos e à soberania.",
-      "context": "Em 2025 o Governo começou por vender só uma parte minoritária da TAP porque PS e Chega se opunham à venda total, e deixou o resto para mais tarde. Como o executivo não tem maioria, a posição desses dois partidos continua a pesar no que acontece a seguir.",
-      "sources": [
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/06/governo-quer-privatizacao-de-100-da-tap-ja/"
-        },
-        {
-          "name": "Observador (Lusa)",
-          "url": "https://observador.pt/2026/12/06/raimundo-critica-desastre-das-privatizacoes-e-crime-da-tap-que-ameacam-soberania/"
-        },
-        {
-          "name": "DN (contexto, 2025)",
-          "url": "https://www.dn.pt/economia/governo-adia-privatização-total-da-tap-devido-à-oposição-do-chega-e-do-ps"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-juros",
-      "tema": "economia",
-      "edicao": "manhã",
-      "title": "Semana dos bancos centrais: Fed deve subir juros e futuro líder do BCE vai hoje ao Parlamento Europeu",
-      "summary": "A Reserva Federal norte-americana decide na quarta-feira e os mercados dão quase como certa uma nova subida das taxas de juro.",
-      "body": "Segundo os preços nos mercados, a probabilidade de a Fed, presidida por Kevin Warsh desde maio, subir os juros na quarta-feira ronda os 97%; a última subida, de 0,25 pontos percentuais, foi em setembro. Na quinta saem os preços de novembro nos EUA, com estimativas de que a inflação anual tenha subido para perto de 3,9%. Hoje à tarde, Pablo Hernández de Cos, escolhido pelos 27 para suceder a Christine Lagarde no BCE em fevereiro, é ouvido pelos eurodeputados da comissão de assuntos económicos.",
-      "context": "Os bancos centrais sobem os juros para travar a inflação, porque o crédito mais caro abranda o consumo e o investimento; as decisões da Fed também mexem com os juros e as bolsas na Europa. O parecer do Parlamento Europeu sobre o novo presidente do BCE não é vinculativo, mas um voto negativo tornaria a nomeação politicamente difícil.",
-      "sources": [
-        {
-          "name": "ECO",
-          "url": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-ebola",
-      "tema": "ciência e saúde",
-      "edicao": "manhã",
-      "title": "OMS avisa que a violência no Congo está a tornar o ébola quase impossível de travar",
-      "summary": "O diretor-geral da OMS alertou que os ataques a civis e a profissionais de saúde no leste da RDC estão a acelerar a epidemia.",
-      "body": "O surto, declarado em maio na província de Ituri, já soma mais de 12 mil casos confirmados e mais de 6 mil mortos, e a OMS admite que os números reais sejam maiores. Mais de 95% dos novos casos surgem em Ituri, Haut-Uele e Kivu do Norte, onde confrontos recentes fizeram fugir mais de 100 mil pessoas. Num desses ataques, em novembro, fugiram também doentes confirmados e mais de mil contactos de alto risco, o que dificulta o seguimento da cadeia de transmissão.",
-      "context": "Esta epidemia é causada pela espécie Bundibugyo do vírus ébola, para a qual não há vacina nem tratamento aprovados; um ensaio clínico arrancou em outubro em Bunia. Controlar o ébola depende de encontrar e vigiar durante semanas todos os contactos de cada doente, algo que a deslocação em massa de populações quase impede.",
-      "sources": [
-        {
-          "name": "Observador (Lusa)",
-          "url": "https://observador.pt/2026/12/06/oms-diz-que-violencia-torna-quase-impossivel-o-combate-ao-ebola-na-rdc/"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-maratona",
-      "tema": "desporto",
-      "edicao": "manhã",
-      "title": "Susana Godinho Santos bate recorde de Rosa Mota na maratona, 41 anos depois",
-      "summary": "A atleta do Beira-Mar correu a maratona de Valência em 2:23.12 e tirou 17 segundos ao recorde nacional feminino.",
-      "body": "Susana Godinho Santos, de 34 anos e natural de Vila Nova de Gaia, foi 13.ª numa prova corrida debaixo de chuva e vento, e com cãibras nos últimos sete quilómetros. Era a sua sétima maratona. A marca anterior, 2:23.29, pertencia a Rosa Mota desde a maratona de Chicago de outubro de 1985.",
-      "context": "Rosa Mota é uma das maiores figuras do atletismo português, e o seu recorde nacional da maratona resistiu 41 anos a sucessivas gerações de atletas. O recorde do mundo feminino, de 2:09.56, é da queniana Ruth Chepngetich, desde 2024.",
-      "sources": [
-        {
-          "name": "DN",
-          "url": "https://www.dn.pt/desporto/susana-godinho-santos-bate-recorde-nacional-da-maratona-que-pertencia-a-rosa-mota-h-41-anos"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-lepen",
-      "tema": "europa",
-      "edicao": "manhã",
-      "title": "Le Pen e Meloni reaproximam-se em Roma de olho nas eleições de 2027",
-      "summary": "Marine Le Pen encontrou-se no domingo com Giorgia Meloni e discursou na festa anual do partido da primeira-ministra italiana.",
-      "body": "O encontro marca um degelo depois de anos de atritos, por causa da migração e do falhanço, em 2024, em juntar os dois grupos no Parlamento Europeu. Le Pen disse que, se ganhar as presidenciais francesas, Itália, França e outros governos afins poderiam formar uma minoria de bloqueio no Conselho Europeu. A grande divergência continua a ser a Ucrânia: Meloni apoia a ajuda militar a Kiev e as sanções à Rússia, e Le Pen opõe-se a mais ajuda financeira.",
-      "context": "No Conselho Europeu, onde estão os chefes de Estado e de Governo, muitas decisões tomadas por maioria qualificada podem ser travadas por um grupo de países grandes o suficiente em população, a chamada minoria de bloqueio. Em 2027 há eleições em vários países, entre eles França, Itália, Polónia e Grécia.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-decos",
-      "tema": "economia",
-      "edicao": "tarde",
-      "title": "Eurodeputados dão luz verde a Hernández de Cos para presidir ao BCE",
-      "summary": "A comissão de assuntos económicos do Parlamento Europeu aprovou o espanhol por larga maioria, depois de o ouvir esta segunda-feira.",
-      "body": "Na votação secreta da comissão ECON, Pablo Hernández de Cos teve 41 votos a favor, 1 contra e 4 abstenções. Na audição, defendeu firmeza no controlo da inflação perante choques de oferta e pôs a supervisão do uso de inteligência artificial pelos bancos ao nível das exigências de capital como prioridade. O parecer segue agora para votação no plenário, ainda na sessão de dezembro.",
-      "context": "O antigo governador do Banco de Espanha foi escolhido no fim de novembro pelos líderes da zona euro para suceder a Christine Lagarde, que antecipou a saída para fevereiro de 2027. O parecer do Parlamento não é vinculativo: a nomeação final, para um mandato único de oito anos, cabe ao Conselho Europeu.",
-      "sources": [
-        {
-          "name": "Parlamento Europeu",
-          "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49243/"
-        },
-        {
-          "name": "Jornal de Negócios",
-          "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/hernandez-de-cos-ouvido-hoje-pelos-eurodeputados-na-corrida-a-presidencia-do-bce"
-        }
-      ]
-    },
-    {
-      "id": "n-20261207-estefania",
-      "tema": "ciência e saúde",
-      "edicao": "tarde",
-      "title": "Crianças esperam quase dois anos por cirurgia no Dona Estefânia",
-      "summary": "Os dados oficiais do SNS mostram esperas muito acima do máximo legal em otorrino e ortopedia pediátricas na ULS de São José.",
-      "body": "Segundo o portal dos tempos de espera do SNS, uma cirurgia não prioritária de otorrinolaringologia demora em média 697 dias e uma de ortopedia 555, quando o limite garantido é de 180; mesmo os casos prioritários esperam mais de 200 dias, contra os 60 recomendados. Médicos, sindicato e Ordem apontam a falta de anestesiologistas, que obriga a fechar salas de bloco — só este ano saíram sete especialistas da ULS. O hospital admite doentes fora do prazo, diz que dá prioridade aos casos urgentes e que emite vales cirúrgicos para outras unidades.",
-      "context": "O Dona Estefânia é o principal hospital pediátrico de Lisboa e recebe cerca de metade dos doentes de fora da sua área. A escassez de anestesiologistas no SNS é um problema antigo, e a Ordem dos Médicos pede uma estratégia nacional para formar e fixar estes especialistas.",
-      "sources": [
-        {
-          "name": "Observador",
-          "url": "https://observador.pt/2026/12/07/dona-estefania-tempo-medio-de-espera-para-cirurgia-pediatrica-atinge-quase-dois-anos-mas-havera-criancas-ha-quatro-anos-a-espera/"
-        }
-      ]
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/07/irao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas/"
     }
-  ]
+   ]
+  },
+  {
+   "id": "n-20261208-acores",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Temporal em São Miguel: Governo promete ajuda e oposição pede explicações ao IPMA",
+   "summary": "Depois da chuva forte de sábado, sobretudo na Lagoa e na Ribeira Grande, Montenegro garantiu apoio da República e o Governo Regional anunciou 5 mil euros para as famílias afetadas.",
+   "body": "A tempestade da madrugada de sábado provocou inundações e deslizamentos de terras, arrastou carros para uma ribeira e deixou quase uma centena de desalojados e 17 feridos, segundo a RTP; a Lagoa foi o concelho mais atingido. O primeiro-ministro, Luís Montenegro, prometeu que a ajuda do Governo central vai chegar à região, e o Governo Regional anunciou um apoio imediato de 5 mil euros às famílias afetadas. O PS/Açores quer ouvir o IPMA numa comissão parlamentar por ter mantido o aviso amarelo quando, segundo o próprio instituto, o radar já mostrava dados compatíveis com aviso laranja; o presidente do Governo Regional garante que o sistema de alerta não falhou.",
+   "context": "Os avisos do IPMA têm quatro cores (verde, amarelo, laranja e vermelho) e orientam a Proteção Civil na decisão de alertar a população e mobilizar meios, daí a polémica sobre a cor escolhida. As autoridades decidiram não declarar estado de calamidade por considerarem suficiente o fundo regional de emergência climática, e o IPMA previa para hoje uma nova frente fria com chuva forte no arquipélago.",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/temporal-nos-acores-quase-uma-centena-de-desalojados-e-17-feridos_v1783797"
+    },
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/07/mau-tempo-ps-dos-acores-quer-ouvir-ipma-e-propoe-apoio-imediato-as-familias/"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/politica/tempestade-nos-acores-montenegro-promete-ajuda-a-regiao_v1783980"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-musk",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Tesla e SpaceX desistem da maior fusão de sempre e escândalo na Nvidia arrasta Wall Street",
+   "summary": "As ações da Tesla afundaram cerca de 12% e as da Nvidia quase 6%, numa semana em que a Reserva Federal deve voltar a subir os juros.",
+   "body": "A Tesla e a SpaceX, ambas de Elon Musk, terminaram meses de negociações de fusão por não chegarem a acordo sobre a avaliação; juntas valiam mais de 3 biliões de dólares e o negócio seria o maior da história. Ao mesmo tempo, a Nvidia adiou o relatório trimestral, alegando falhas no controlo interno ligadas à conduta do presidente executivo, Jensen Huang, que na quinta-feira é ouvido à porta fechada pela comissão de informações da Câmara dos Representantes. Na segunda-feira, o S&P 500 caiu 1% e o Nasdaq 100, mais carregado de tecnológicas, 1,6%.",
+   "context": "Na quarta-feira, a Fed deve subir a taxa de juro em 0,25 pontos, a segunda subida desde que Kevin Warsh assumiu a presidência em maio; juros mais altos encarecem o crédito e costumam pesar mais nas empresas de crescimento, como as tecnológicas. A Nvidia é a principal fornecedora de chips para inteligência artificial, e por isso os seus problemas alimentam as dúvidas que já existiam sobre o retorno dos enormes investimentos no setor.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade:-markets-wrap/92503536"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-roman",
+   "tema": "ciência",
+   "edicao": "manhã",
+   "title": "Telescópio Roman, da NASA, mostra as primeiras imagens",
+   "summary": "Sete imagens de teste, entre elas as nebulosas de Carina e de Orion, estreiam um telescópio que vê de uma vez uma área do céu muito maior do que o Hubble.",
+   "body": "A NASA divulgou ontem as primeiras imagens do telescópio espacial Nancy Grace Roman, lançado a 30 de agosto e com um custo de 4,3 mil milhões de dólares. As sete fotografias resultam de cerca de 100 dias de testes e calibração e incluem a nebulosa de Orion captada por inteiro, algo que o Hubble e o James Webb só mostraram aos pedaços. As observações científicas oficiais devem começar em janeiro.",
+   "context": "O instrumento principal do Roman tem um campo de visão pelo menos 100 vezes maior do que o do Hubble, o que permite cartografar enormes quantidades de galáxias e estudar a matéria escura, que não se vê mas se deteta pela gravidade. Leva também um coronógrafo, um dispositivo que tapa o brilho de uma estrela para conseguir fotografar diretamente os planetas à sua volta.",
+   "sources": [
+    {
+     "name": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03928-w"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-nipah",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Índia lança alerta para o vírus Nipah no estado de Telangana",
+   "summary": "Várias pessoas adoeceram depois de beberem seiva de palmeira fermentada e contaminada, e o Governo indiano enviou uma equipa para testes rápidos.",
+   "body": "O estado de Telangana, no sul da Índia, emitiu um alerta depois de as autoridades terem ligado vários casos de doença ao consumo de toddy, uma bebida alcoólica feita com seiva de palmeira. Uma equipa de 10 especialistas do Ministério da Saúde está em Hyderabad para testar e coordenar a resposta, e a população foi aconselhada a não beber seiva crua, não subir a árvores de fruto e não entrar em poços abandonados.",
+   "context": "O Nipah passa de morcegos-da-fruta para as pessoas, muitas vezes através de alimentos que eles contaminam, e pode depois transmitir-se entre humanos; nos casos graves causa encefalite (inflamação do cérebro), com confusão, convulsões e coma em 24 a 48 horas. Segundo a OMS, não há vacina nem tratamento aprovados, e a Índia tem surtos regulares, sobretudo em Kerala.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
+    }
+   ]
+  },
+  {
+   "id": "n-20261208-redes",
+   "tema": "tecnologia",
+   "edicao": "manhã",
+   "title": "Reino Unido proíbe redes sociais a menores de 16 anos a partir de maio de 2027",
+   "summary": "A regra abrange plataformas com algoritmos de recomendação, reprodução automática ou scroll infinito, como TikTok, Instagram e YouTube; mensagens e jogos ficam de fora.",
+   "body": "O Governo britânico anunciou que a proibição entra em vigor a 26 de maio de 2027 e que as empresas terão de verificar a idade dos utilizadores, por exemplo comparando uma selfie com um documento de identificação. A Ofcom, o regulador das comunicações, fiscaliza e pode multar até 18 milhões de libras ou 10% da faturação mundial, o que for maior. Mensagens, chamadas, jogos online e serviços educativos ou de áudio, como o Duolingo e o Spotify, ficam isentos, e as plataformas podem escapar à regra se oferecerem, por exemplo, um feed só de visualização.",
+   "context": "O Reino Unido segue a Austrália, o primeiro país a proibir redes sociais a menores de 16, em dezembro de 2025: lá foram desativados milhões de contas, mas a fiscalização continua a ter falhas e a lei está a ser contestada em tribunal. A Dinamarca, a Grécia, o Canadá e outros países preparam medidas parecidas, e a União Europeia tem apertado a vigilância sobre o desenho das plataformas.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+    }
+   ]
+  }
+ ]
 }

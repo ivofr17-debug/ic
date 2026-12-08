@@ -1,31 +1,31 @@
 {
- "updated": "4 dez",
+ "updated": "8 dez",
  "items": [
   {
-   "id": "c-jejum-adolescentes",
-   "journal": "JAMA Network Open",
-   "date": "3 dez 2026",
-   "title": "Obesidade na adolescência: comer só numa janela de 8 horas baixou o IMC, mas comer mais cedo não foi claramente melhor do que mais tarde",
-   "pergunta": "Em jovens com obesidade, fazer todas as refeições numa janela de 8 horas mais cedo (7h–15h) reduz mais o peso relativo do que fazê-lo mais tarde (12h–20h)? Esta estratégia chama-se alimentação com restrição horária: não se contam calorias, limita-se só o horário em que se come.",
-   "desenho": "Ensaio clínico aleatorizado (os participantes foram distribuídos ao acaso, 1:1, por um dos dois horários), num único hospital pediátrico nos EUA, durante 24 semanas e sem restrição calórica. A análise seguiu o princípio de intenção de tratar (cada jovem conta no grupo para que foi sorteado, mesmo que não cumpra).",
-   "participantes": "94 jovens dos 12 aos 20 anos (mediana 15,9 anos) com IMC igual ou acima do percentil 95 para a idade e sexo: 48 no horário cedo e 46 no horário tardio. 74 (78,7%) completaram as 24 semanas.",
-   "resultado": "O IMC expresso em percentagem do percentil 95 (medida usada em pediatria porque o IMC normal muda com a idade) desceu 4,7% no grupo cedo (IC 95% −6,4 a −2,9) e 2,8% no grupo tardio (IC 95% −4,6 a −1,1). A diferença entre grupos, de 1,8 pontos a favor do horário cedo (IC 95% −0,2 a 3,9; p = 0,08), não foi estatisticamente significativa.",
-   "limitacao": "Não houve um grupo de controlo com cuidados habituais, por isso não se sabe que parte da descida se deve ao horário restrito e não, por exemplo, ao simples facto de estar num estudo; além disso, a amostra foi pequena (abaixo dos 120 planeados) e cerca de um em cada cinco desistiu.",
-   "importa": "Sugere que limitar o horário das refeições é uma opção praticável em adolescentes com obesidade, mas ainda não prova que funcione melhor do que o acompanhamento habitual nem que a hora do dia faça diferença.",
-   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857288"
+   "id": "c-dor-lombar",
+   "journal": "The Lancet Rheumatology",
+   "date": "7 dez 2026",
+   "title": "Dor lombar afeta 635 milhões de pessoas e continua a ser a principal causa de incapacidade no mundo",
+   "pergunta": "Quantas pessoas têm dor lombar no mundo, quanta incapacidade causa e que fatores de risco que se podem mudar pesam mais?",
+   "desenho": "Análise sistemática do estudo Global Burden of Disease (GBD) 2023, que junta dados de muitos países e usa modelos estatísticos para estimar a prevalência (quantas pessoas têm a doença) e os anos vividos com incapacidade (anos de vida saudável perdidos por viver com a doença). É a primeira avaliação global da dor lombar depois da pandemia de covid-19.",
+   "participantes": "Estimativas para mais de 200 países e territórios, entre 1990 e 2023, construídas a partir de 477 fontes de dados de 92 países.",
+   "resultado": "Em 2023, cerca de 635 milhões de pessoas (quase 8% da população mundial) tinham dor lombar, mais 64% do que em 1990, sobretudo por causa do crescimento e envelhecimento da população. Causou 70,4 milhões de anos vividos com incapacidade, 7,1% de toda a perda de saúde por incapacidade. A prevalência foi 63% maior nas mulheres (8960 contra 5501 por 100 mil). Trabalho fisicamente exigente (16%), IMC elevado (12%) e tabaco (12%) explicaram em conjunto cerca de 34,5% da incapacidade; desde 1990, o peso do tabaco caiu 36% e o do IMC elevado subiu 35%.",
+   "limitacao": "São estimativas de modelo: em muitos países há poucos dados diretos e os números têm margem de incerteza; além disso, mostram associações com fatores de risco, não provam que estes causem a dor.",
+   "importa": "Cerca de um terço da incapacidade por dor lombar está ligada a fatores que se podem mudar (condições de trabalho, peso e tabaco), e as mulheres são as mais atingidas.",
+   "url": "https://doi.org/10.1016/S2665-9913(26)00281-X"
   },
   {
-   "id": "c-tdcs-phda",
-   "journal": "JAMA Network Open",
+   "id": "c-cafeina-criancas",
+   "journal": "Archives of Disease in Childhood",
    "date": "3 dez 2026",
-   "title": "PHDA: estimulação elétrica cerebral feita em casa não melhorou a memória de trabalho, mas os pais notaram menos desatenção",
-   "pergunta": "Em crianças e adolescentes com PHDA sem medicação, a estimulação transcraniana por corrente contínua (tDCS: uma corrente elétrica fraca aplicada por elétrodos no couro cabeludo) sobre o córtex pré-frontal dorsolateral, combinada com treino de memória de trabalho, melhora a memória e os sintomas?",
-   "desenho": "Ensaio de fase 2a (exploratório, para testar segurança e sinais de eficácia), aleatorizado, duplamente cego e controlado com estimulação simulada (sham: a corrente só é ligada nos segundos iniciais e finais, para dar a mesma sensação sem efeito). Decorreu em três centros na Alemanha e em Coimbra; cada participante fez 10 sessões em casa, de 20 minutos a 2 mA, com supervisão remota.",
-   "participantes": "44 jovens dos 10 aos 18 anos (mediana 12 anos, 71% rapazes) foram aleatorizados; 38 entraram na análise (17 com estimulação real e 21 com simulada).",
-   "resultado": "No desfecho principal, a precisão num teste de memória de trabalho (n-back, em que é preciso lembrar se um estímulo é igual ao que apareceu n passos antes), não houve diferença: −0,12 (IC 95% −0,45 a 0,22; p = 0,49). A desatenção avaliada pelos pais foi 3,9 pontos mais baixa com a estimulação real (IC 95% −6,08 a −1,72; p = 0,001). Não houve efeitos adversos graves; o mais comum foi comichão.",
-   "limitacao": "Amostra muito pequena e o único resultado positivo foi um desfecho secundário avaliado pelos pais, que perdeu significado estatístico no seguimento depois de corrigido para comparações múltiplas.",
-   "importa": "Mostra que esta técnica pode ser feita em casa com segurança, mas o efeito sobre a PHDA ainda é só uma pista que precisa de ensaios maiores antes de ser alternativa aos fármacos.",
-   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857287"
+   "title": "Uma só bebida com cafeína ou energética pode subir a tensão arterial de crianças e adolescentes durante horas",
+   "pergunta": "Que efeitos têm a cafeína e as bebidas energéticas no coração e na tensão arterial de crianças e jovens, mesmo dentro dos limites recomendados?",
+   "desenho": "Revisão sistemática: os autores procuraram e avaliaram todos os estudos publicados sobre o tema e agruparam-nos por coorte (grupo de participantes). Incluiu 6 ensaios aleatorizados, em que os participantes são sorteados para beber a bebida ou um placebo, e 3 estudos observacionais.",
+   "participantes": "14 estudos (de 1602 identificados), correspondentes a 9 coortes, com 984 participantes entre os 7 e os 19 anos.",
+   "resultado": "Uma bebida com cafeína provavelmente aumenta a tensão arterial durante várias horas, mesmo no limite de 3 mg por kg de peso que a EFSA (Autoridade Europeia para a Segurança dos Alimentos) considera seguro. Uma bebida energética com 3 mg/kg de cafeína subiu a tensão sistólica (a 'máxima') até 5,2 mmHg e a diastólica (a 'mínima') até 3,3 mmHg face a placebo; numa coorte de crianças dos 7 aos 9 anos, a diastólica subiu já com 1 mg/kg. O único estudo sobre consumo elevado e prolongado foi inconclusivo.",
+   "limitacao": "Os estudos são pequenos e nenhum tem baixo risco de viés; a certeza da evidência é baixa a moderada, e não se sabe se o consumo habitual tem efeitos duradouros.",
+   "importa": "Sugere que mesmo doses dentro do limite europeu têm efeito agudo na tensão arterial de menores, o que interessa numa altura em que as bebidas energéticas são populares entre adolescentes.",
+   "url": "https://doi.org/10.1136/archdischild-2026-331593"
   }
  ]
 }
