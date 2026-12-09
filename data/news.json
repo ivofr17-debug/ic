@@ -1,168 +1,84 @@
 {
- "date": "2026-12-08",
- "updated_at": "2026-12-08T19:09:21+00:00",
+ "date": "2026-12-09",
+ "updated_at": "2026-12-09T06:25:00+00:00",
  "items": [
   {
-   "id": "n-20261208-ormuz",
+   "id": "n-20261209-afd",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Minas incendeiam petroleiros em Ormuz e Trump diz que já não precisa de negociar com o Irão",
-   "summary": "Teerão relata quatro petroleiros em chamas depois de tocarem em minas no estreito, enquanto Washington e o Irão trocam condições para a paz sem se sentarem à mesa.",
-   "body": "Segundo a Guarda Revolucionária, três petroleiros arderam após atingirem minas navais, e o exército iraniano relatou um quarto, que tinha desligado os sistemas de identificação numa zona interdita. Donald Trump afirmou que o Irão chegou ao fim da linha e que os EUA já não precisam de negociar; o chefe da diplomacia iraniana, Abbas Araghchi, propõe reabrir Ormuz em dois dias se Washington aceitar sete condições, entre elas levantar o bloqueio naval aos portos iranianos e as sanções. O Brent caiu pela quarta sessão seguida, para cerca de 89,6 dólares por barril.",
-   "context": "Por Ormuz passa grande parte do petróleo exportado pelos países do Golfo, por isso qualquer perturbação no estreito pesa nos preços da energia em todo o mundo. O cessar-fogo de junho caiu pouco depois de assinado e as negociações estão travadas pelo programa nuclear e pelos bloqueios navais dos dois lados; segundo o chefe da energia atómica iraniana, o líder supremo, Mojtaba Khamenei, ainda não autorizou conversações sobre o nuclear.",
+   "title": "AfD passa a governar a Saxónia-Anhalt, a primeira vez da extrema-direita num estado alemão desde a guerra",
+   "summary": "Ulrich Siegmund foi eleito chefe do governo regional à segunda votação, com apoio secreto de deputados de outros partidos.",
+   "body": "No parlamento regional de Magdeburgo, com 83 lugares, Siegmund falhou a primeira ronda com 41 votos e venceu a segunda com 44, cinco acima dos 39 deputados da AfD; a candidata da CDU, apoiada por vários partidos, ficou com 25. O chanceler Friedrich Merz falou numa viragem profunda para o país, mas garantiu que as instituições estão preparadas para se defender, e o Presidente Steinmeier lembrou numa carta aberta que a Constituição vale em todos os estados. Houve protestos em Magdeburgo durante a votação.",
+   "context": "A AfD venceu as eleições regionais de setembro sem maioria absoluta, e os partidos tradicionais recusam alianças com ela, o chamado «cordão sanitário»; o voto secreto mostrou que pelo menos alguns deputados de outras bancadas o furaram. Os estados alemães controlam áreas como a polícia, as escolas e a execução de expulsões de requerentes de asilo, e os serviços de informações regionais classificam a AfD local como extremista de direita.",
    "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-    },
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/07/irao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas/"
-    }
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"},
+    {"name": "DN", "url": "https://www.dn.pt/internacional/afd-vai-governar-a-saxnia-anhalt-extrema-direita-volta-ao-poder-num-estado-alemo-pela-primeira-vez-desde-a-ii-guerra-mundial"}
    ]
   },
   {
-   "id": "n-20261208-acores",
+   "id": "n-20261209-oe2027",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Temporal em São Miguel: Governo promete ajuda e oposição pede explicações ao IPMA",
-   "summary": "Depois da chuva forte de sábado, sobretudo na Lagoa e na Ribeira Grande, Montenegro garantiu apoio da República e o Governo Regional anunciou 5 mil euros para as famílias afetadas.",
-   "body": "A tempestade da madrugada de sábado provocou inundações e deslizamentos de terras, arrastou carros para uma ribeira e deixou quase uma centena de desalojados e 17 feridos, segundo a RTP; a Lagoa foi o concelho mais atingido. O primeiro-ministro, Luís Montenegro, prometeu que a ajuda do Governo central vai chegar à região, e o Governo Regional anunciou um apoio imediato de 5 mil euros às famílias afetadas. O PS/Açores quer ouvir o IPMA numa comissão parlamentar por ter mantido o aviso amarelo quando, segundo o próprio instituto, o radar já mostrava dados compatíveis com aviso laranja; o presidente do Governo Regional garante que o sistema de alerta não falhou.",
-   "context": "Os avisos do IPMA têm quatro cores (verde, amarelo, laranja e vermelho) e orientam a Proteção Civil na decisão de alertar a população e mobilizar meios, daí a polémica sobre a cor escolhida. As autoridades decidiram não declarar estado de calamidade por considerarem suficiente o fundo regional de emergência climática, e o IPMA previa para hoje uma nova frente fria com chuva forte no arquipélago.",
+   "title": "Orçamento de 2027 tem hoje a redação final e o Chega tenta uma última jogada no IVA zero",
+   "summary": "A comissão de Orçamento fixa esta quarta-feira o texto definitivo do OE2027, mas ainda não se sabe quando o decreto chega ao Presidente.",
+   "body": "O Chega propôs passar as normas do IVA zero para um artigo próprio, separado de outras medidas, numa tentativa de as tornar mais difíceis de ignorar pelo Governo; mudar a redação final exige a concordância de todos os membros da comissão, o que é pouco provável. Se houver votos contra, segue para Belém a versão aprovada em plenário a 24 de novembro, e o envio pode atrasar se não for dispensado o prazo de reclamações, que vai até sexta-feira. Depois, António José Seguro tem 20 dias para promulgar ou vetar, ou 8 para pedir ao Tribunal Constitucional que verifique as normas antes de entrarem em vigor.",
+   "context": "A redação final serve só para harmonizar o texto do Governo com as alterações aprovadas pelos deputados, sem mudar o seu sentido. O braço de ferro vem de o Governo minoritário de Luís Montenegro dizer que não vai aplicar algumas medidas impostas por PS e Chega, como o IVA zero em alguns alimentos, por as considerar invasões da sua esfera ou meras recomendações; Montenegro volta ao Parlamento amanhã, no debate quinzenal.",
    "sources": [
-    {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/pais/temporal-nos-acores-quase-uma-centena-de-desalojados-e-17-feridos_v1783797"
-    },
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/07/mau-tempo-ps-dos-acores-quer-ouvir-ipma-e-propoe-apoio-imediato-as-familias/"
-    },
-    {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/politica/tempestade-nos-acores-montenegro-promete-ajuda-a-regiao_v1783980"
-    }
+    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/redacao-final-do-orcamento-para-2027-e-fixada-4-a-feira-mas-ainda-e-incerta-data-de-saida-para-belem/"},
+    {"name": "DN", "url": "https://www.dn.pt/pol%C3%ADtica/chega-quer-colocar-iva-zero-num-artigo-autnomo-e-mudar-redao-final-do-oramento-do-estado"}
    ]
   },
   {
-   "id": "n-20261208-musk",
+   "id": "n-20261209-fed",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Tesla e SpaceX desistem da maior fusão de sempre e escândalo na Nvidia arrasta Wall Street",
-   "summary": "As ações da Tesla afundaram cerca de 12% e as da Nvidia quase 6%, numa semana em que a Reserva Federal deve voltar a subir os juros.",
-   "body": "A Tesla e a SpaceX, ambas de Elon Musk, terminaram meses de negociações de fusão por não chegarem a acordo sobre a avaliação; juntas valiam mais de 3 biliões de dólares e o negócio seria o maior da história. Ao mesmo tempo, a Nvidia adiou o relatório trimestral, alegando falhas no controlo interno ligadas à conduta do presidente executivo, Jensen Huang, que na quinta-feira é ouvido à porta fechada pela comissão de informações da Câmara dos Representantes. Na segunda-feira, o S&P 500 caiu 1% e o Nasdaq 100, mais carregado de tecnológicas, 1,6%.",
-   "context": "Na quarta-feira, a Fed deve subir a taxa de juro em 0,25 pontos, a segunda subida desde que Kevin Warsh assumiu a presidência em maio; juros mais altos encarecem o crédito e costumam pesar mais nas empresas de crescimento, como as tecnológicas. A Nvidia é a principal fornecedora de chips para inteligência artificial, e por isso os seus problemas alimentam as dúvidas que já existiam sobre o retorno dos enormes investimentos no setor.",
+   "title": "Reserva Federal decide hoje e deve subir os juros pela segunda vez este ano",
+   "summary": "Os mercados dão como quase certa uma subida de 0,25 pontos, anunciada às 19h de Lisboa, e o foco está nas pistas para 2027.",
+   "body": "A inflação subjacente nos EUA, que exclui alimentação e energia, subiu para 3,3% em outubro, e os responsáveis da Fed temem que já não se trate só de choques passageiros, como a guerra com o Irão e a gasolina, mas também de procura forte e tarifas. Uma subida de 0,25 pontos levaria a taxa de referência para perto de 4,1%; os economistas esperam mais uma ou duas em 2027. O presidente da Fed, Kevin Warsh, tem evitado dar sinais sobre os passos seguintes, pelo que a conferência de imprensa e o novo gráfico de projeções serão lidos com lupa.",
+   "context": "Subir juros encarece o crédito e trava a procura, o que ajuda a baixar a inflação mas arrefece a economia; a Fed já tinha subido 0,25 pontos em setembro, a primeira subida em mais de três anos. O «dot plot» é um gráfico em que cada responsável da Fed marca onde espera que os juros estejam nos anos seguintes, e os mercados usam-no para antecipar a política monetária.",
    "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553"
-    },
-    {
-     "name": "Bloomberg",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade:-markets-wrap/92503536"
-    }
+    {"name": "AP", "url": "https://www.news4jax.com/news/politics/2026/12/07/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/"},
+    {"name": "ECO", "url": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"},
+    {"name": "Jornal de Negócios", "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/fed-sobe-juros-diretores-nao-acontecia-ha-38-meses"}
    ]
   },
   {
-   "id": "n-20261208-roman",
-   "tema": "ciência",
-   "edicao": "manhã",
-   "title": "Telescópio Roman, da NASA, mostra as primeiras imagens",
-   "summary": "Sete imagens de teste, entre elas as nebulosas de Carina e de Orion, estreiam um telescópio que vê de uma vez uma área do céu muito maior do que o Hubble.",
-   "body": "A NASA divulgou ontem as primeiras imagens do telescópio espacial Nancy Grace Roman, lançado a 30 de agosto e com um custo de 4,3 mil milhões de dólares. As sete fotografias resultam de cerca de 100 dias de testes e calibração e incluem a nebulosa de Orion captada por inteiro, algo que o Hubble e o James Webb só mostraram aos pedaços. As observações científicas oficiais devem começar em janeiro.",
-   "context": "O instrumento principal do Roman tem um campo de visão pelo menos 100 vezes maior do que o do Hubble, o que permite cartografar enormes quantidades de galáxias e estudar a matéria escura, que não se vê mas se deteta pela gravidade. Leva também um coronógrafo, um dispositivo que tapa o brilho de uma estrela para conseguir fotografar diretamente os planetas à sua volta.",
-   "sources": [
-    {
-     "name": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03928-w"
-    }
-   ]
-  },
-  {
-   "id": "n-20261208-nipah",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "Índia lança alerta para o vírus Nipah no estado de Telangana",
-   "summary": "Várias pessoas adoeceram depois de beberem seiva de palmeira fermentada e contaminada, e o Governo indiano enviou uma equipa para testes rápidos.",
-   "body": "O estado de Telangana, no sul da Índia, emitiu um alerta depois de as autoridades terem ligado vários casos de doença ao consumo de toddy, uma bebida alcoólica feita com seiva de palmeira. Uma equipa de 10 especialistas do Ministério da Saúde está em Hyderabad para testar e coordenar a resposta, e a população foi aconselhada a não beber seiva crua, não subir a árvores de fruto e não entrar em poços abandonados.",
-   "context": "O Nipah passa de morcegos-da-fruta para as pessoas, muitas vezes através de alimentos que eles contaminam, e pode depois transmitir-se entre humanos; nos casos graves causa encefalite (inflamação do cérebro), com confusão, convulsões e coma em 24 a 48 horas. Segundo a OMS, não há vacina nem tratamento aprovados, e a Índia tem surtos regulares, sobretudo em Kerala.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
-    }
-   ]
-  },
-  {
-   "id": "n-20261208-redes",
+   "id": "n-20261209-ciberataques",
    "tema": "tecnologia",
    "edicao": "manhã",
-   "title": "Reino Unido proíbe redes sociais a menores de 16 anos a partir de maio de 2027",
-   "summary": "A regra abrange plataformas com algoritmos de recomendação, reprodução automática ou scroll infinito, como TikTok, Instagram e YouTube; mensagens e jogos ficam de fora.",
-   "body": "O Governo britânico anunciou que a proibição entra em vigor a 26 de maio de 2027 e que as empresas terão de verificar a idade dos utilizadores, por exemplo comparando uma selfie com um documento de identificação. A Ofcom, o regulador das comunicações, fiscaliza e pode multar até 18 milhões de libras ou 10% da faturação mundial, o que for maior. Mensagens, chamadas, jogos online e serviços educativos ou de áudio, como o Duolingo e o Spotify, ficam isentos, e as plataformas podem escapar à regra se oferecerem, por exemplo, um feed só de visualização.",
-   "context": "O Reino Unido segue a Austrália, o primeiro país a proibir redes sociais a menores de 16, em dezembro de 2025: lá foram desativados milhões de contas, mas a fiscalização continua a ter falhas e a lei está a ser contestada em tribunal. A Dinamarca, a Grécia, o Canadá e outros países preparam medidas parecidas, e a União Europeia tem apertado a vigilância sobre o desenho das plataformas.",
+   "title": "Ciberataques atingem o portal da Justiça e a EPAL no mesmo dia",
+   "summary": "A Plataforma Digital da Justiça foi desfigurada por piratas informáticos e a EPAL teve parte dos sistemas afetada, sem impacto na água.",
+   "body": "Na madrugada de terça-feira, a página da Plataforma Digital da Justiça passou a mostrar a mensagem «site apreendido», reivindicada por um grupo autodenominado Gothic Panda Enterprises, com uma caricatura de Seguro, Montenegro e Ventura; o ministério garante que o Citius e os portais dos registos não foram afetados e entregou os dados recolhidos à Polícia Judiciária. À noite, a EPAL anunciou um ataque que obrigou a desligar o seu site, mas a aplicação, o balcão digital e o apoio telefónico continuam a funcionar, e o abastecimento e a qualidade da água não estão em causa.",
+   "context": "Num «defacement» os atacantes alteram o aspeto de uma página, o que não significa necessariamente que tenham roubado dados; ainda não se sabe se houve acesso a informação. Os dois casos estão a ser acompanhados pelo Centro Nacional de Cibersegurança, e nenhuma das fontes indica, para já, uma ligação entre eles.",
    "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
-    }
+    {"name": "ECO", "url": "https://eco.sapo.pt/2026/12/08/plataforma-digital-da-justica-alvo-de-incidente-de-ciberseguranca/"},
+    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/epal-alvo-de-ciberataque-sem-impacto-no-abastecimento-de-agua/"},
+    {"name": "DN", "url": "https://www.dn.pt/sociedade/portal-do-ministrio-da-justia-alvo-de-ataque-informtico"}
    ]
   },
   {
-   "id": "n-20261208-tap",
-   "tema": "nacional",
-   "edicao": "tarde",
-   "title": "Governo quer vender a TAP por inteiro e Chega impõe cinco condições",
-   "summary": "Montenegro defende passar já à privatização total da companhia aérea; Ventura acusa-o de procurar uma crise, mas não fecha a porta.",
-   "body": "Na segunda-feira, o primeiro-ministro disse que, se dependesse só dele e do Governo, a venda de 100% da TAP já estaria decidida, chamando à proposta da Lufthansa uma oportunidade de ouro, embora queira primeiro um debate alargado. Esta tarde, André Ventura acusou-o de criar uma crise artificial e admitiu suspeitar de um negócio pouco claro, mas disse que o Chega pode aceitar a venda total se houver cinco garantias públicas: manter as rotas para as comunidades emigrantes, devolver aos contribuintes os 3,2 mil milhões de euros injetados, acabar com as nomeações políticas, preservar o hub de Lisboa e aplicar a receita num plano de investimento social. O PS não diz não, mas critica a pressa e pede garantias semelhantes.",
-   "context": "Em outubro, o Governo escolheu a Lufthansa para comprar até cerca de metade do capital da TAP; vender o resto obriga a um novo concurso, e a oferta alemã avalia a empresa inteira em cerca de 2,55 mil milhões de euros. A TAP recebeu uma ajuda pública de vários milhares de milhões durante a pandemia, aprovada por Bruxelas com um plano de reestruturação, e por isso o retorno desse dinheiro está no centro do debate.",
+   "id": "n-20261209-civicus",
+   "tema": "sociedade",
+   "edicao": "manhã",
+   "title": "Portugal perde a nota máxima de liberdades cívicas por causa da violência policial em protestos",
+   "summary": "A organização Civicus baixou Portugal de «aberto» para «restrito», o segundo de cinco níveis, no seu relatório anual.",
+   "body": "O principal motivo apontado é a atuação policial nos protestos pela habitação em Lisboa e no Porto, em outubro e novembro, com bastões, cães e balas de borracha; o relatório refere ainda a lei que proíbe tapar o rosto em espaços públicos, incluindo manifestações, e a intimidação de ativistas por grupos de extrema-direita. Portugal fica ao lado de 42 países, como Espanha e Bélgica, e a pontuação desceu de 81 para 76. No mundo, só 2,6% da população vive em países com espaço cívico aberto, o pior registo em nove anos de relatório.",
+   "context": "O «espaço cívico» é a margem que as pessoas têm para se associar, manifestar e exprimir sem represálias, e a Civicus avalia-o em 198 países e territórios com base em relatos de organizações locais. Este ano 12 países desceram e nenhum subiu, incluindo democracias consolidadas como a Suécia e o Canadá; até à hora da notícia não havia reação do Governo ou da PSP.",
    "sources": [
-    {
-     "name": "Jornal de Negócios (Lusa)",
-     "url": "https://www.jornaldenegocios.pt/empresas/detalhe/chega-pede-cinco-garantias-para-admitir-aceitar-privatizacao-total-da-tap"
-    },
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/08/ventura-acusa-montenegro-de-tentar-criar-nova-crise-artificial-e-suspeita-de-negociata/"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/pol%C3%ADtica/tap-volta-ao-centro-do-jogo-poltico-governo-quer-vender-tudo-ps-trava-e-ventura-ainda-em-silncio"
-    }
+    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/portugal-perde-nota-maxima-e-baixa-para-pais-restrito-na-avaliacao-da-organizacao-de-direitos-civis-civicus-devido-a-violencia-policial/"},
+    {"name": "Civicus Monitor", "url": "https://monitor.civicus.org/press_release/2026/portugal/"}
    ]
   },
   {
-   "id": "n-20261208-israel",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Netanyahu chama apoiantes à rua contra o governo de Eisenkot",
-   "summary": "O primeiro-ministro israelita em gestão convocou um protesto para amanhã à porta do Knesset e pede aos deputados que chumbem o novo executivo.",
-   "body": "Num vídeo divulgado hoje, Benjamin Netanyahu prometeu uma oposição dura e disse esperar impedir a tomada de posse do governo que Gadi Eisenkot, antigo chefe do Estado-Maior, anunciou no domingo, mesmo antes do fim do prazo. Eisenkot tem até 14 de dezembro para submeter o executivo a um voto de confiança no parlamento e está a negociar com o partido ultraortodoxo Judaísmo Unido da Torá cedências sobre o serviço militar obrigatório, de que precisa para chegar à maioria. O ministro da Defesa, Israel Katz, aliado de Netanyahu, acusa-o de ter pressa para evitar novos ataques ao Irão.",
-   "context": "Nas eleições de 27 de outubro, o bloco de Eisenkot elegeu 48 deputados e o de Netanyahu 46, num parlamento de 120 em que a maioria exige 61, e os partidos árabes tiveram um recorde de 19 lugares. Se o voto de confiança passar, o novo governo toma posse de imediato e põe fim a anos de Netanyahu no poder; o ainda primeiro-ministro continua a responder em tribunal em três processos de corrupção.",
+   "id": "n-20261209-loboantunes",
+   "tema": "cultura",
+   "edicao": "manhã",
+   "title": "Biblioteca Lobo Antunes abre em Benfica e o irmão do escritor acusa Moedas de discursar com IA",
+   "summary": "A nova biblioteca municipal dedicada a António Lobo Antunes foi inaugurada na segunda-feira, mas a cerimónia deixou polémica.",
+   "body": "Miguel Lobo Antunes, irmão do escritor, escreveu no Facebook que o discurso de Carlos Moedas parecia feito pelo ChatGPT: um familiar pediu ao programa um texto sobre a biblioteca e, segundo ele, o resultado era igual. Na noite da inauguração já o tinha criticado por não ter agradecido ao antigo presidente da câmara Fernando Medina e à antiga vereadora da Cultura Catarina Vaz Pinto. Até à publicação da notícia, a Câmara de Lisboa não tinha respondido.",
+   "context": "António Lobo Antunes formou-se em Medicina e foi psiquiatra antes de se dedicar à escrita, e é um dos romancistas portugueses mais traduzidos e a biblioteca fica em Benfica, o bairro onde cresceu. A polémica toca numa discussão mais larga: até que ponto é aceitável que figuras públicas usem inteligência artificial para escrever discursos sem o dizer.",
    "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-    }
-   ]
-  },
-  {
-   "id": "n-20261208-qatar",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Qatar acusa o Irão de atacar um navio de gás e Teerão relata mais um petroleiro em chamas",
-   "summary": "Um dos mediadores da guerra entre os EUA e o Irão viu um metaneiro seu ser atingido no Golfo e exigiu a Teerão que pare com os atos hostis.",
-   "body": "A transportadora Nakilat contou que o metaneiro Umm Slal, que leva gás natural liquefeito, foi atingido por um objeto não identificado na noite de segunda-feira quando atravessava o Golfo; o navio ficou danificado, mas ninguém da tripulação se feriu. Hoje, o Ministério dos Negócios Estrangeiros do Qatar condenou o ataque como uma violação do direito internacional e disse reservar-se o direito de tomar medidas para se proteger. A marinha iraniana relatou ainda um quinto petroleiro em chamas depois de tocar numa mina, a leste do estreito, e repetiu que Ormuz só reabre se as suas exigências forem aceites.",
-   "context": "O Qatar é um dos maiores exportadores mundiais de gás natural liquefeito e tem tentado, com o Paquistão, mediar o fim da guerra; dias antes, o seu primeiro-ministro tinha estado com o chefe da diplomacia iraniana no Fórum de Doha. Segundo a Organização Marítima Internacional, houve pelo menos 150 incidentes com navios mercantes na região desde março.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm"
-    }
+    {"name": "Observador", "url": "https://observador.pt/2026/12/08/irmao-de-lobo-antunes-chama-pirata-a-moedas-e-acusa-o-de-usar-ia-na-inauguracao-de-biblioteca-do-escritor/"}
    ]
   }
  ]
