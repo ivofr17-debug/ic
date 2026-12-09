@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "updated_at": "2026-12-09T06:25:00+00:00",
+ "updated_at": "2026-12-09T19:09:30+00:00",
  "items": [
   {
    "id": "n-20261209-afd",
@@ -79,6 +79,45 @@
    "context": "António Lobo Antunes formou-se em Medicina e foi psiquiatra antes de se dedicar à escrita, e é um dos romancistas portugueses mais traduzidos e a biblioteca fica em Benfica, o bairro onde cresceu. A polémica toca numa discussão mais larga: até que ponto é aceitável que figuras públicas usem inteligência artificial para escrever discursos sem o dizer.",
    "sources": [
     {"name": "Observador", "url": "https://observador.pt/2026/12/08/irmao-de-lobo-antunes-chama-pirata-a-moedas-e-acusa-o-de-usar-ia-na-inauguracao-de-biblioteca-do-escritor/"}
+   ]
+  },
+  {
+   "id": "n-20261209-fedsubida",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Fed sobe mesmo os juros, por unanimidade e contra a vontade de Trump, e aponta para mais duas subidas em 2027",
+   "summary": "A taxa de referência dos EUA passa para o intervalo entre 4% e 4,25%, a segunda subida do ano.",
+   "body": "Os 12 membros com direito de voto aprovaram a subida de 0,25 pontos. As projeções dos responsáveis da Fed apontam para mais duas subidas do mesmo tamanho em 2027, no topo do que os economistas esperavam. A pesar na decisão esteve a inflação: o índice de preços preferido da Fed, com alimentação e energia incluídas, acelerou para 3,8% em outubro, quase o dobro da meta de 2%.",
+   "context": "Trump tinha exigido no domingo uma descida grande dos juros e, segundo a imprensa americana, chegou a escrever emails aos governadores da Fed; o presidente do banco central, Kevin Warsh, foi escolhido por ele e está no cargo desde maio. A independência face ao poder político existe para que os juros sejam decididos a pensar na inflação e no emprego, e não em calendários eleitorais.",
+   "sources": [
+    {"name": "Jornal de Negócios", "url": "https://www.jornaldenegocios.pt/mercados/detalhe/fed-sobe-juros-em-25-pontos-base-e-o-segundo-aumento-deste-ano-e-em-2027-ha-mais"},
+    {"name": "Observador", "url": "https://observador.pt/2026/12/09/eua-reserva-federal-desafia-trump-e-sobe-taxas-de-juro-para-combater-inflacao-elevada/"}
+   ]
+  },
+  {
+   "id": "n-20261209-sns",
+   "tema": "saúde",
+   "edicao": "tarde",
+   "title": "Ministra admite que Abrantes, Caldas e Santarém não conseguem ter as três urgências de obstetrícia abertas ao mesmo tempo",
+   "summary": "As três funcionam em rotação por falta de profissionais, e o SNS aproxima-se da fase mais exigente do ano.",
+   "body": "Ana Paula Martins garante que há sempre uma ou duas urgências disponíveis e diz que está a ser preparado, com os três serviços, um plano para concentrar a resposta da região no verão. Na urgência geral de Santarém, as dificuldades devem continuar: há obras atrasadas em três serviços, cujas camas estão indisponíveis, e parte dos doentes tem sido encaminhada para outros hospitais. A ministra disse ainda que há outras duas regiões com urgências mais frágeis, em avaliação, sem as identificar.",
+   "context": "Dezembro e janeiro são os meses mais difíceis para os hospitais, porque a procura sobe e é mais complicado preencher escalas na época das festas. A pressão agrava-se com cerca de 3000 pessoas que já não precisam de estar internadas mas continuam no hospital por falta de vaga em cuidados continuados ou respostas sociais.",
+   "sources": [
+    {"name": "RTP", "url": "https://www.rtp.pt/noticias/pais/abrantes-caldas-e-santarem-ministra-admite-que-tres-urgencias-de-obstetricia-nao-podem-funcionar-ao-mesmo-tempo_n1784323"},
+    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/09/urgencias-de-obstetricia-em-rotacao-no-ribatejo-e-sns-entra-em-fase-critica-admite-ministra-da-saude/"}
+   ]
+  },
+  {
+   "id": "n-20261209-lecornu",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Governo francês enfrenta duas moções de censura na sexta-feira e depende do partido de Le Pen",
+   "summary": "A esquerda quer derrubar Sébastien Lecornu por ter feito avançar o orçamento da segurança social sem votação, mas a União Nacional tem dado sinais de que não quer a queda.",
+   "body": "As moções, uma da França Insubmissa e outra dos socialistas, são votadas na sexta-feira às 8h de Lisboa. A União Nacional deixou passar o prazo para apresentar a sua: Marine Le Pen disse preferir um mau orçamento a nenhum, e Jordan Bardella afastou escolher a instabilidade. O partido já conseguiu que as pensões acompanhem a inflação por inteiro, mas contesta o novo limite de 1000 euros à dedução fiscal dos reformados.",
+   "context": "O artigo 49.3 da Constituição francesa permite ao Governo aprovar um texto sem votação, e a única forma de o travar é derrubar o executivo com uma moção de censura; como ninguém tem maioria no Parlamento, o Governo terá de o usar várias vezes até fechar o orçamento de 2027. Tudo isto acontece a poucos meses das presidenciais da primavera, em que Le Pen surge como favorita nas sondagens.",
+   "sources": [
+    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/09/futuro-do-governo-frances-esta-nas-maos-de-marine-le-pen-face-a-duas-mocoes-de-censura/"},
+    {"name": "Reuters", "url": "https://srnnews.com/france-rams-social-security-bill-through-parliament-as-rn-signals-backing/"}
    ]
   }
  ]
