@@ -1,123 +1,115 @@
 {
- "date": "2026-12-09",
- "updated_at": "2026-12-09T19:09:30+00:00",
+ "date": "2026-12-10",
+ "updated_at": "2026-12-10T06:16:11+00:00",
  "items": [
   {
-   "id": "n-20261209-afd",
+   "id": "n-20261210-israel",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "AfD passa a governar a Saxónia-Anhalt, a primeira vez da extrema-direita num estado alemão desde a guerra",
-   "summary": "Ulrich Siegmund foi eleito chefe do governo regional à segunda votação, com apoio secreto de deputados de outros partidos.",
-   "body": "No parlamento regional de Magdeburgo, com 83 lugares, Siegmund falhou a primeira ronda com 41 votos e venceu a segunda com 44, cinco acima dos 39 deputados da AfD; a candidata da CDU, apoiada por vários partidos, ficou com 25. O chanceler Friedrich Merz falou numa viragem profunda para o país, mas garantiu que as instituições estão preparadas para se defender, e o Presidente Steinmeier lembrou numa carta aberta que a Constituição vale em todos os estados. Houve protestos em Magdeburgo durante a votação.",
-   "context": "A AfD venceu as eleições regionais de setembro sem maioria absoluta, e os partidos tradicionais recusam alianças com ela, o chamado «cordão sanitário»; o voto secreto mostrou que pelo menos alguns deputados de outras bancadas o furaram. Os estados alemães controlam áreas como a polícia, as escolas e a execução de expulsões de requerentes de asilo, e os serviços de informações regionais classificam a AfD local como extremista de direita.",
+   "title": "Parlamento de Israel vota hoje o governo de Gadi Eisenkot, que pode afastar Netanyahu",
+   "summary": "O antigo chefe militar lidera um bloco minoritário e depende da abstenção de dois partidos liderados por árabes.",
+   "body": "Com a entrada do partido ultraortodoxo Judaísmo Unido da Torá, o bloco de Eisenkot chega aos 54 deputados em 120, contra 46 do bloco de Benjamin Netanyahu; os dois partidos liderados por árabes, com 19, prometeram abster-se, segundo a BBC. A votação é esta tarde e basta uma maioria simples. Avigdor Lieberman ficaria com a Defesa e Yair Lapid com os Negócios Estrangeiros; Netanyahu contesta o novo executivo e convocou os apoiantes para protestar.",
+   "context": "As eleições de 27 de outubro não deram maioria a nenhum dos blocos, e o Presidente Isaac Herzog encarregou Eisenkot de formar governo. Um dos pontos mais frágeis da aliança é o serviço militar dos ultraortodoxos: menos de 10% dos homens desta comunidade se alistam, e o acordo promete pôr na lei o princípio do serviço universal e, ao mesmo tempo, reconhecer o estatuto dos estudantes da Torá.",
    "sources": [
-    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"},
-    {"name": "DN", "url": "https://www.dn.pt/internacional/afd-vai-governar-a-saxnia-anhalt-extrema-direita-volta-ao-poder-num-estado-alemo-pela-primeira-vez-desde-a-ii-guerra-mundial"}
+    {
+     "name": "BBC",
+     "url": "https://www.yahoo.com/news/world/articles/israels-eisenkot-expands-coalition-ahead-141050528.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    }
    ]
   },
   {
-   "id": "n-20261209-oe2027",
+   "id": "n-20261210-oe2027",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Orçamento de 2027 tem hoje a redação final e o Chega tenta uma última jogada no IVA zero",
-   "summary": "A comissão de Orçamento fixa esta quarta-feira o texto definitivo do OE2027, mas ainda não se sabe quando o decreto chega ao Presidente.",
-   "body": "O Chega propôs passar as normas do IVA zero para um artigo próprio, separado de outras medidas, numa tentativa de as tornar mais difíceis de ignorar pelo Governo; mudar a redação final exige a concordância de todos os membros da comissão, o que é pouco provável. Se houver votos contra, segue para Belém a versão aprovada em plenário a 24 de novembro, e o envio pode atrasar se não for dispensado o prazo de reclamações, que vai até sexta-feira. Depois, António José Seguro tem 20 dias para promulgar ou vetar, ou 8 para pedir ao Tribunal Constitucional que verifique as normas antes de entrarem em vigor.",
-   "context": "A redação final serve só para harmonizar o texto do Governo com as alterações aprovadas pelos deputados, sem mudar o seu sentido. O braço de ferro vem de o Governo minoritário de Luís Montenegro dizer que não vai aplicar algumas medidas impostas por PS e Chega, como o IVA zero em alguns alimentos, por as considerar invasões da sua esfera ou meras recomendações; Montenegro volta ao Parlamento amanhã, no debate quinzenal.",
+   "title": "Chega chumba a redação final do Orçamento e o texto segue com erros por corrigir",
+   "summary": "O OE2027 continua aprovado, mas sem as correções técnicas dos serviços do Parlamento, no dia em que Montenegro vai ao debate quinzenal.",
+   "body": "O Chega queria aproveitar esta fase para clarificar a norma do IVA zero nos alimentos; os outros partidos recusaram, por entenderem que já não se pode mexer no conteúdo, e o partido votou contra. Ficam assim por resolver falhas como os 44 milhões de euros a mais para as freguesias, que não aparecem nos mapas de despesa, ou Cinfães colocado no distrito do Porto em vez de Viseu. O presidente da Assembleia, Aguiar-Branco, procura uma solução antes de o diploma seguir para Belém; se não houver unanimidade para dispensar o prazo de reclamações, só lá chega na próxima semana.",
+   "context": "A redação final serve para harmonizar e corrigir o texto, não para o alterar, e chumbá-la não anula a aprovação de 24 de novembro. Depois de receber o decreto, o Presidente António José Seguro tem 20 dias para promulgar ou vetar, ou 8 para pedir a fiscalização ao Tribunal Constitucional, uma hipótese em aberto porque o Governo considera inconstitucional o IVA zero e diz que não o aplica.",
    "sources": [
-    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/redacao-final-do-orcamento-para-2027-e-fixada-4-a-feira-mas-ainda-e-incerta-data-de-saida-para-belem/"},
-    {"name": "DN", "url": "https://www.dn.pt/pol%C3%ADtica/chega-quer-colocar-iva-zero-num-artigo-autnomo-e-mudar-redao-final-do-oramento-do-estado"}
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/09/milhoes-que-desaparecem-e-falhas-de-geografia-os-erros-que-o-oe-pode-ter-e-que-aguiar-branco-tenta-impedir/"
+    },
+    {
+     "name": "Jornal de Negócios",
+     "url": "https://jornaldenegocios.pt/economia/detalhe/chega-chumba-redacao-final-do-oe-2027-normas-aprovadas-na-especialidade-mantem-se"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/economia/chega-chumba-redacao-final-do-orcamento-e-texto-segue-como-ficou-em-especialidade_n1784295"
+    }
    ]
   },
   {
-   "id": "n-20261209-fed",
+   "id": "n-20261210-tap",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Reserva Federal decide hoje e deve subir os juros pela segunda vez este ano",
-   "summary": "Os mercados dão como quase certa uma subida de 0,25 pontos, anunciada às 19h de Lisboa, e o foco está nas pistas para 2027.",
-   "body": "A inflação subjacente nos EUA, que exclui alimentação e energia, subiu para 3,3% em outubro, e os responsáveis da Fed temem que já não se trate só de choques passageiros, como a guerra com o Irão e a gasolina, mas também de procura forte e tarifas. Uma subida de 0,25 pontos levaria a taxa de referência para perto de 4,1%; os economistas esperam mais uma ou duas em 2027. O presidente da Fed, Kevin Warsh, tem evitado dar sinais sobre os passos seguintes, pelo que a conferência de imprensa e o novo gráfico de projeções serão lidos com lupa.",
-   "context": "Subir juros encarece o crédito e trava a procura, o que ajuda a baixar a inflação mas arrefece a economia; a Fed já tinha subido 0,25 pontos em setembro, a primeira subida em mais de três anos. O «dot plot» é um gráfico em que cada responsável da Fed marca onde espera que os juros estejam nos anos seguintes, e os mercados usam-no para antecipar a política monetária.",
+   "title": "Montenegro defende entregar toda a TAP à Lufthansa e chama-lhe uma «troca»",
+   "summary": "O Estado cederia os 50,1% que ainda conservaria na companhia e ficaria com cerca de 5% do grupo alemão.",
+   "body": "A proposta da Lufthansa avalia a totalidade da TAP em 2552 milhões de euros e só é válida até as autoridades europeias se pronunciarem sobre a venda parcial já acordada, o que pode obrigar a uma decisão dentro de cerca de seis meses. O primeiro-ministro diz que o contrato garante a sede em Lisboa, as rotas e cerca de 4 mil milhões de euros em aviões numa primeira fase. O PS pede cautela e garantias sobre o hub de Lisboa e as ligações às ilhas e às comunidades, e André Ventura acusou Montenegro de amadorismo.",
+   "context": "O processo em curso prevê vender até 49,9% da TAP, com o Estado a manter a maioria; passar aos 100% é um passo político diferente, e o Governo não tem maioria no Parlamento. Um «hub» é o aeroporto onde uma companhia concentra as ligações entre voos, e o receio dos críticos é que Lisboa perca esse papel dentro de um grupo maior.",
    "sources": [
-    {"name": "AP", "url": "https://www.news4jax.com/news/politics/2026/12/07/fed-interest-rate-hike-anticipated-with-inflation-remaining-stubbornly-persistent/"},
-    {"name": "ECO", "url": "https://eco.sapo.pt/2026/12/06/eco-da-semana-fed-inflacao-nos-eua-e-hernandez-de-cos-ouvido-em-bruxelas/"},
-    {"name": "Jornal de Negócios", "url": "https://www.jornaldenegocios.pt/economia/politica-monetaria/detalhe/fed-sobe-juros-diretores-nao-acontecia-ha-38-meses"}
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/economia/negocio-com-lufthansa-e-uma-troca-montenegro-insiste-em-oportunidade-unica-na-tap_n1784275"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/pol%C3%ADtica/tap-volta-ao-centro-do-jogo-poltico-governo-quer-vender-tudo-ps-trava-e-ventura-ainda-em-silncio"
+    },
+    {
+     "name": "Dinheiro Vivo (DN)",
+     "url": "https://dinheirovivo.dn.pt/empresas/montenegro-reitera-oportunidade-nica-na-venda-da-tap-falando-numa-troca-no-numa-privatizao"
+    }
    ]
   },
   {
-   "id": "n-20261209-ciberataques",
-   "tema": "tecnologia",
+   "id": "n-20261210-inem",
+   "tema": "saúde",
    "edicao": "manhã",
-   "title": "Ciberataques atingem o portal da Justiça e a EPAL no mesmo dia",
-   "summary": "A Plataforma Digital da Justiça foi desfigurada por piratas informáticos e a EPAL teve parte dos sistemas afetada, sem impacto na água.",
-   "body": "Na madrugada de terça-feira, a página da Plataforma Digital da Justiça passou a mostrar a mensagem «site apreendido», reivindicada por um grupo autodenominado Gothic Panda Enterprises, com uma caricatura de Seguro, Montenegro e Ventura; o ministério garante que o Citius e os portais dos registos não foram afetados e entregou os dados recolhidos à Polícia Judiciária. À noite, a EPAL anunciou um ataque que obrigou a desligar o seu site, mas a aplicação, o balcão digital e o apoio telefónico continuam a funcionar, e o abastecimento e a qualidade da água não estão em causa.",
-   "context": "Num «defacement» os atacantes alteram o aspeto de uma página, o que não significa necessariamente que tenham roubado dados; ainda não se sabe se houve acesso a informação. Os dois casos estão a ser acompanhados pelo Centro Nacional de Cibersegurança, e nenhuma das fontes indica, para já, uma ligação entre eles.",
+   "title": "Centrais do INEM ficaram duas horas sem sistema informático e fizeram a triagem em papel",
+   "summary": "A falha de quarta-feira à noite afetou as quatro centrais que atendem as emergências médicas do 112.",
+   "body": "O sistema parou entre as 21h30 e as 23h30, por causa de um problema num dos quatro servidores internos que servem Lisboa, Porto, Coimbra e Loulé. O INEM garante que as chamadas continuaram a ser atendidas e os meios enviados, e vai apurar a causa. O sindicato dos técnicos de emergência fala em chamadas em espera e diz que estas falhas são frequentes desde que entrou em funcionamento, este ano, um novo sistema.",
+   "context": "Os CODU, Centros de Orientação de Doentes Urgentes, recebem as chamadas de saúde do 112, avaliam a gravidade e decidem que meios enviar. A triagem em papel faz parte do plano de contingência, mas, segundo o sindicato, é mais lenta e tem maior margem de erro.",
    "sources": [
-    {"name": "ECO", "url": "https://eco.sapo.pt/2026/12/08/plataforma-digital-da-justica-alvo-de-incidente-de-ciberseguranca/"},
-    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/epal-alvo-de-ciberataque-sem-impacto-no-abastecimento-de-agua/"},
-    {"name": "DN", "url": "https://www.dn.pt/sociedade/portal-do-ministrio-da-justia-alvo-de-ataque-informtico"}
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/sistema-informatico-dos-codu-do-inem-volta-a-funcionar-apos-falha-de-duas-horas_n1784404"
+    }
    ]
   },
   {
-   "id": "n-20261209-civicus",
-   "tema": "sociedade",
+   "id": "n-20261210-elefante",
+   "tema": "ciência",
    "edicao": "manhã",
-   "title": "Portugal perde a nota máxima de liberdades cívicas por causa da violência policial em protestos",
-   "summary": "A organização Civicus baixou Portugal de «aberto» para «restrito», o segundo de cinco níveis, no seu relatório anual.",
-   "body": "O principal motivo apontado é a atuação policial nos protestos pela habitação em Lisboa e no Porto, em outubro e novembro, com bastões, cães e balas de borracha; o relatório refere ainda a lei que proíbe tapar o rosto em espaços públicos, incluindo manifestações, e a intimidação de ativistas por grupos de extrema-direita. Portugal fica ao lado de 42 países, como Espanha e Bélgica, e a pontuação desceu de 81 para 76. No mundo, só 2,6% da população vive em países com espaço cívico aberto, o pior registo em nove anos de relatório.",
-   "context": "O «espaço cívico» é a margem que as pessoas têm para se associar, manifestar e exprimir sem represálias, e a Civicus avalia-o em 198 países e territórios com base em relatos de organizações locais. Este ano 12 países desceram e nenhum subiu, incluindo democracias consolidadas como a Suécia e o Canadá; até à hora da notícia não havia reação do Governo ou da PSP.",
+   "title": "Há 2,6 milhões de anos, antepassados dos humanos já desmanchavam elefantes com ferramentas de pedra",
+   "summary": "Uma carcaça encontrada na Etiópia é, segundo os autores, a prova mais antiga conhecida deste comportamento.",
+   "body": "Na zona de Ledi-Geraru, na região de Afar, a equipa encontrou mais de 500 lascas de pedra junto aos restos de um elefante extinto com cerca de 10 toneladas, e uma costela com marcas de corte. Muitas lascas encaixam umas nas outras, sinal de que as pedras foram levadas para ali e partidas no local. Nada indica que o animal tenha sido caçado: terá sido aproveitado já morto, num sítio por onde também passaram crocodilos e hienas. O estudo saiu na Nature.",
+   "context": "Não se sabe que espécie fez isto: na região viviam os primeiros membros do género Homo, mas também Australopithecus e Paranthropus, e o fabrico de ferramentas não era exclusivo do nosso género. Trata-se de um único local e de uma única carcaça, por isso a ideia de que vários indivíduos cooperaram é plausível, mas não está provada.",
    "sources": [
-    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/08/portugal-perde-nota-maxima-e-baixa-para-pais-restrito-na-avaliacao-da-organizacao-de-direitos-civis-civicus-devido-a-violencia-policial/"},
-    {"name": "Civicus Monitor", "url": "https://monitor.civicus.org/press_release/2026/portugal/"}
+    {
+     "name": "Reuters",
+     "url": "https://srnnews.com/heres-how-human-forerunners-butchered-an-elephant-2-6-million-years-ago/"
+    }
    ]
   },
   {
-   "id": "n-20261209-loboantunes",
+   "id": "n-20261210-vermeer",
    "tema": "cultura",
    "edicao": "manhã",
-   "title": "Biblioteca Lobo Antunes abre em Benfica e o irmão do escritor acusa Moedas de discursar com IA",
-   "summary": "A nova biblioteca municipal dedicada a António Lobo Antunes foi inaugurada na segunda-feira, mas a cerimónia deixou polémica.",
-   "body": "Miguel Lobo Antunes, irmão do escritor, escreveu no Facebook que o discurso de Carlos Moedas parecia feito pelo ChatGPT: um familiar pediu ao programa um texto sobre a biblioteca e, segundo ele, o resultado era igual. Na noite da inauguração já o tinha criticado por não ter agradecido ao antigo presidente da câmara Fernando Medina e à antiga vereadora da Cultura Catarina Vaz Pinto. Até à publicação da notícia, a Câmara de Lisboa não tinha respondido.",
-   "context": "António Lobo Antunes formou-se em Medicina e foi psiquiatra antes de se dedicar à escrita, e é um dos romancistas portugueses mais traduzidos e a biblioteca fica em Benfica, o bairro onde cresceu. A polémica toca numa discussão mais larga: até que ponto é aceitável que figuras públicas usem inteligência artificial para escrever discursos sem o dizer.",
+   "title": "«A Leiteira», de Vermeer, vem a Portugal pela primeira vez e fica em Lisboa durante fevereiro",
+   "summary": "O Museu Gulbenkian expõe a pintura de 1 a 28 de fevereiro, emprestada pelo Rijksmuseum de Amesterdão.",
+   "body": "O quadro terá uma sala só para si na Galeria de Exposições Temporárias, com espaço desenhado pelo arquiteto Manuel Aires Mateus, e pode ser visto todos os dias entre as 9h e as 21h. A Fundação Gulbenkian, que anunciou a exposição na quarta-feira, sublinha que o museu holandês raramente empresta obras do pintor.",
+   "context": "Johannes Vermeer (1632–1675) deixou apenas cerca de 37 pinturas conhecidas, e esta, de cerca de 1658–1659, mostra uma cena doméstica simples: uma mulher a verter leite. Calouste Gulbenkian nunca comprou um Vermeer, embora a sua correspondência mostre grande interesse pelo pintor.",
    "sources": [
-    {"name": "Observador", "url": "https://observador.pt/2026/12/08/irmao-de-lobo-antunes-chama-pirata-a-moedas-e-acusa-o-de-usar-ia-na-inauguracao-de-biblioteca-do-escritor/"}
-   ]
-  },
-  {
-   "id": "n-20261209-fedsubida",
-   "tema": "economia",
-   "edicao": "tarde",
-   "title": "Fed sobe mesmo os juros, por unanimidade e contra a vontade de Trump, e aponta para mais duas subidas em 2027",
-   "summary": "A taxa de referência dos EUA passa para o intervalo entre 4% e 4,25%, a segunda subida do ano.",
-   "body": "Os 12 membros com direito de voto aprovaram a subida de 0,25 pontos. As projeções dos responsáveis da Fed apontam para mais duas subidas do mesmo tamanho em 2027, no topo do que os economistas esperavam. A pesar na decisão esteve a inflação: o índice de preços preferido da Fed, com alimentação e energia incluídas, acelerou para 3,8% em outubro, quase o dobro da meta de 2%.",
-   "context": "Trump tinha exigido no domingo uma descida grande dos juros e, segundo a imprensa americana, chegou a escrever emails aos governadores da Fed; o presidente do banco central, Kevin Warsh, foi escolhido por ele e está no cargo desde maio. A independência face ao poder político existe para que os juros sejam decididos a pensar na inflação e no emprego, e não em calendários eleitorais.",
-   "sources": [
-    {"name": "Jornal de Negócios", "url": "https://www.jornaldenegocios.pt/mercados/detalhe/fed-sobe-juros-em-25-pontos-base-e-o-segundo-aumento-deste-ano-e-em-2027-ha-mais"},
-    {"name": "Observador", "url": "https://observador.pt/2026/12/09/eua-reserva-federal-desafia-trump-e-sobe-taxas-de-juro-para-combater-inflacao-elevada/"}
-   ]
-  },
-  {
-   "id": "n-20261209-sns",
-   "tema": "saúde",
-   "edicao": "tarde",
-   "title": "Ministra admite que Abrantes, Caldas e Santarém não conseguem ter as três urgências de obstetrícia abertas ao mesmo tempo",
-   "summary": "As três funcionam em rotação por falta de profissionais, e o SNS aproxima-se da fase mais exigente do ano.",
-   "body": "Ana Paula Martins garante que há sempre uma ou duas urgências disponíveis e diz que está a ser preparado, com os três serviços, um plano para concentrar a resposta da região no verão. Na urgência geral de Santarém, as dificuldades devem continuar: há obras atrasadas em três serviços, cujas camas estão indisponíveis, e parte dos doentes tem sido encaminhada para outros hospitais. A ministra disse ainda que há outras duas regiões com urgências mais frágeis, em avaliação, sem as identificar.",
-   "context": "Dezembro e janeiro são os meses mais difíceis para os hospitais, porque a procura sobe e é mais complicado preencher escalas na época das festas. A pressão agrava-se com cerca de 3000 pessoas que já não precisam de estar internadas mas continuam no hospital por falta de vaga em cuidados continuados ou respostas sociais.",
-   "sources": [
-    {"name": "RTP", "url": "https://www.rtp.pt/noticias/pais/abrantes-caldas-e-santarem-ministra-admite-que-tres-urgencias-de-obstetricia-nao-podem-funcionar-ao-mesmo-tempo_n1784323"},
-    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/09/urgencias-de-obstetricia-em-rotacao-no-ribatejo-e-sns-entra-em-fase-critica-admite-ministra-da-saude/"}
-   ]
-  },
-  {
-   "id": "n-20261209-lecornu",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Governo francês enfrenta duas moções de censura na sexta-feira e depende do partido de Le Pen",
-   "summary": "A esquerda quer derrubar Sébastien Lecornu por ter feito avançar o orçamento da segurança social sem votação, mas a União Nacional tem dado sinais de que não quer a queda.",
-   "body": "As moções, uma da França Insubmissa e outra dos socialistas, são votadas na sexta-feira às 8h de Lisboa. A União Nacional deixou passar o prazo para apresentar a sua: Marine Le Pen disse preferir um mau orçamento a nenhum, e Jordan Bardella afastou escolher a instabilidade. O partido já conseguiu que as pensões acompanhem a inflação por inteiro, mas contesta o novo limite de 1000 euros à dedução fiscal dos reformados.",
-   "context": "O artigo 49.3 da Constituição francesa permite ao Governo aprovar um texto sem votação, e a única forma de o travar é derrubar o executivo com uma moção de censura; como ninguém tem maioria no Parlamento, o Governo terá de o usar várias vezes até fechar o orçamento de 2027. Tudo isto acontece a poucos meses das presidenciais da primavera, em que Le Pen surge como favorita nas sondagens.",
-   "sources": [
-    {"name": "Observador (Lusa)", "url": "https://observador.pt/2026/12/09/futuro-do-governo-frances-esta-nas-maos-de-marine-le-pen-face-a-duas-mocoes-de-censura/"},
-    {"name": "Reuters", "url": "https://srnnews.com/france-rams-social-security-bill-through-parliament-as-rn-signals-backing/"}
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/cultura/a-leiteira-obra-prima-de-vermeer-pode-ser-vista-em-portugal-pela-primeira-vez-em-fevereiro"
+    }
    ]
   }
  ]
