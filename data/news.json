@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10T06:16:11+00:00",
+ "updated_at": "2026-12-10T19:19:39+00:00",
  "items": [
   {
    "id": "n-20261210-israel",
@@ -109,6 +109,71 @@
     {
      "name": "DN",
      "url": "https://www.dn.pt/cultura/a-leiteira-obra-prima-de-vermeer-pode-ser-vista-em-portugal-pela-primeira-vez-em-fevereiro"
+    }
+   ]
+  },
+  {
+   "id": "n-20261210-pna",
+   "tema": "saúde",
+   "edicao": "tarde",
+   "title": "Anuladas as provas de dois médicos que usaram óculos inteligentes no exame da especialidade",
+   "summary": "O júri da Prova Nacional de Acesso decidiu a anulação e o caso seguiu para o Ministério Público e para a Ordem dos Médicos.",
+   "body": "Os aparelhos foram detetados pelos vigilantes a 25 de novembro, em Santa Maria da Feira. Segundo fontes citadas pela Lusa, uma candidata usava óculos modificados com inteligência artificial e um candidato tinha uns com câmara, que enviavam imagens para alguém no exterior, de quem receberia informação por auriculares. Os dois ainda têm direito a ser ouvidos, um procedimento em curso, e o Ministério da Saúde está a avaliar novas medidas para detetar dispositivos eletrónicos nas próximas edições.",
+   "context": "A Prova Nacional de Acesso, que substituiu o antigo exame Harrison, ordena os candidatos na escolha da especialidade e do hospital de formação; este ano fizeram-na mais de 2700 médicos. O regulamento proíbe qualquer dispositivo eletrónico durante o exame, seja qual for o fim, e prevê a anulação da prova.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/10/medicos-que-usaram-oculos-com-ia-e-camara-durante-exame-de-acesso-veem-prova-anulada-acss-denunciou-caso-ao-ministerio-publico/"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/sociedade/anuladas-provas-de-mdicos-apanhados-a-usar-culos-com-ia-e-cmara-de-filmar"
+    },
+    {
+     "name": "DN (26 de novembro)",
+     "url": "https://www.dn.pt/sociedade/ordem-pede-explicaes-sobre-mdicos-apanhados-a-copiar-na-prova-de-acesso-especialidade"
+    }
+   ]
+  },
+  {
+   "id": "n-20261210-duodecimos",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Montenegro diz estar pronto para governar em duodécimos se o Orçamento não entrar em vigor a 1 de janeiro",
+   "summary": "No último debate quinzenal do ano, o primeiro-ministro repetiu que não vai aplicar o IVA zero nos alimentos.",
+   "body": "O cenário foi levantado pela Iniciativa Liberal: se o Presidente pedir a fiscalização do Orçamento ao Tribunal Constitucional, o ano pode começar sem ele. Montenegro desvalorizou essa hipótese e disse que, se o texto for promulgado como está, cumpre tudo menos aquilo a que entende não estar obrigado, por considerar o IVA zero ineficaz e injusto. A oposição acusou-o de desrespeitar o Parlamento; José Luís Carneiro, do PS, lembrou que o primeiro-ministro não está acima da Assembleia, e André Ventura, do Chega, acusou o Governo de não querer ajudar as pessoas.",
+   "context": "Governar em duodécimos significa prolongar o orçamento do ano anterior e, em regra, gastar por mês até um doze avos do que lá estava previsto: o Estado continua a funcionar, mas as medidas novas ficam à espera. O IVA zero foi aprovado pela oposição na especialidade, e o Governo alega que o Parlamento foi além dos seus poderes.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/as-mil-maneiras-de-falar-do-iva-zero-a-tap-e-a-batata-quente-solverde/"
+    },
+    {
+     "name": "Lusa (no DNotícias)",
+     "url": "https://www.dnoticias.pt/2026/12/10/515895-montenegro-desdramatiza-cenario-de-breve-execucao-orcamental-por-duodecimos/"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/politica/debate-quinzenal-montenegro-anuncia-1-3-milhoes-de-euros-para-apoiar-populacoes-dos-acores_e1784577"
+    }
+   ]
+  },
+  {
+   "id": "n-20261210-epal",
+   "tema": "tecnologia",
+   "edicao": "tarde",
+   "title": "EPAL confirma que o ciberataque chegou a dados pessoais de clientes e trabalhadores",
+   "summary": "A empresa que abastece Lisboa ainda não sabe a extensão da fuga e garante que a água não foi afetada.",
+   "body": "A EPAL apresentou queixa-crime e está a recuperar os sistemas com o Centro Nacional de Cibersegurança, a Comissão Nacional de Proteção de Dados e a Polícia Judiciária. Não disse que tipo de dados foi acedido nem quantas pessoas estão em causa. O site está desligado, mas a aplicação MyAqua, o balcão digital e o atendimento telefónico funcionam; a empresa pede que só se confie nos canais oficiais.",
+   "context": "O ataque ao grupo Águas de Portugal, de que a EPAL faz parte, foi conhecido esta semana, ao mesmo tempo que um outro ao portal da Justiça. Depois de uma fuga destas, o risco mais comum é a burla: mensagens ou chamadas que usam dados verdadeiros para parecerem legítimas e pedir pagamentos ou códigos.",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes_n1784596"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/10/ciberataque-a-epal-acedeu-a-dados-de-trabalhadores-e-clientes-empresa-apresentou-queixa-crime/"
     }
    ]
   }
