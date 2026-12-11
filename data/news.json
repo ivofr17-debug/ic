@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated_at": "2026-12-11T06:14:43+00:00",
+ "updated_at": "2026-12-11T19:12:54+00:00",
  "items": [
   {
    "id": "n-20261211-eisenkot",
@@ -101,6 +101,59 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
+    }
+   ]
+  },
+  {
+   "id": "n-20261211-educacao",
+   "tema": "educação",
+   "edicao": "tarde",
+   "title": "Governo aprova reorganização da escola: inglês no 1.º ano e Matemática obrigatória até ao 12.º",
+   "summary": "O Conselho de Ministros aprovou as linhas gerais de uma reforma que redesenha os ciclos de ensino, ainda sujeita a consulta pública e ao Parlamento.",
+   "body": "O primário passa a ir do 1.º ao 6.º ano e o secundário começa no 7.º, dividido numa fase inicial (até ao 9.º) e numa avançada (10.º a 12.º), segundo o DN. Logo no 1.º ano os alunos têm professores próprios de Inglês e de Educação Física, além do titular de turma; no secundário avançado acabam os quatro cursos científico-humanísticos e há um tronco comum de Português, Matemática, Filosofia, Educação Física e uma língua estrangeira, com duas opcionais por ano. O ministro Fernando Alexandre diz que a mudança aproxima Portugal da forma como as qualificações se organizam lá fora; haverá prova de Português e Matemática no fim do 6.º ano.",
+   "context": "Hoje a Matemática só é obrigatória no secundário em duas das quatro áreas e o 1.º ciclo tem um único professor por turma. A proposta vai agora ser discutida com o Conselho Nacional de Educação, escolas, sindicatos e partidos, com consulta pública prevista para o início de 2027, e exige mudar a Lei de Bases do Sistema Educativo na Assembleia; os projetos-piloto começam em 2027/28 no primário e 2028/29 no secundário.",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/pol%C3%ADtica/reforma-na-educao-alinhada-com-organizao-das-qualificaes-a-nvel-internacional-diz-ministro"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/11/governo-prepara-mudancas-na-educacao-tres-professores-no-1-o-ano-fusao-de-ciclos-de-ensino-e-fim-das-areas-no-secundario/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261211-eisenkot2",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "No primeiro dia, Eisenkot promete reforçar o exército e já enfrenta tensão por causa das isenções militares",
+   "summary": "O novo primeiro-ministro israelita reuniu-se duas horas com Netanyahu e falou ao telefone com Trump.",
+   "body": "Eisenkot anunciou que quer aumentar o exército e o número de reservistas, com o esforço repartido por toda a sociedade, segundo a Reuters. Ao mesmo tempo, aceitou um acordo com o partido ultraortodoxo Judaísmo Unido da Torá para isentar do serviço militar os estudantes religiosos a tempo inteiro, o que irritou outros parceiros da coligação. Teve uma reunião de transição de duas horas com Netanyahu, agora líder da oposição, e combinou com Trump encontrarem-se em breve.",
+   "context": "A isenção militar dos ultraortodoxos é uma das questões mais divisivas em Israel desde a guerra em Gaza, que exigiu longos períodos de serviço aos reservistas. O governo de Eisenkot é minoritário e junta partidos de direita, ultraortodoxos, centristas e de esquerda, pelo que qualquer desentendimento interno pode pô-lo em risco.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.yahoo.com/news/politics/articles/israels-eisenkot-vows-boost-military-154854572.html"
+    }
+   ]
+  },
+  {
+   "id": "n-20261211-bolsaseuropa",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Queda das bolsas espalha-se à Ásia e à Europa, que fecha a semana a perder 2%",
+   "summary": "O índice europeu STOXX 600 terminou o dia em mínimos de duas semanas, arrastado pela energia e pela banca.",
+   "body": "Na Ásia a quebra foi forte: a bolsa da Coreia do Sul perdeu 5,4%, a de Taiwan 5,3% e a do Japão 3,8%, segundo a AP. Na Europa, o STOXX 600 chegou a cair mais de 2% de manhã mas fechou com uma perda de 0,64%, segundo a Reuters; o setor da energia caiu 4,3% com o petróleo no nível mais baixo desde agosto, enquanto as companhias aéreas Lufthansa e Ryanair subiram com o combustível mais barato. Pesaram os sinais de que os juros vão continuar a subir nos EUA e as dúvidas sobre o financiamento da inteligência artificial.",
+   "context": "A inflação nos EUA ficou nos 3,7% em novembro, o que reforça a ideia de novas subidas de juros pela Reserva Federal. Na próxima semana reúne-se o Banco Central Europeu, e os mercados esperam também uma subida de 0,25 pontos, o que encarece o crédito para empresas e famílias na zona euro.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html"
+    },
+    {
+     "name": "AP (BNN Bloomberg)",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
     }
    ]
   }
