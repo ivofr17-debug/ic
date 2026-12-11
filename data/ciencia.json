@@ -1,31 +1,31 @@
 {
- "updated": "8 dez",
+ "updated": "11 dez",
  "items": [
   {
-   "id": "c-dor-lombar",
-   "journal": "The Lancet Rheumatology",
-   "date": "7 dez 2026",
-   "title": "Dor lombar afeta 635 milhões de pessoas e continua a ser a principal causa de incapacidade no mundo",
-   "pergunta": "Quantas pessoas têm dor lombar no mundo, quanta incapacidade causa e que fatores de risco que se podem mudar pesam mais?",
-   "desenho": "Análise sistemática do estudo Global Burden of Disease (GBD) 2023, que junta dados de muitos países e usa modelos estatísticos para estimar a prevalência (quantas pessoas têm a doença) e os anos vividos com incapacidade (anos de vida saudável perdidos por viver com a doença). É a primeira avaliação global da dor lombar depois da pandemia de covid-19.",
-   "participantes": "Estimativas para mais de 200 países e territórios, entre 1990 e 2023, construídas a partir de 477 fontes de dados de 92 países.",
-   "resultado": "Em 2023, cerca de 635 milhões de pessoas (quase 8% da população mundial) tinham dor lombar, mais 64% do que em 1990, sobretudo por causa do crescimento e envelhecimento da população. Causou 70,4 milhões de anos vividos com incapacidade, 7,1% de toda a perda de saúde por incapacidade. A prevalência foi 63% maior nas mulheres (8960 contra 5501 por 100 mil). Trabalho fisicamente exigente (16%), IMC elevado (12%) e tabaco (12%) explicaram em conjunto cerca de 34,5% da incapacidade; desde 1990, o peso do tabaco caiu 36% e o do IMC elevado subiu 35%.",
-   "limitacao": "São estimativas de modelo: em muitos países há poucos dados diretos e os números têm margem de incerteza; além disso, mostram associações com fatores de risco, não provam que estes causem a dor.",
-   "importa": "Cerca de um terço da incapacidade por dor lombar está ligada a fatores que se podem mudar (condições de trabalho, peso e tabaco), e as mulheres são as mais atingidas.",
-   "url": "https://doi.org/10.1016/S2665-9913(26)00281-X"
+   "id": "c-estatinas-30-anos",
+   "journal": "JAMA",
+   "date": "9 dez 2026",
+   "title": "Cinco anos de estatina na meia-idade ainda protegem o coração 30 anos depois",
+   "pergunta": "O benefício de tomar uma estatina (medicamento que baixa o colesterol LDL, o «mau») durante poucos anos mantém-se décadas mais tarde em homens sem doença cardíaca?",
+   "desenho": "Seguimento a longo prazo do ensaio WOSCOPS, um ensaio aleatorizado (os participantes foram sorteados para cada grupo) feito na Escócia entre 1989 e 1991: pravastatina 40 mg por dia ou placebo (comprimido sem substância ativa) durante cerca de 5 anos. Depois, os acontecimentos foram seguidos pelos registos clínicos eletrónicos até quase 30 anos (mediana de 25,9 anos).",
+   "participantes": "6595 homens dos 45 aos 64 anos (média de 55), com colesterol LDL alto (pelo menos 155 mg/dL) e sem enfarte prévio — é prevenção primária, ou seja, antes de haver doença.",
+   "resultado": "No grupo que tomou a estatina houve menos enfartes (421 contra 520; razão de taxas 0,80, IC 95% 0,70–0,93) e menos mortes cardiovasculares (17,6% contra 20,5%; 0,84, IC 95% 0,75–0,94). A mortalidade total quase não mudou (55,2% contra 56,9%; HR 0,95, IC 95% 0,89–1,01, sem significado estatístico), mas a sobrevida média foi cerca de 5 meses maior (0,41 anos). Não houve sinais de mais internamentos ou mortes por outras causas.",
+   "limitacao": "Depois do ensaio, cerca de 77% dos sobreviventes dos dois grupos passaram a tomar estatinas, por isso a comparação a longo prazo mede sobretudo o efeito de as ter começado uns 5 anos mais cedo; e só incluiu homens.",
+   "importa": "Sugere um «efeito legado»: baixar o colesterol cedo deixa uma proteção duradoura nas artérias, um argumento a favor de tratar o risco antes de aparecer a doença.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857753"
   },
   {
-   "id": "c-cafeina-criancas",
-   "journal": "Archives of Disease in Childhood",
-   "date": "3 dez 2026",
-   "title": "Uma só bebida com cafeína ou energética pode subir a tensão arterial de crianças e adolescentes durante horas",
-   "pergunta": "Que efeitos têm a cafeína e as bebidas energéticas no coração e na tensão arterial de crianças e jovens, mesmo dentro dos limites recomendados?",
-   "desenho": "Revisão sistemática: os autores procuraram e avaliaram todos os estudos publicados sobre o tema e agruparam-nos por coorte (grupo de participantes). Incluiu 6 ensaios aleatorizados, em que os participantes são sorteados para beber a bebida ou um placebo, e 3 estudos observacionais.",
-   "participantes": "14 estudos (de 1602 identificados), correspondentes a 9 coortes, com 984 participantes entre os 7 e os 19 anos.",
-   "resultado": "Uma bebida com cafeína provavelmente aumenta a tensão arterial durante várias horas, mesmo no limite de 3 mg por kg de peso que a EFSA (Autoridade Europeia para a Segurança dos Alimentos) considera seguro. Uma bebida energética com 3 mg/kg de cafeína subiu a tensão sistólica (a 'máxima') até 5,2 mmHg e a diastólica (a 'mínima') até 3,3 mmHg face a placebo; numa coorte de crianças dos 7 aos 9 anos, a diastólica subiu já com 1 mg/kg. O único estudo sobre consumo elevado e prolongado foi inconclusivo.",
-   "limitacao": "Os estudos são pequenos e nenhum tem baixo risco de viés; a certeza da evidência é baixa a moderada, e não se sabe se o consumo habitual tem efeitos duradouros.",
-   "importa": "Sugere que mesmo doses dentro do limite europeu têm efeito agudo na tensão arterial de menores, o que interessa numa altura em que as bebidas energéticas são populares entre adolescentes.",
-   "url": "https://doi.org/10.1136/archdischild-2026-331593"
+   "id": "c-cordao-umbilical",
+   "journal": "JAMA",
+   "date": "9 dez 2026",
+   "title": "«Ordenhar» o cordão umbilical não protege os recém-nascidos que nascem deprimidos",
+   "pergunta": "Em bebés que nascem sem tónus nem respiração eficaz, empurrar o sangue do cordão para o bebé antes de o cortar reduz a morte ou a lesão cerebral por falta de oxigénio, em comparação com cortar o cordão logo?",
+   "desenho": "Ensaio aleatorizado pragmático por grupos e com cruzamento (cada hospital alternou entre as duas técnicas em períodos diferentes), em 7 hospitais da Índia, de 2022 a 2025. Na «ordenha» (cord milking), cerca de 20 cm do cordão são espremidos em direção ao bebé quatro vezes; no grupo de controlo, o cordão foi clampado (fechado e cortado) no primeiro minuto.",
+   "participantes": "3448 recém-nascidos de 35 a 42 semanas de gestação que nasceram «não vigorosos» (hipotónicos, sem respiração eficaz ou pálidos), num universo de mais de 100 mil partos.",
+   "resultado": "Morte ou encefalopatia hipóxico-isquémica (lesão do cérebro por falta de oxigénio e de fluxo sanguíneo) moderada a grave: 16,3% com a ordenha contra 15,7% com a clampagem precoce (OR ajustado 1,10; IC 95% 0,77–1,56) — sem diferença. A mortalidade (4,5% contra 4,4%) e os efeitos adversos graves (5,3% contra 5,7%) também foram semelhantes.",
+   "limitacao": "Foi feito só em hospitais da Índia e a técnica não podia ser escondida da equipa que a aplicava; noutros países, com outros cuidados de reanimação, o resultado pode ser diferente.",
+   "importa": "Mostra que uma manobra barata e cada vez mais falada não traz benefício a estes bebés, ajudando a não mudar práticas de sala de partos sem prova.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857930"
   }
  ]
 }
