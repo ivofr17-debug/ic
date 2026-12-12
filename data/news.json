@@ -1,159 +1,102 @@
 {
- "date": "2026-12-11",
- "updated_at": "2026-12-11T19:12:54+00:00",
+ "date": "2026-12-12",
+ "updated_at": "2026-12-12T06:12:33+00:00",
  "items": [
   {
-   "id": "n-20261211-eisenkot",
+   "id": "n-20261212-vonderleyen",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Gadi Eisenkot é o novo primeiro-ministro de Israel e Netanyahu passa à oposição",
-   "summary": "O parlamento aprovou o novo governo por 58 votos contra 50 e Eisenkot tomou posse logo a seguir.",
-   "body": "Na votação de quinta-feira houve 11 abstenções e uma ausência entre os 120 deputados; o governo ficou de pé graças a partidos liderados por árabes que não entram no executivo, segundo a Al Jazeera e a AP. Eisenkot, de 66 anos e líder do partido Yashar, acumula a pasta da Administração Interna, Avigdor Lieberman fica com a Defesa, Yair Lapid com os Negócios Estrangeiros e Yair Golan substitui Itamar Ben-Gvir na Segurança Nacional. Netanyahu chamou ao novo executivo maligno e perigoso, saiu da sala antes do resultado com os seus deputados e prometeu voltar ao poder.",
-   "context": "Netanyahu foi o primeiro-ministro há mais tempo em funções na história de Israel e continua a responder em tribunal por fraude, suborno e abuso de confiança. Eisenkot, antigo chefe militar, promete uma comissão de inquérito às falhas do 7 de outubro de 2023, apoio ao plano de Trump para Gaza e mão mais dura contra a violência de colonos na Cisjordânia; como o governo não tem 61 deputados, fica dependente de apoios de fora.",
+   "title": "Von der Leyen anuncia que não vai procurar um terceiro mandato à frente da Comissão Europeia",
+   "summary": "A presidente da Comissão disse que sai em 2029, no fim do atual mandato, para passar mais tempo com a família.",
+   "body": "O anúncio foi feito na quinta-feira num evento organizado pelo Politico em Bruxelas, segundo a Reuters. Von der Leyen justificou a decisão com a vontade de estar mais com os filhos e os netos, e a Lusa confirma que fica afastada a hipótese de recandidatura em 2029.",
+   "context": "Ursula von der Leyen preside à Comissão desde dezembro de 2019 e começou o segundo mandato de cinco anos em 2024. O presidente da Comissão é proposto pelos chefes de Estado e de Governo e tem de ser aprovado pelo Parlamento Europeu, por isso a corrida à sucessão vai depender das europeias de 2029.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+     "name": "Reuters (The Star)",
+     "url": "https://www.thestar.com.my/news/world/2026/12/11/eu-commission-president-von-der-leyen-says-she-will-not-seek-third-term"
     },
     {
-     "name": "AP (PBS)",
-     "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament"
+     "name": "Lusa",
+     "url": "https://www.lusa.pt/international/article/2026-12-11/48276985/ursula-von-der-leyen-não-vai-candidatar-se-a-terceiro-mandato-na-comissão-europeia"
     }
    ]
   },
   {
-   "id": "n-20261211-oe2027",
+   "id": "n-20261212-escolaridade",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Chega recua e o Orçamento de 2027 segue para Belém já com os erros corrigidos",
-   "summary": "Um dia depois de chumbar a redação final, o Chega deixou-a passar em troca de uma declaração sobre o IVA zero.",
-   "body": "A saída foi proposta pelo presidente da Assembleia, Aguiar-Branco: juntar ao decreto uma declaração do Chega que repete o artigo do IVA zero e acrescenta a leitura do partido, de que o Governo tem de o aplicar quando o Orçamento entrar em vigor. Numa reunião extraordinária da comissão de Orçamento e Finanças, que durou cerca de um quarto de hora ao fim do dia, nenhum partido se opôs às correções. Ficam assim emendadas falhas como os 44 milhões de euros para as freguesias que não constavam dos mapas de despesa ou Cinfães colocado no distrito errado.",
-   "context": "Há divergência sobre o peso dessa declaração: fontes parlamentares ouvidas pelo ECO dizem que não obriga o Governo, enquanto o presidente da comissão, do Chega, defende que obriga. O Governo considera o IVA zero inconstitucional e diz que não o aplica; depois de receber o decreto, o Presidente António José Seguro tem 20 dias para promulgar ou vetar, ou 8 para pedir a fiscalização ao Tribunal Constitucional.",
+   "title": "Governo propõe ensino primário de seis anos e secundário sem divisão em cursos",
+   "summary": "O Conselho de Ministros aprovou uma reforma da escolaridade obrigatória que vai a discussão pública no início de 2027.",
+   "body": "O 1.º e o 2.º ciclos fundem-se num Ensino Primário do 1.º ao 6.º ano, com três professores logo no 1.º ano (titular, Inglês e Educação Física) e cinco a sete no 6.º. O 10.º ao 12.º ano deixa de ter os quatro cursos científico-humanísticos e passa a um tronco comum de Português, Matemática, Filosofia, Educação Física e uma língua estrangeira, mais disciplinas opcionais; do 7.º ao 9.º ano surge uma oficina vocacional para todos. Os projetos-piloto arrancam em 2027/28 no primário e em 2028/29 no secundário, e o 6.º ano ganha provas finais de Português e Matemática.",
+   "context": "A proposta, apresentada pelo ministro da Educação, Fernando Alexandre, será ouvida pelo Conselho Nacional de Educação, escolas, partidos e municípios antes da consulta pública no primeiro trimestre de 2027. Por mexer na estrutura do sistema, exige uma alteração à Lei de Bases do Sistema Educativo, que tem de passar na Assembleia da República.",
    "sources": [
     {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/10/parlamento-aprova-redacao-final-do-oe2027"
+     "name": "Governo",
+     "url": "https://portugal.gov.pt/pt/gc25/comunicacao/comunicados/governo-aprova-proposta-de-reforma-da-escolaridade-obrigatoria-para-discussao-publica"
     },
     {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/10/oe2027-aguiar-branco-tenta-contornar-intransigencia-do-chega-com-solucao-ad-hoc/"
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/11/fim-dos-cursos-cientifico-humanisticos-e-ensino-primario-de-seis-anos-as-mudancas-aprovadas-pelo-governo/"
     }
    ]
   },
   {
-   "id": "n-20261211-wallstreet",
+   "id": "n-20261212-galp-sines",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Medo de que o dinheiro para a inteligência artificial escasseie derruba Wall Street em cerca de 3%",
-   "summary": "Os três grandes índices americanos tiveram na quinta-feira a pior sessão em mais de um mês.",
-   "body": "O Dow Jones caiu 3,1%, o S&P 500 2,9% e o Nasdaq 3%, com os 11 setores do S&P 500 no vermelho, segundo a Reuters. O gatilho foi a Nscale, empresa apoiada pela Nvidia, ter suspendido a construção de um centro de dados na Virgínia Ocidental enquanto procura financiamento; a própria Nvidia, que perdeu 5,5%, já tinha avisado que os parceiros têm dificuldade em arranjar dinheiro, terrenos e energia. Pesou também a perspetiva de juros mais altos: depois de a Reserva Federal os subir na quarta-feira, bancos como o Morgan Stanley e o Barclays passaram a prever pelo menos mais duas subidas em 2027.",
-   "context": "Boa parte da subida das bolsas nos últimos anos assentou na aposta de que o investimento em centros de dados para IA vai continuar a crescer, e muitos desses projetos são pagos com dívida. Quando os juros sobem, esse crédito fica mais caro, e qualquer sinal de que os projetos não conseguem financiar-se faz os investidores duvidarem das contas.",
+   "title": "Galp diz que nova taxa sobre lucros das petrolíferas foi feita à medida da refinaria de Sines",
+   "summary": "O co-presidente executivo da Galp acusa o Estado de criar instabilidade num ativo que ele próprio considera estratégico.",
+   "body": "O Parlamento aprovou a 10 de dezembro uma contribuição extraordinária e temporária sobre os lucros das petrolíferas, dirigida às margens de refinação que subiram com os preços dos combustíveis. Numa conferência em Lisboa, João Diogo Marques da Silva disse que Portugal é o único governo europeu com uma taxa deste género e que ela vai atingir 650 milhões de euros que a Galp investe em Sines na descarbonização, além de 100 a 150 milhões por ano em manutenção.",
+   "context": "A margem de refinação é a diferença entre o preço a que a refinaria vende os combustíveis e o custo do petróleo que compra; quando dispara, os lucros das refinarias também. Sines é a única refinaria em funcionamento em Portugal, e a Europa tem fechado em média duas por ano, o que torna o equilíbrio entre tributar lucros extraordinários e manter o investimento um tema sensível.",
    "sources": [
     {
-     "name": "Reuters",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/11/nao-podemos-dizer-que-ativos-sao-estrategicos-e-criar-instabilidade-galp-ataca-taxa-feita-a-medida-sobre-refinaria-de-sines/"
     }
    ]
   },
   {
-   "id": "n-20261211-inem",
+   "id": "n-20261212-pacto-saude",
    "tema": "saúde",
    "edicao": "manhã",
-   "title": "Ministra da Saúde diz que não viu o pré-aviso da greve do INEM e recusa demitir-se",
-   "summary": "Na última audição da comissão de inquérito, Ana Paula Martins admitiu que o ministério não falou com as famílias de quem morreu.",
-   "body": "A ministra afirmou que o email do sindicato STEPH a anunciar a greve de 2024 não tem registo de leitura e que é o serviço de apoio do ministério que abre e encaminha a correspondência. Reconheceu que o ministério não contactou as famílias das vítimas, mas disse que também não o faz noutros casos fatais e que o INEM oferece apoio psicológico. Rejeitou ter responsabilidade política pelas mortes, lembrando que o Ministério Público arquivou os casos depois das perícias forenses.",
-   "context": "A greve às horas extraordinárias dos técnicos de emergência começou a 30 de outubro de 2024 e coincidiu com atrasos no atendimento das chamadas para o 112; a inspeção-geral da saúde (IGAS) associou esses atrasos a três mortes. Uma comissão parlamentar de inquérito serve para o Parlamento apurar responsabilidades políticas, e esta termina agora a fase de audições antes de escrever o relatório.",
+   "title": "Pacto para a Saúde propõe médico de família para 95% dos utentes até 2030",
+   "summary": "O documento, pedido pela Presidência da República, foi entregue ao Governo e aos partidos e fica em debate público até março.",
+   "body": "Coordenado pelo antigo ministro Adalberto Campos Fernandes após oito meses de audições, tem mais de 500 páginas e 300 compromissos. Entre as metas: baixar de mais de 16% para menos de 5% os doentes operados fora do tempo máximo garantido, alargar o rastreio do cancro colorretal de cerca de 32% para 90% da população-alvo, criar um registo de saúde eletrónico único e manter no SNS mais de 80% dos médicos cinco anos depois do internato.",
+   "context": "Hoje cerca de 87% dos utentes têm médico de família atribuído. O pacto também quer subir os enfermeiros de 6,9 para 9,2 por mil habitantes (a média da OCDE) e escolher as administrações das Unidades Locais de Saúde por concurso; a Presidência marcou uma conferência sobre o tema para 9 de janeiro.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/10/inem-ministra-da-saude-diz-que-nao-viu-email-com-pre-aviso-de-greve-e-admite-que-ministerio-nao-contactou-familias-das-vitimas/"
+     "url": "https://observador.pt/especiais/medico-de-familia-para-95-dos-utentes-cirurgias-e-consultas-a-horas-registo-unico-de-saude-as-propostas-do-pacto-para-a-saude/"
     }
    ]
   },
   {
-   "id": "n-20261211-clima",
-   "tema": "ambiente",
+   "id": "n-20261212-ryanair",
+   "tema": "tecnologia",
    "edicao": "manhã",
-   "title": "Met Office prevê que 2027 seja o ano mais quente desde que há registos",
-   "summary": "O serviço meteorológico britânico aponta para 1,7 °C acima da era pré-industrial, acima do recorde de 2024.",
-   "body": "A previsão vai de 1,58 a 1,82 °C acima da média de 1850–1900, com 1,70 °C como valor central; o recorde atual é de 1,55 °C, em 2024, e 2026 deve fechar perto de 1,5 °C. A ser assim, 2027 será o quinto ano seguido pelo menos 1,4 °C acima do nível pré-industrial. Os cientistas do Met Office atribuem o aquecimento sobretudo aos gases com efeito de estufa e dizem que o El Niño em curso, o mais forte já medido, só dá um empurrão temporário.",
-   "context": "O El Niño é um aquecimento periódico das águas do Pacífico tropical que liberta calor para a atmosfera e costuma subir a temperatura global no ano seguinte. O limite de 1,5 °C do Acordo de Paris refere-se a uma média de vários anos, não a um ano isolado, mas o cientista-chefe do Met Office considera quase certo que seja ultrapassado até ao fim desta década.",
+   "title": "Ryanair confirma fuga de dados de cerca de 500 mil passageiros",
+   "summary": "A falha foi num fornecedor externo de pagamentos e expôs nomes, contactos e códigos de reserva.",
+   "body": "Segundo a companhia, o problema ocorreu nos sistemas da APEXX e não nos da Ryanair, e os dados bancários não foram comprometidos. A transportadora notificou as autoridades, está a vigiar as reservas e a avisar os clientes afetados, e suspendeu os pagamentos através da APEXX até o incidente estar resolvido.",
+   "context": "Mesmo sem dados bancários, nome, contacto e código de reserva bastam para mensagens falsas muito convincentes (phishing) a pedir pagamentos ou dados de cartão. Na União Europeia, o RGPD obriga as empresas a comunicar este tipo de incidente às autoridades de proteção de dados no prazo de 72 horas.",
    "sources": [
     {
-     "name": "Met Office",
-     "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record"
-    },
-    {
-     "name": "The Guardian (via Irish Examiner)",
-     "url": "https://www.irishexaminer.com/world/arid-41948782.html"
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/11/ryanair-confirma-fuga-de-dados-de-500-000-passageiros-apos-falha-em-fornecedor-de-pagamentos-externo/"
     }
    ]
   },
   {
-   "id": "n-20261211-xadrez",
-   "tema": "desporto",
+   "id": "n-20261212-lecarre",
+   "tema": "cultura",
    "edicao": "manhã",
-   "title": "Javokhir Sindarov, do Uzbequistão, é campeão do mundo de xadrez aos 21 anos",
-   "summary": "Bateu o indiano Gukesh Dommaraju por 7,5 a 5,5 e fechou o match com uma partida de avanço.",
-   "body": "O título ficou decidido na quinta-feira, em Genebra, com um empate na 13.ª das 14 partidas previstas, depois de mais de cinco horas em que Sindarov teve de defender bem, segundo a Al Jazeera, citando a AFP. Tinha ganho a 12.ª partida no dia em que fez 21 anos, o que o deixou dois pontos à frente. É o 19.º campeão do mundo indiscutido e diz que quer agora chegar ao primeiro lugar do ranking, onde continua Magnus Carlsen.",
-   "context": "Gukesh, hoje com 20 anos, tinha conquistado o título em 2024 aos 18, frente a Ding Liren, e tornou-se então o campeão indiscutido mais novo de sempre. Segundo a Al Jazeera, este foi o match pelo título com os jogadores mais novos da história, e Sindarov é hoje o quarto do ranking mundial.",
+   "title": "Encontrado em Oxford um romance inédito de John le Carré com George Smiley",
+   "summary": "O livro, escrito em 1968, estava esquecido no arquivo do autor e vai ser publicado em outubro de 2027.",
+   "body": "O investigador Joseph Oldham deu com o romance completo, intitulado The End of the Line, na Biblioteca Bodleian enquanto estudava o guião de uma série de televisão de 1970 com o mesmo nome. A Penguin Random House publica-o a 19 de outubro de 2027 no Reino Unido e nos EUA, dia em que o escritor faria 96 anos; o filho, Nick Harkaway, falou numa descoberta inesperada.",
+   "context": "John le Carré, pseudónimo de David Cornwell, trabalhou para os serviços secretos britânicos e tornou-se o grande nome do romance de espionagem da Guerra Fria, com livros como O Espião que Saiu do Frio. Morreu em 2020; George Smiley, o discreto agente que protagoniza vários dos seus livros, é a sua personagem mais conhecida.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21"
-    }
-   ]
-  },
-  {
-   "id": "n-20261211-educacao",
-   "tema": "educação",
-   "edicao": "tarde",
-   "title": "Governo aprova reorganização da escola: inglês no 1.º ano e Matemática obrigatória até ao 12.º",
-   "summary": "O Conselho de Ministros aprovou as linhas gerais de uma reforma que redesenha os ciclos de ensino, ainda sujeita a consulta pública e ao Parlamento.",
-   "body": "O primário passa a ir do 1.º ao 6.º ano e o secundário começa no 7.º, dividido numa fase inicial (até ao 9.º) e numa avançada (10.º a 12.º), segundo o DN. Logo no 1.º ano os alunos têm professores próprios de Inglês e de Educação Física, além do titular de turma; no secundário avançado acabam os quatro cursos científico-humanísticos e há um tronco comum de Português, Matemática, Filosofia, Educação Física e uma língua estrangeira, com duas opcionais por ano. O ministro Fernando Alexandre diz que a mudança aproxima Portugal da forma como as qualificações se organizam lá fora; haverá prova de Português e Matemática no fim do 6.º ano.",
-   "context": "Hoje a Matemática só é obrigatória no secundário em duas das quatro áreas e o 1.º ciclo tem um único professor por turma. A proposta vai agora ser discutida com o Conselho Nacional de Educação, escolas, sindicatos e partidos, com consulta pública prevista para o início de 2027, e exige mudar a Lei de Bases do Sistema Educativo na Assembleia; os projetos-piloto começam em 2027/28 no primário e 2028/29 no secundário.",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/pol%C3%ADtica/reforma-na-educao-alinhada-com-organizao-das-qualificaes-a-nvel-internacional-diz-ministro"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/11/governo-prepara-mudancas-na-educacao-tres-professores-no-1-o-ano-fusao-de-ciclos-de-ensino-e-fim-das-areas-no-secundario/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261211-eisenkot2",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "No primeiro dia, Eisenkot promete reforçar o exército e já enfrenta tensão por causa das isenções militares",
-   "summary": "O novo primeiro-ministro israelita reuniu-se duas horas com Netanyahu e falou ao telefone com Trump.",
-   "body": "Eisenkot anunciou que quer aumentar o exército e o número de reservistas, com o esforço repartido por toda a sociedade, segundo a Reuters. Ao mesmo tempo, aceitou um acordo com o partido ultraortodoxo Judaísmo Unido da Torá para isentar do serviço militar os estudantes religiosos a tempo inteiro, o que irritou outros parceiros da coligação. Teve uma reunião de transição de duas horas com Netanyahu, agora líder da oposição, e combinou com Trump encontrarem-se em breve.",
-   "context": "A isenção militar dos ultraortodoxos é uma das questões mais divisivas em Israel desde a guerra em Gaza, que exigiu longos períodos de serviço aos reservistas. O governo de Eisenkot é minoritário e junta partidos de direita, ultraortodoxos, centristas e de esquerda, pelo que qualquer desentendimento interno pode pô-lo em risco.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.yahoo.com/news/politics/articles/israels-eisenkot-vows-boost-military-154854572.html"
-    }
-   ]
-  },
-  {
-   "id": "n-20261211-bolsaseuropa",
-   "tema": "economia",
-   "edicao": "tarde",
-   "title": "Queda das bolsas espalha-se à Ásia e à Europa, que fecha a semana a perder 2%",
-   "summary": "O índice europeu STOXX 600 terminou o dia em mínimos de duas semanas, arrastado pela energia e pela banca.",
-   "body": "Na Ásia a quebra foi forte: a bolsa da Coreia do Sul perdeu 5,4%, a de Taiwan 5,3% e a do Japão 3,8%, segundo a AP. Na Europa, o STOXX 600 chegou a cair mais de 2% de manhã mas fechou com uma perda de 0,64%, segundo a Reuters; o setor da energia caiu 4,3% com o petróleo no nível mais baixo desde agosto, enquanto as companhias aéreas Lufthansa e Ryanair subiram com o combustível mais barato. Pesaram os sinais de que os juros vão continuar a subir nos EUA e as dúvidas sobre o financiamento da inteligência artificial.",
-   "context": "A inflação nos EUA ficou nos 3,7% em novembro, o que reforça a ideia de novas subidas de juros pela Reserva Federal. Na próxima semana reúne-se o Banco Central Europeu, e os mercados esperam também uma subida de 0,25 pontos, o que encarece o crédito para empresas e famílias na zona euro.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://www.aol.com/articles/european-shares-head-weekly-loss-083043000.html"
-    },
-    {
-     "name": "AP (BNN Bloomberg)",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/"
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/11/romance-inedito-do-escritor-john-le-carre-descoberto-em-biblioteca-de-oxford/"
     }
    ]
   }
