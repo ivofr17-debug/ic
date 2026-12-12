@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated_at": "2026-12-12T06:12:33+00:00",
+ "updated_at": "2026-12-12T19:09:25+00:00",
  "items": [
   {
    "id": "n-20261212-vonderleyen",
@@ -97,6 +97,36 @@
     {
      "name": "Observador / Lusa",
      "url": "https://observador.pt/2026/12/11/romance-inedito-do-escritor-john-le-carre-descoberto-em-biblioteca-de-oxford/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261212-servia",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Explosões numa fábrica de explosivos perto de Belgrado matam pelo menos 11 pessoas",
+   "summary": "Mais de 1700 pessoas ficaram feridas e a vila de Baric, com cerca de 6 mil habitantes, foi evacuada.",
+   "body": "As explosões começaram por volta das 3h30 de sábado na fábrica Prva Iskra, em Baric, a uns 29 quilómetros da capital sérvia; entre os mortos está um bombeiro, segundo a AP. Muitas casas à volta ficaram danificadas e o diretor da fábrica disse que a primeira detonação parece ter sido na zona onde se guardavam grandes quantidades de explosivos, provocando uma reação em cadeia. A causa ainda não é conhecida: as autoridades admitem erro humano, falha técnica ou sabotagem, e o Ministério Público para o crime organizado está a investigar com a polícia e o exército.",
+   "context": "A Prva Iskra funciona desde 1938 e é uma das poucas fábricas no mundo com tecnologia própria de explosivos de alta potência. A Sérvia atravessa uma transição política depois de um movimento estudantil ter derrotado em outubro o governo de Aleksandar Vučić, e o executivo cessante convocou uma reunião de emergência.",
+   "sources": [
+    {
+     "name": "AP (ABC7)",
+     "url": "https://abc7news.com/post/serbia-explosion-today-prva-iskra-baric-factory-belgrade-causes-fatalities-injures-hundreds/20151742/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261212-ucrania",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Rússia e Ucrânia aceitam tréguas nas festas e a maior troca de prisioneiros da guerra",
+   "summary": "Os combates param de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro, e cada lado devolve 1702 prisioneiros.",
+   "body": "O acordo foi anunciado por Trump na sexta-feira, depois de uma chamada com Putin, e Zelensky confirmou-o mais tarde após falar mais de 50 minutos com o presidente americano, segundo a AP; está também em discussão uma trégua de 24 a 26 de dezembro. A troca de prisioneiros deve acontecer a 15 e 16 de dezembro. No mesmo dia, um ataque russo a um autocarro e a um miniautocarro em Zaporíjia matou 27 pessoas, incluindo uma criança, e Zelensky voltou a convidar Trump a visitar a Ucrânia.",
+   "context": "As negociações de paz mediadas pelos EUA continuam sem perspetiva de acabar com a guerra em breve, e estas pausas são curtas e limitadas a datas festivas (o Natal ortodoxo é a 7 de janeiro). Trump ainda não visitou a Ucrânia em nenhum dos mandatos.",
+   "sources": [
+    {
+     "name": "AP (KSAT)",
+     "url": "https://www.ksat.com/news/world/2026/12/12/zelenskyy-renews-invitation-for-trump-to-visit-ukraine-as-holiday-ceasefires-are-set/"
     }
    ]
   }
