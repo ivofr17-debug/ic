@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated_at": "2026-12-13T06:12:11+00:00",
+ "updated_at": "2026-12-13T19:09:50+00:00",
  "items": [
   {
    "id": "n-20261213-belgica",
@@ -93,6 +93,40 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/especiais/quase-a-fazer-30-anos-e-15-depois-do-ultimo-filme-harry-potter-regressa-tudo-o-que-ja-sabemos-sobre-a-nova-serie-que-chega-no-natal/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261213-nacionalidade",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Presidente promulga regulamento que põe em prática as novas regras da nacionalidade",
+   "summary": "Com este decreto do Governo, a lei que torna mais difícil obter a cidadania portuguesa pode ser aplicada por inteiro.",
+   "body": "António José Seguro promulgou cinco diplomas do Governo, entre os quais a revisão do Regulamento da Nacionalidade, segundo a Lusa no Jornal de Negócios. As novas regras alargam o tempo de residência legal exigido aos estrangeiros para pedirem a nacionalidade e limitam a sua atribuição a quem nasce em Portugal. O ministro da Presidência, António Leitão Amaro, diz que o objetivo é exigir uma ligação efetiva ao país.",
+   "context": "A Lei da Nacionalidade foi aprovada em abril pelo PSD, Chega, IL e CDS-PP e promulgada em maio, mas só agora fica completo o regulamento que permite aos serviços aplicá-la. Na Guarda, no mesmo dia, Luís Montenegro garantiu que a política de imigração do Governo não é hostil aos imigrantes.",
+   "sources": [
+    {
+     "name": "Jornal de Negócios (Lusa)",
+     "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-valida-novas-regras-de-atribuicao-da-nacionalidade-portuguesa"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias"
+    }
+   ]
+  },
+  {
+   "id": "n-20261213-servia",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Sérvia reforça a segurança das instalações militares depois das explosões de Baric",
+   "summary": "O número de mortos subiu para pelo menos 13 e o governo decretou três dias de luto nacional.",
+   "body": "Foram encontrados mais dois corpos no domingo e as autoridades admitem que o balanço ainda suba; há mais de 1700 feridos, segundo a AP. O presidente interino, Aleksandar Cupic, anunciou mais segurança nas instalações militares e da indústria de defesa depois de uma reunião do conselho de segurança, sem dar pormenores. Os cerca de 6 mil habitantes de Baric continuam proibidos de voltar, e as autoridades dizem que a maioria das casas ficou destruída.",
+   "context": "As explosões de sábado de madrugada destruíram a fábrica de explosivos Prva Iskra, a cerca de 30 quilómetros de Belgrado. O Ministério Público para o crime organizado investiga a causa e o governo não exclui sabotagem; a Sérvia vende munições que acabam na Ucrânia através de intermediários, o que tem gerado atritos com Moscovo.",
+   "sources": [
+    {
+     "name": "AP (myMotherLode)",
+     "url": "https://mymotherlode.com/news/east-europe/11387375/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says.html"
     }
    ]
   }
