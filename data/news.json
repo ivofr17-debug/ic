@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-14T06:12:15+00:00",
+ "updated_at": "2026-12-14T19:09:46+00:00",
  "items": [
   {
    "id": "n-20261214-g20",
@@ -97,6 +97,44 @@
     {
      "name": "Observador / Lusa",
      "url": "https://observador.pt/2026/12/13/papa-leao-xiv-anuncia-sete-novos-cardeais-incluindo-arcebispo-angolano-de-saurimo/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261214-g20",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "G20 arranca na Florida com Putin por vídeo e Portugal critica a exclusão de Zelensky",
+   "summary": "Trump abriu a cimeira a prometer foco na paz, enquanto em Bruxelas Paulo Rangel considerou problemático deixar a Ucrânia de fora.",
+   "body": "A primeira sessão, no clube de golfe de Trump em Doral, foi sobre crescimento e desregulação; Putin participa por videoconferência e Lavrov chefia a delegação russa, segundo a AP, e a Casa Branca anunciou para hoje a assinatura de um acordo comercial com o Vietname. Trump não convidou Zelensky, com o argumento de que a Ucrânia não é membro do G20. À margem da reunião dos chefes da diplomacia da UE, Rangel disse que essa ausência não é habitual e é um problema, mas que a presença de Putin à distância não o incomoda nem significa a sua reabilitação, segundo o Observador.",
+   "context": "O G20 junta as maiores economias do mundo e a União Europeia; este ano faltam também o presidente sul-africano, barrado por Trump, e o príncipe herdeiro saudita. No mesmo dia, os ministros europeus deram luz verde política ao 22.º pacote de sanções contra a Rússia e, segundo Rangel, o 23.º já está a ser preparado.",
+   "sources": [
+    {
+     "name": "AP (WHDH)",
+     "url": "https://whdh.com/news/trump-kicks-off-g20-summit-of-world-leaders-at-his-florida-club-with-trade-and-wars-in-focus/"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/rangel-critica-ausencia-de-zelensky-no-g20-mas-nao-ve-problema-em-participacao-de-putin/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261214-semaulas",
+   "tema": "educação",
+   "edicao": "tarde",
+   "title": "Em novembro, mais de 80 mil alunos passaram pelo menos uma semana sem aulas a uma disciplina",
+   "summary": "O novo sistema do Ministério da Educação mostra um problema muito maior do que os 4417 alunos sem professor desde setembro.",
+   "body": "Segundo os dados do sistema NASA apresentados pelo ministro Fernando Alexandre, cerca de 12 mil alunos ficaram uma semana sem aulas a duas disciplinas e mais de 3300 a quatro ou mais, e cerca de 10% das aulas não foram dadas em novembro, por razões como doença de professores, segundo a RTP. O ministério pediu ao instituto EduQa um plano para recuperar aprendizagens, com aulas presenciais ou híbridas, e admite contratar estudantes de mestrado a tempo parcial. O movimento de professores Missão Escola Pública acusa o ministro de subestimar o problema, porque a contagem dos 4417 só inclui quem não teve nenhuma aula desde setembro, segundo o DN.",
+   "context": "A falta de professores concentra-se na Grande Lisboa e na Península de Setúbal, com pressão também no Alentejo e no Algarve, e afeta sobretudo Francês, Inglês, Português e TIC. O ministério promete publicar estes números todos os meses, até ao dia 15.",
+   "sources": [
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/projeto-nasa-mais-de-80-mil-alunos-estiveram-pelo-menos-uma-semana-sem-aulas-a-uma-disciplina-em-novembro_n1785418"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/sociedade/misso-escola-pblica-diz-que-alunos-sem-aulas-so-mais-do-que-o-anunciado-pelo-ministro"
     }
    ]
   }
