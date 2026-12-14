@@ -1,132 +1,102 @@
 {
- "date": "2026-12-13",
- "updated_at": "2026-12-13T19:09:50+00:00",
+ "date": "2026-12-14",
+ "updated_at": "2026-12-14T06:12:15+00:00",
  "items": [
   {
-   "id": "n-20261213-belgica",
+   "id": "n-20261214-g20",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Governo belga cai depois de falhar acordo sobre cortes no orçamento",
-   "summary": "O primeiro-ministro Bart De Wever entregou a demissão ao rei Filipe, que a aceitou e pediu ao governo que fique em gestão.",
-   "body": "Os cinco partidos da coligação não chegaram a acordo sobre cortes de cerca de 10 mil milhões de euros: o N-VA de De Wever defendia mexer na saúde e nas prestações sociais e os socialistas flamengos do Vooruit recusaram. A última ronda de negociações terminou sem entendimento na manhã de sábado, segundo a Reuters citada pelo Observador. Não é certo que o rei convoque eleições antecipadas, e uma nova maioria saída do atual parlamento é considerada pouco provável.",
-   "context": "De Wever, nacionalista flamengo, governava desde fevereiro de 2025 e já tinha tentado demitir-se em novembro, depois de outra ronda falhada. A Bélgica tem um sistema político dividido entre partidos flamengos e francófonos, o que torna as coligações largas e frágeis; um governo de gestão só pode tratar de assuntos correntes.",
-   "sources": [
-    {
-     "name": "Observador / Reuters",
-     "url": "https://observador.pt/2026/12/12/primeiro-ministro-belga-apresenta-demissao-e-governo-cai-depois-de-falhar-acordo-orcamental/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261213-habitacao",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Protestos pela habitação em 18 cidades terminam com tendas retiradas em frente à Câmara de Lisboa",
-   "summary": "Depois das manifestações de sábado, a Polícia Municipal e a PSP impediram de madrugada um acampamento na Praça do Município.",
-   "body": "O movimento Casa para Viver pediu regulação das rendas, contratos mais longos e mais habitação pública, e partidos como o Bloco de Esquerda criticaram a proposta do Governo que facilita aumentos de rendas e despejos. Em Lisboa, algumas dezenas de pessoas da chamada Acampada tentaram montar tendas por volta da 1h; a Polícia Municipal apreendeu quase todas e o Corpo de Intervenção da PSP afastou os manifestantes em poucos minutos, sem feridos. A Câmara tinha recusado o pedido por a praça ficar a menos de 100 metros do Tribunal da Relação.",
-   "context": "A lei limita protestos junto a órgãos de soberania, como os tribunais, e o horário das manifestações é ele próprio alvo de contestação. O movimento diz que duas cartas abertas ao primeiro-ministro e ao ministro da Habitação ficaram sem resposta.",
+   "title": "Trump recebe o G20 em Miami, com a Rússia presente e sem a África do Sul",
+   "summary": "A cimeira decorre hoje e amanhã num resort de golfe do Presidente norte-americano, a primeira nos EUA desde 2009.",
+   "body": "Putin participa por videoconferência e Lavrov vai estar em Miami, enquanto a África do Sul, membro fundador que organizou a cimeira de 2025, foi excluída por Trump; os líderes do FMI e do Banco Mundial e o secretário-geral da ONU também não estão. A Casa Branca diz que o foco é a economia, com comércio entre EUA e China, energia e inteligência artificial em destaque, e Trump tem encontros marcados com Erdogan, Modi e, na terça à noite, Xi Jinping em Mar-a-Lago. Zelensky, que não pertence ao G20, pediu aos participantes que não esqueçam quem é o agressor na guerra.",
+   "context": "O G20 junta as 19 maiores economias e a União Europeia (e a União Africana) e serve sobretudo para coordenar respostas económicas globais; o país anfitrião tem margem para escolher convidados e agenda. Em outubro, ministros ocidentais já tinham recusado posar para a fotografia de grupo com Lavrov, e o mesmo pode repetir-se agora.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/especiais/tres-horas-de-assembleia-que-terminaram-em-cinco-minutos-de-intervencao-policial-a-noite-em-que-a-acampada-tentou-voltar-a-lisboa/"
+     "url": "https://observador.pt/2026/12/13/g20-trump-recebe-lideres-mundiais-no-national-doral-golf-resort-e-em-mar-a-lago-e-vai-reunir-se-com-xi-jinping/"
     },
     {
-     "name": "Observador (direto)",
-     "url": "https://observador.pt/liveblogs/casa-para-viver-organiza-manifestacoes-pela-habitacao-em-18-cidades-do-pais/"
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/"
     }
    ]
   },
   {
-   "id": "n-20261213-combustiveis",
+   "id": "n-20261214-tribunal-contas",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Seguro promulga a lei que reduz os contratos sujeitos a visto prévio do Tribunal de Contas",
+   "summary": "Só os contratos acima de 10 milhões de euros passam a precisar de autorização prévia, apesar das dúvidas de constitucionalidade levantadas pelo próprio tribunal.",
+   "body": "Segundo o Governo, a mudança elimina mais de 90% dos vistos atuais; os contratos acima de 950 mil euros continuam a ter de ser comunicados ao tribunal para fiscalização durante e depois da execução. A presidente do Tribunal de Contas, Filipa Urbano Calvão, chegou a classificar a solução como inconstitucional e admitiu deixar de aplicar normas que considere contrárias à Constituição. A lei foi aprovada em outubro com PSD, CDS e IL a favor, abstenção do PS, PAN, JPP e Livre e votos contra de Chega, PCP e BE.",
+   "context": "O visto prévio é uma autorização que o Tribunal de Contas dá antes de um contrato público produzir efeitos, para confirmar que é legal e que há dinheiro para o pagar. Os defensores da reforma dizem que acelera o investimento público; os críticos temem menos controlo sobre a despesa.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/13/presidente-da-republica-promulga-nova-lei-de-organizacao-do-tribunal-de-contas/"
+    },
+    {
+     "name": "ECO / Lusa",
+     "url": "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261214-bce",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Gasóleo desce cinco cêntimos na segunda-feira e volta a preços de julho",
-   "summary": "O litro deve ficar em média a 1,93 euros e a gasolina simples a 1,828, depois de uma semana de forte queda do petróleo.",
-   "body": "O Brent, o petróleo de referência na Europa, caiu cerca de 7,5% na semana e fechou nos 84,77 dólares, o valor mais baixo desde agosto, com stocks a subir, receio de abrandamento nos EUA e sinais de menos tensão com o Irão. As estimativas são da Anarec; o Governo aproveitou para reduzir o desconto no imposto sobre os combustíveis, o que come parte da descida. Mesmo assim, desde o início de março o gasóleo acumula uma subida de 33,5 cêntimos.",
-   "context": "O ISP é o imposto fixo por litro que pesa no preço final; quando o petróleo disparou, o Governo deu um desconto nesse imposto e agora vai retirando-o à medida que os preços baixam. É por isso que a descida na bomba é menor do que a queda do petróleo faria esperar.",
+   "title": "BCE deverá subir os juros pela terceira vez este ano na quinta-feira",
+   "summary": "Os mercados dão como quase certa uma subida de 0,25 pontos, que levaria a taxa de depósito para 2,75%.",
+   "body": "A decisão é anunciada a 17 de dezembro e, no mesmo dia, o Banco de Inglaterra deverá fazer o mesmo, segundo a maioria dos economistas ouvidos pela Reuters. Os mercados admitem mais uma subida em 2027 e Lagarde poderá deixar em aberto chegar aos 3% em março, quando um novo presidente assume o BCE. A semana inclui ainda o G20 e a chegada do Orçamento de 2027 a Belém, prevista para terça-feira.",
+   "context": "A taxa de depósito é o juro que o BCE paga aos bancos pelo dinheiro que lá deixam e serve de referência para a Euribor, que por sua vez define a prestação da maioria dos créditos à habitação em Portugal. Subir juros encarece o crédito e trava a procura, para conter a inflação.",
    "sources": [
     {
      "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/12/gasoleo-volta-a-valores-de-julho-combustiveis-descem-para-a-semana/"
+     "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/"
     }
    ]
   },
   {
-   "id": "n-20261213-inem-cpi",
+   "id": "n-20261214-inem-triagem",
    "tema": "saúde",
    "edicao": "manhã",
-   "title": "Trabalhadores do INEM acusam o poder político de fugir às responsabilidades na reta final do inquérito",
-   "summary": "A Comissão de Trabalhadores critica a falta de consequências pelo pré-aviso de greve de 2024 que ninguém no ministério diz ter visto.",
-   "body": "O inquérito parlamentar investiga a greve dos técnicos de emergência de outubro e novembro de 2024, durante a qual a inspeção da saúde (IGAS) associou três mortes a atrasos no socorro. Segundo o Observador, os emails com o pré-aviso foram abertos nesse dia em três gabinetes do ministério, mas a ministra e antigos membros da equipa disseram no Parlamento não ter tido conhecimento dele. A ministra afirma que o Ministério Público arquivou os 12 inquéritos às mortes e recusa demitir-se.",
-   "context": "Uma comissão parlamentar de inquérito pode ouvir testemunhas e pedir documentos, mas as conclusões são políticas e não judiciais. O pré-aviso de greve serve para o Estado organizar serviços mínimos, essenciais numa emergência médica.",
+   "title": "INEM admite erro de triagem no socorro a uma mulher agredida na Quinta do Conde",
+   "summary": "A ocorrência foi classificada como menos urgente do que devia, e o INEM abriu uma auditoria interna.",
+   "body": "A mulher, de 48 anos, foi atacada com um martelo pelo filho na sexta-feira à noite em Sesimbra. O pedido de ajuda da GNR chegou às 21h20 e foi classificado como prioridade 2, com 18 minutos de referência; só às 21h53 passou a prioridade 1 e foi ativada a viatura médica (VMER) de Setúbal. O INEM reconhece dificuldades operacionais na margem sul e diz esperar pelo Orçamento para atualizar o financiamento dos bombeiros.",
+   "context": "Na triagem, o técnico que atende o 112 classifica cada caso por gravidade: P1 é o nível máximo, com 8 minutos de referência e envio de meios médicos diferenciados. Um erro nesta fase atrasa toda a cadeia de socorro, sobretudo em zonas com poucos meios.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/12/todos-foram-avisados-mas-ninguem-sabia-trabalhadores-do-inem-fazem-duras-criticas-ao-poder-politico-na-reta-final-da-cpi/"
+     "url": "https://observador.pt/2026/12/13/inem-admite-erro-na-triagem-no-caso-da-mulher-atacada-pelo-filho-na-quinta-do-conde-aberta-auditoria-interna/"
     }
    ]
   },
   {
-   "id": "n-20261213-gripe-aviaria",
-   "tema": "ambiente",
+   "id": "n-20261214-alunos-sem-aulas",
+   "tema": "educação",
    "edicao": "manhã",
-   "title": "Gripe aviária obriga a fechar as aves de capoeira em Portugal continental",
-   "summary": "A DGAV decretou o confinamento obrigatório, numa altura em que vários países europeus tomaram medidas semelhantes.",
-   "body": "Países Baixos, Inglaterra, País de Gales e Irlanda já tinham imposto confinamentos desde o outono e a França elevou o risco para o nível mais alto em novembro. A Comissão Europeia atualizou a 9 de dezembro as zonas de proteção e vigilância depois de novos focos em cinco Estados-membros, Portugal incluído.",
-   "context": "A gripe aviária é causada por vírus influenza que circulam sobretudo em aves selvagens e que, no inverno, chegam às explorações com as migrações. Manter as aves fechadas reduz o contacto com aves selvagens; um foco numa exploração obriga normalmente ao abate de todo o bando.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/12/de-espanha-ao-reino-unido-gripe-aviaria-impoe-confinamento-de-aves-em-varios-paises/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261213-harry-potter",
-   "tema": "cultura",
-   "edicao": "manhã",
-   "title": "Série de Harry Potter estreia no dia de Natal com um livro por temporada",
-   "summary": "A HBO Max lança os dois primeiros episódios a 25 de dezembro, em simultâneo em todo o mundo.",
-   "body": "A primeira temporada adapta A Pedra Filosofal em oito episódios: os restantes saem às segundas-feiras a partir de 4 de janeiro e o último a 8 de fevereiro. Dominic McLaughlin, Arabella Stanton e Alastair Stout fazem de Harry, Hermione e Ron, com John Lithgow como Dumbledore e Paapa Essiedu como Snape; estão previstas sete temporadas, e a segunda já foi confirmada.",
-   "context": "Os oito filmes da saga terminaram em 2011 e a nova série pretende contar os livros com mais detalhe do que o cinema permitia. A autora J.K. Rowling é produtora executiva e a showrunner, ou seja, a responsável criativa pela série, é Francesca Gardiner.",
+   "title": "Mais de 4400 alunos continuam sem aulas a pelo menos uma disciplina",
+   "summary": "O número caiu muito desde setembro, mas o 3.º ciclo e a região de Lisboa e Setúbal continuam a ser os mais afetados.",
+   "body": "Os dados do Ministério da Educação, de 30 de novembro, contam 4417 alunos sem professor a pelo menos uma disciplina, contra mais de 50 mil no fim de setembro e cerca de 12 800 no fim de outubro. Seixal é o concelho com mais casos (634), seguido de Albufeira; Francês, Inglês e Português são as disciplinas com mais faltas de professores. Desde o início do ano letivo ficaram por dar cerca de 7,6% das aulas previstas.",
+   "context": "Os números vêm de um sistema novo que lê os sumários registados pelas escolas públicas, por isso não há comparação com o ano passado. A falta de professores concentra-se onde a habitação é mais cara, o que dificulta a fixação de docentes colocados longe de casa.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/especiais/quase-a-fazer-30-anos-e-15-depois-do-ultimo-filme-harry-potter-regressa-tudo-o-que-ja-sabemos-sobre-a-nova-serie-que-chega-no-natal/"
+     "url": "https://observador.pt/2026/12/13/4-417-alunos-nao-tiveram-aulas-a-pelo-menos-uma-disciplina-desde-o-inicio-do-ano-terceiro-ciclo-e-o-mais-afetado/"
     }
    ]
   },
   {
-   "id": "n-20261213-nacionalidade",
-   "tema": "nacional",
-   "edicao": "tarde",
-   "title": "Presidente promulga regulamento que põe em prática as novas regras da nacionalidade",
-   "summary": "Com este decreto do Governo, a lei que torna mais difícil obter a cidadania portuguesa pode ser aplicada por inteiro.",
-   "body": "António José Seguro promulgou cinco diplomas do Governo, entre os quais a revisão do Regulamento da Nacionalidade, segundo a Lusa no Jornal de Negócios. As novas regras alargam o tempo de residência legal exigido aos estrangeiros para pedirem a nacionalidade e limitam a sua atribuição a quem nasce em Portugal. O ministro da Presidência, António Leitão Amaro, diz que o objetivo é exigir uma ligação efetiva ao país.",
-   "context": "A Lei da Nacionalidade foi aprovada em abril pelo PSD, Chega, IL e CDS-PP e promulgada em maio, mas só agora fica completo o regulamento que permite aos serviços aplicá-la. Na Guarda, no mesmo dia, Luís Montenegro garantiu que a política de imigração do Governo não é hostil aos imigrantes.",
+   "id": "n-20261214-cardeais",
+   "tema": "religião",
+   "edicao": "manhã",
+   "title": "Leão XIV nomeia os primeiros cardeais do pontificado, entre eles um angolano",
+   "summary": "O arcebispo de Saurimo, José Manuel Imbamba, está entre os sete nomes anunciados no Angelus de domingo.",
+   "body": "A lista inclui também os arcebispos de Paris, Westminster, Zagreb, Nova Iorque e Adis Abeba, além de um italiano. Os novos cardeais recebem o barrete no consistório de 22 de fevereiro.",
+   "context": "Os cardeais são os conselheiros mais próximos do Papa e, até aos 80 anos, os únicos que podem votar no conclave que escolhe o seu sucessor. Cada Papa vai moldando esse colégio com as suas nomeações, e a escolha de dioceses africanas reflete o crescimento da Igreja nesse continente.",
    "sources": [
     {
-     "name": "Jornal de Negócios (Lusa)",
-     "url": "https://www.jornaldenegocios.pt/economia/detalhe/seguro-valida-novas-regras-de-atribuicao-da-nacionalidade-portuguesa"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/pol%C3%ADtica/montenegro-diz-que-o-pas-tem-uma-dvida-de-gratido-com-as-autarquias"
-    }
-   ]
-  },
-  {
-   "id": "n-20261213-servia",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Sérvia reforça a segurança das instalações militares depois das explosões de Baric",
-   "summary": "O número de mortos subiu para pelo menos 13 e o governo decretou três dias de luto nacional.",
-   "body": "Foram encontrados mais dois corpos no domingo e as autoridades admitem que o balanço ainda suba; há mais de 1700 feridos, segundo a AP. O presidente interino, Aleksandar Cupic, anunciou mais segurança nas instalações militares e da indústria de defesa depois de uma reunião do conselho de segurança, sem dar pormenores. Os cerca de 6 mil habitantes de Baric continuam proibidos de voltar, e as autoridades dizem que a maioria das casas ficou destruída.",
-   "context": "As explosões de sábado de madrugada destruíram a fábrica de explosivos Prva Iskra, fundada em 1938, a cerca de 30 quilómetros de Belgrado. O Ministério Público para o crime organizado investiga a causa, o governo não exclui sabotagem e o país está em plena transição política depois da derrota do governo de Aleksandar Vučić em outubro.",
-   "sources": [
-    {
-     "name": "AP (myMotherLode)",
-     "url": "https://mymotherlode.com/news/east-europe/11387375/serbia-increases-security-at-military-facilities-following-deadly-blasts-acting-president-says.html"
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/13/papa-leao-xiv-anuncia-sete-novos-cardeais-incluindo-arcebispo-angolano-de-saurimo/"
     }
    ]
   }
