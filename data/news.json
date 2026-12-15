@@ -1,117 +1,19 @@
 {
- "date": "2026-12-14",
- "updated_at": "2026-12-14T19:09:46+00:00",
+ "date": "2026-12-15",
+ "updated_at": "2026-12-15T06:12:47+00:00",
  "items": [
   {
-   "id": "n-20261214-g20",
+   "id": "n-20261215-g20",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Trump recebe o G20 em Miami, com a Rússia presente e sem a África do Sul",
-   "summary": "A cimeira decorre hoje e amanhã num resort de golfe do Presidente norte-americano, a primeira nos EUA desde 2009.",
-   "body": "Putin participa por videoconferência e Lavrov vai estar em Miami, enquanto a África do Sul, membro fundador que organizou a cimeira de 2025, foi excluída por Trump; os líderes do FMI e do Banco Mundial e o secretário-geral da ONU também não estão. A Casa Branca diz que o foco é a economia, com comércio entre EUA e China, energia e inteligência artificial em destaque, e Trump tem encontros marcados com Erdogan, Modi e, na terça à noite, Xi Jinping em Mar-a-Lago. Zelensky, que não pertence ao G20, pediu aos participantes que não esqueçam quem é o agressor na guerra.",
-   "context": "O G20 junta as 19 maiores economias e a União Europeia (e a União Africana) e serve sobretudo para coordenar respostas económicas globais; o país anfitrião tem margem para escolher convidados e agenda. Em outubro, ministros ocidentais já tinham recusado posar para a fotografia de grupo com Lavrov, e o mesmo pode repetir-se agora.",
+   "title": "G20 abre em Miami dividido sobre a Ucrânia, o comércio e a inteligência artificial",
+   "summary": "No primeiro dia da cimeira, Xi Jinping criticou o protecionismo e hoje encontra-se com Trump à margem do encontro.",
+   "body": "Trump abriu a sessão a falar de um momento de grandes oportunidades, mas os líderes divergiram sobre o que pode estabilizar a economia mundial: desregulação, proteção comercial, cadeias de abastecimento ou o fim das guerras na Ucrânia e no Irão, segundo a Al Jazeera. Xi disse que o protecionismo não cria indústrias nem empregos, numa altura em que Washington aperta o acesso da China a chips avançados; a regulação da inteligência artificial foi outro ponto de choque. O encontro Trump–Xi desta terça-feira será o quarto entre os dois este ano.",
+   "context": "Esta é a primeira cimeira do G20 nos EUA desde 2009, com a Rússia representada por Lavrov e Putin por vídeo, e sem a África do Sul, excluída por Trump. O ministro Paulo Rangel criticou a ausência de Zelensky, mas disse não ver problema na participação de Putin.",
    "sources": [
     {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/13/g20-trump-recebe-lideres-mundiais-no-national-doral-golf-resort-e-em-mar-a-lago-e-vai-reunir-se-com-xi-jinping/"
-    },
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-tribunal-contas",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Seguro promulga a lei que reduz os contratos sujeitos a visto prévio do Tribunal de Contas",
-   "summary": "Só os contratos acima de 10 milhões de euros passam a precisar de autorização prévia, apesar das dúvidas de constitucionalidade levantadas pelo próprio tribunal.",
-   "body": "Segundo o Governo, a mudança elimina mais de 90% dos vistos atuais; os contratos acima de 950 mil euros continuam a ter de ser comunicados ao tribunal para fiscalização durante e depois da execução. A presidente do Tribunal de Contas, Filipa Urbano Calvão, chegou a classificar a solução como inconstitucional e admitiu deixar de aplicar normas que considere contrárias à Constituição. A lei foi aprovada em outubro com PSD, CDS e IL a favor, abstenção do PS, PAN, JPP e Livre e votos contra de Chega, PCP e BE.",
-   "context": "O visto prévio é uma autorização que o Tribunal de Contas dá antes de um contrato público produzir efeitos, para confirmar que é legal e que há dinheiro para o pagar. Os defensores da reforma dizem que acelera o investimento público; os críticos temem menos controlo sobre a despesa.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/13/presidente-da-republica-promulga-nova-lei-de-organizacao-do-tribunal-de-contas/"
-    },
-    {
-     "name": "ECO / Lusa",
-     "url": "https://eco.sapo.pt/2026/12/13/visto-previo-do-tribunal-de-contas-tem-novas-regras/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-bce",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "BCE deverá subir os juros pela terceira vez este ano na quinta-feira",
-   "summary": "Os mercados dão como quase certa uma subida de 0,25 pontos, que levaria a taxa de depósito para 2,75%.",
-   "body": "A decisão é anunciada a 17 de dezembro e, no mesmo dia, o Banco de Inglaterra deverá fazer o mesmo, segundo a maioria dos economistas ouvidos pela Reuters. Os mercados admitem mais uma subida em 2027 e Lagarde poderá deixar em aberto chegar aos 3% em março, quando um novo presidente assume o BCE. A semana inclui ainda o G20 e a chegada do Orçamento de 2027 a Belém, prevista para terça-feira.",
-   "context": "A taxa de depósito é o juro que o BCE paga aos bancos pelo dinheiro que lá deixam e serve de referência para a Euribor, que por sua vez define a prestação da maioria dos créditos à habitação em Portugal. Subir juros encarece o crédito e trava a procura, para conter a inflação.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/13/eco-da-semana-subida-do-bce-oe2027-viaja-para-belem-e-g20-em-miami/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-inem-triagem",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "INEM admite erro de triagem no socorro a uma mulher agredida na Quinta do Conde",
-   "summary": "A ocorrência foi classificada como menos urgente do que devia, e o INEM abriu uma auditoria interna.",
-   "body": "A mulher, de 48 anos, foi atacada com um martelo pelo filho na sexta-feira à noite em Sesimbra. O pedido de ajuda da GNR chegou às 21h20 e foi classificado como prioridade 2, com 18 minutos de referência; só às 21h53 passou a prioridade 1 e foi ativada a viatura médica (VMER) de Setúbal. O INEM reconhece dificuldades operacionais na margem sul e diz esperar pelo Orçamento para atualizar o financiamento dos bombeiros.",
-   "context": "Na triagem, o técnico que atende o 112 classifica cada caso por gravidade: P1 é o nível máximo, com 8 minutos de referência e envio de meios médicos diferenciados. Um erro nesta fase atrasa toda a cadeia de socorro, sobretudo em zonas com poucos meios.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/13/inem-admite-erro-na-triagem-no-caso-da-mulher-atacada-pelo-filho-na-quinta-do-conde-aberta-auditoria-interna/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-alunos-sem-aulas",
-   "tema": "educação",
-   "edicao": "manhã",
-   "title": "Mais de 4400 alunos continuam sem aulas a pelo menos uma disciplina",
-   "summary": "O número caiu muito desde setembro, mas o 3.º ciclo e a região de Lisboa e Setúbal continuam a ser os mais afetados.",
-   "body": "Os dados do Ministério da Educação, de 30 de novembro, contam 4417 alunos sem professor a pelo menos uma disciplina, contra mais de 50 mil no fim de setembro e cerca de 12 800 no fim de outubro. Seixal é o concelho com mais casos (634), seguido de Albufeira; Francês, Inglês e Português são as disciplinas com mais faltas de professores. Desde o início do ano letivo ficaram por dar cerca de 7,6% das aulas previstas.",
-   "context": "Os números vêm de um sistema novo que lê os sumários registados pelas escolas públicas, por isso não há comparação com o ano passado. A falta de professores concentra-se onde a habitação é mais cara, o que dificulta a fixação de docentes colocados longe de casa.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/13/4-417-alunos-nao-tiveram-aulas-a-pelo-menos-uma-disciplina-desde-o-inicio-do-ano-terceiro-ciclo-e-o-mais-afetado/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-cardeais",
-   "tema": "religião",
-   "edicao": "manhã",
-   "title": "Leão XIV nomeia os primeiros cardeais do pontificado, entre eles um angolano",
-   "summary": "O arcebispo de Saurimo, José Manuel Imbamba, está entre os sete nomes anunciados no Angelus de domingo.",
-   "body": "A lista inclui também os arcebispos de Paris, Westminster, Zagreb, Nova Iorque e Adis Abeba, além de um italiano. Os novos cardeais recebem o barrete no consistório de 22 de fevereiro.",
-   "context": "Os cardeais são os conselheiros mais próximos do Papa e, até aos 80 anos, os únicos que podem votar no conclave que escolhe o seu sucessor. Cada Papa vai moldando esse colégio com as suas nomeações, e a escolha de dioceses africanas reflete o crescimento da Igreja nesse continente.",
-   "sources": [
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/13/papa-leao-xiv-anuncia-sete-novos-cardeais-incluindo-arcebispo-angolano-de-saurimo/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261214-g20",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "G20 arranca na Florida com Putin por vídeo e Portugal critica a exclusão de Zelensky",
-   "summary": "Trump abriu a cimeira a prometer foco na paz, enquanto em Bruxelas Paulo Rangel considerou problemático deixar a Ucrânia de fora.",
-   "body": "A primeira sessão, no clube de golfe de Trump em Doral, foi sobre crescimento e desregulação; Putin participa por videoconferência e Lavrov chefia a delegação russa, segundo a AP, e a Casa Branca anunciou para hoje a assinatura de um acordo comercial com o Vietname. Trump não convidou Zelensky, com o argumento de que a Ucrânia não é membro do G20. À margem da reunião dos chefes da diplomacia da UE, Rangel disse que essa ausência não é habitual e é um problema, mas que a presença de Putin à distância não o incomoda nem significa a sua reabilitação, segundo o Observador.",
-   "context": "O G20 junta as maiores economias do mundo e a União Europeia; este ano faltam também o presidente sul-africano, barrado por Trump, e o príncipe herdeiro saudita. No mesmo dia, os ministros europeus deram luz verde política ao 22.º pacote de sanções contra a Rússia e, segundo Rangel, o 23.º já está a ser preparado.",
-   "sources": [
-    {
-     "name": "AP (WHDH)",
-     "url": "https://whdh.com/news/trump-kicks-off-g20-summit-of-world-leaders-at-his-florida-club-with-trade-and-wars-in-focus/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
     },
     {
      "name": "Observador",
@@ -120,21 +22,81 @@
    ]
   },
   {
-   "id": "n-20261214-semaulas",
-   "tema": "educação",
-   "edicao": "tarde",
-   "title": "Em novembro, mais de 80 mil alunos passaram pelo menos uma semana sem aulas a uma disciplina",
-   "summary": "O novo sistema do Ministério da Educação mostra um problema muito maior do que os 4417 alunos sem professor desde setembro.",
-   "body": "Segundo os dados do sistema NASA apresentados pelo ministro Fernando Alexandre, cerca de 12 mil alunos ficaram uma semana sem aulas a duas disciplinas e mais de 3300 a quatro ou mais, e cerca de 10% das aulas não foram dadas em novembro, por razões como doença de professores, segundo a RTP. O ministério pediu ao instituto EduQa um plano para recuperar aprendizagens, com aulas presenciais ou híbridas, e admite contratar estudantes de mestrado a tempo parcial. O movimento de professores Missão Escola Pública acusa o ministro de subestimar o problema, porque a contagem dos 4417 só inclui quem não teve nenhuma aula desde setembro, segundo o DN.",
-   "context": "A falta de professores concentra-se na Grande Lisboa e na Península de Setúbal, com pressão também no Alentejo e no Algarve, e afeta sobretudo Francês, Inglês, Português e TIC. O ministério promete publicar estes números todos os meses, até ao dia 15.",
+   "id": "n-20261215-chega-oposicao",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Chega fica a um deputado de perder a liderança da oposição para o PS",
+   "summary": "Com a saída de Bruno Nunes, o Chega tem 59 deputados contra 58 do PS, e um empate daria o lugar aos socialistas.",
+   "body": "Bruno Nunes passou a deputado não-inscrito depois de ser expulso do partido, e outro deputado, José Dias Fernandes, eleito pela emigração na Europa, já ameaçou sair e não exclui fazê-lo. Num empate, o desempate faz-se pelos votos nas legislativas, onde o PS teve cerca de 4300 votos a mais. André Ventura defende que os mandatos pertencem ao partido, mas a prática parlamentar dá a última palavra ao deputado eleito.",
+   "context": "Ser o maior partido da oposição dá vantagens concretas: falar primeiro nos debates com o primeiro-ministro, lugares na Mesa da Assembleia e, possivelmente, mais subvenção e pessoal de apoio. Em Portugal, o mandato é pessoal: um deputado que sai do partido mantém o lugar como não-inscrito.",
    "sources": [
     {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/pais/projeto-nasa-mais-de-80-mil-alunos-estiveram-pelo-menos-uma-semana-sem-aulas-a-uma-disciplina-em-novembro_n1785418"
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/andre-ventura-esta-a-um-deputado-de-perder-lideranca-da-oposicao/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261215-inflacao-pensoes",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Inflação de novembro fica em 3,4% e fixa o aumento das pensões em janeiro",
+   "summary": "O INE confirmou o valor, que leva a uma subida de 3,4% para a maioria das pensões e do indexante dos apoios sociais.",
+   "body": "A inflação abrandou face a outubro sobretudo por causa dos combustíveis e dos hotéis; a inflação subjacente desceu para 2,5% e as rendas por metro quadrado subiram 5,2% num ano. Com a fórmula legal, as pensões até 1110,78 euros sobem 3,4%, as que ficam entre esse valor e 3332,34 euros sobem 2,89% e as mais altas 2,64%. O indexante dos apoios sociais (IAS) passa de 537,13 para 555,39 euros.",
+   "context": "A inflação subjacente exclui a energia e os alimentos não transformados, que variam muito, e mostra melhor a tendência dos preços. O IAS é o valor de referência para calcular apoios como o subsídio de desemprego e o abono de família, por isso a sua atualização mexe com muitas prestações.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/inflacao-em-novembro-ficou-nos-34-com-descida-dos-combustiveis-e-hoteis/"
     },
     {
-     "name": "DN",
-     "url": "https://www.dn.pt/sociedade/misso-escola-pblica-diz-que-alunos-sem-aulas-so-mais-do-que-o-anunciado-pelo-ministro"
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/maior-parte-das-pensoes-de-reforma-vai-mesmo-subir-34-em-janeiro/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261215-estrangeiros-sns",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Estrangeiros inscritos nos centros de saúde passam 1,1 milhões e quase metade não tem médico de família",
+   "summary": "Os dados do Portal da Transparência do SNS mostram 45% dos estrangeiros sem médico atribuído, contra cerca de 9% dos portugueses.",
+   "body": "No fim de outubro havia 1 114 763 estrangeiros inscritos, mais 36 mil do que em julho; em 2017 eram 165 mil. Nas unidades locais de saúde do Arco Ribeirinho, Arrábida, Loures-Odivelas e Oeste, mais de 80% não têm médico de família, e em 37 das 39 ULS a percentagem é pior entre estrangeiros do que entre portugueses. A administração do SNS sublinha que os números, por si só, não provam tratamento desigual.",
+   "context": "Os estrangeiros chegaram mais recentemente e concentram-se nas zonas onde já faltavam médicos de família, como a Grande Lisboa e a península de Setúbal. Os dados por nacionalidade só são publicados desde setembro.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/numero-de-estrangeiros-nos-centros-de-saude-atinge-novo-recorde-com-11-milhoes-de-inscritos-mas-ha-zonas-onde-80-nao-tem-medico/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261215-raoni",
+   "tema": "mundo",
+   "edicao": "manhã",
+   "title": "Morreu Raoni, o líder kayapó que se tornou símbolo da defesa da Amazónia",
+   "summary": "O cacique tinha 94 anos e estava em cuidados paliativos desde setembro.",
+   "body": "Raoni foi internado no sábado em Peixoto de Azevedo, no Mato Grosso, com um choque séptico, depois de uma infeção pulmonar se agravar; tinha um cancro digestivo. O ministro brasileiro dos Povos Indígenas, Eloy Terena, confirmou a morte e descreveu-o como símbolo mundial da resistência indígena.",
+   "context": "Raoni liderou o povo Mẽbêngôkre, ou Kayapó, e passou décadas a defender a demarcação de terras indígenas contra a desflorestação. Em 2023 subiu a rampa do Palácio do Planalto ao lado de Lula, na tomada de posse do Presidente brasileiro.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/brasil-morreu-o-cacique-raoni-simbolo-mundial-da-luta-pelos-direitos-indigenas-e-pela-defesa-da-amazonia/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261215-casamentos",
+   "tema": "sociedade",
+   "edicao": "manhã",
+   "title": "Casamentos chegam ao máximo da década, mas casa-se cada vez mais tarde",
+   "summary": "Em 2025 houve 37 714 casamentos, e a idade média ao casar passou dos 40 anos nos homens.",
+   "body": "Segundo dados do INE analisados pelo Público, a separação de bens já abrange mais de um em cada cinco casamentos, com 7422 registos, mais 55% do que há dez anos. A idade média subiu mais de quatro anos numa década, para 40,8 nos homens e 38,4 nas mulheres, e quase um em cada três casamentos entre pessoas de sexo diferente envolve filhos de relações anteriores.",
+   "context": "O regime de bens define o que pertence a cada cônjuge: na comunhão de adquiridos, o mais comum, é de ambos o que se ganha depois do casamento; na separação de bens, cada um mantém o seu. Os casamentos com cidadãos estrangeiros passaram de 4820 para mais de 8700 em dez anos.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/14/casamentos-atingem-maximo-da-decada-e-separacao-de-bens-ja-abrange-quase-um-em-cada-cinco/"
     }
    ]
   }

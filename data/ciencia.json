@@ -1,31 +1,31 @@
 {
- "updated": "11 dez",
+ "updated": "15 dez",
  "items": [
   {
-   "id": "c-estatinas-30-anos",
+   "id": "c-arrefecer-cerebro-avc-1",
    "journal": "JAMA",
-   "date": "9 dez 2026",
-   "title": "Cinco anos de estatina na meia-idade ainda protegem o coração 30 anos depois",
-   "pergunta": "O benefício de tomar uma estatina (medicamento que baixa o colesterol LDL, o «mau») durante poucos anos mantém-se décadas mais tarde em homens sem doença cardíaca?",
-   "desenho": "Seguimento a longo prazo do ensaio WOSCOPS, um ensaio aleatorizado (os participantes foram sorteados para cada grupo) feito na Escócia entre 1989 e 1991: pravastatina 40 mg por dia ou placebo (comprimido sem substância ativa) durante cerca de 5 anos. Depois, os acontecimentos foram seguidos pelos registos clínicos eletrónicos até quase 30 anos (mediana de 25,9 anos).",
-   "participantes": "6595 homens dos 45 aos 64 anos (média de 55), com colesterol LDL alto (pelo menos 155 mg/dL) e sem enfarte prévio — é prevenção primária, ou seja, antes de haver doença.",
-   "resultado": "No grupo que tomou a estatina houve menos enfartes (421 contra 520; razão de taxas 0,80, IC 95% 0,70–0,93) e menos mortes cardiovasculares (17,6% contra 20,5%; 0,84, IC 95% 0,75–0,94). A mortalidade total quase não mudou (55,2% contra 56,9%; HR 0,95, IC 95% 0,89–1,01, sem significado estatístico), mas a sobrevida média foi cerca de 5 meses maior (0,41 anos). Não houve sinais de mais internamentos ou mortes por outras causas.",
-   "limitacao": "Depois do ensaio, cerca de 77% dos sobreviventes dos dois grupos passaram a tomar estatinas, por isso a comparação a longo prazo mede sobretudo o efeito de as ter começado uns 5 anos mais cedo; e só incluiu homens.",
-   "importa": "Sugere um «efeito legado»: baixar o colesterol cedo deixa uma proteção duradoura nas artérias, um argumento a favor de tratar o risco antes de aparecer a doença.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857753"
+   "date": "11 dez 2026",
+   "title": "Soro frio injetado na artéria durante a trombectomia melhorou a recuperação após AVC num ensaio chinês",
+   "pergunta": "Arrefecer o cérebro com soro gelado dado diretamente na artéria, durante a remoção do coágulo (trombectomia), ajuda os doentes com AVC isquémico grave a recuperar a autonomia?",
+   "desenho": "Ensaio aleatorizado (os doentes foram sorteados para cada grupo) em 26 centros na China, aberto (médicos e doentes sabiam o tratamento), mas com avaliação final feita por quem não sabia. Um grupo recebeu 350 mL de soro a 4 °C na artéria antes e depois da trombectomia; o outro, soro à temperatura ambiente.",
+   "participantes": "262 adultos dos 18 aos 85 anos (mediana de 70) com oclusão de uma grande artéria cerebral anterior (carótida interna ou segmento M1 da cerebral média), tratados até 24 horas após o início dos sintomas.",
+   "resultado": "Aos 90 dias, 54,7% do grupo do soro frio eram funcionalmente independentes (escala de Rankin 0–2, ou seja, fazem a vida sozinhos) contra 39,8% no controlo: diferença de 14,8 pontos percentuais (IC 95% 2,7–26,4). Hemorragia cerebral sintomática 7,0% contra 9,0% e mortalidade 13,3% contra 18,0%, sem excesso de efeitos adversos.",
+   "limitacao": "Ensaio aberto, só num país e com intervalo de confiança largo; os próprios autores pedem confirmação independente — e o ensaio seguinte, publicado no mesmo dia, não a deu.",
+   "importa": "A neuroproteção (proteger os neurónios enquanto se repõe o fluxo de sangue) é procurada há décadas sem sucesso, e este é um sinal positivo raro, mas ainda frágil.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858158"
   },
   {
-   "id": "c-cordao-umbilical",
+   "id": "c-arrefecer-cerebro-avc-2",
    "journal": "JAMA",
-   "date": "9 dez 2026",
-   "title": "«Ordenhar» o cordão umbilical não protege os recém-nascidos que nascem deprimidos",
-   "pergunta": "Em bebés que nascem sem tónus nem respiração eficaz, empurrar o sangue do cordão para o bebé antes de o cortar reduz a morte ou a lesão cerebral por falta de oxigénio, em comparação com cortar o cordão logo?",
-   "desenho": "Ensaio aleatorizado pragmático por grupos e com cruzamento (cada hospital alternou entre as duas técnicas em períodos diferentes), em 7 hospitais da Índia, de 2022 a 2025. Na «ordenha» (cord milking), cerca de 20 cm do cordão são espremidos em direção ao bebé quatro vezes; no grupo de controlo, o cordão foi clampado (fechado e cortado) no primeiro minuto.",
-   "participantes": "3448 recém-nascidos de 35 a 42 semanas de gestação que nasceram «não vigorosos» (hipotónicos, sem respiração eficaz ou pálidos), num universo de mais de 100 mil partos.",
-   "resultado": "Morte ou encefalopatia hipóxico-isquémica (lesão do cérebro por falta de oxigénio e de fluxo sanguíneo) moderada a grave: 16,3% com a ordenha contra 15,7% com a clampagem precoce (OR ajustado 1,10; IC 95% 0,77–1,56) — sem diferença. A mortalidade (4,5% contra 4,4%) e os efeitos adversos graves (5,3% contra 5,7%) também foram semelhantes.",
-   "limitacao": "Foi feito só em hospitais da Índia e a técnica não podia ser escondida da equipa que a aplicava; noutros países, com outros cuidados de reanimação, o resultado pode ser diferente.",
-   "importa": "Mostra que uma manobra barata e cada vez mais falada não traz benefício a estes bebés, ajudando a não mudar práticas de sala de partos sem prova.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2857930"
+   "date": "11 dez 2026",
+   "title": "Um segundo ensaio com a mesma ideia não encontrou benefício do soro frio no AVC",
+   "pergunta": "Juntar soro frio intra-arterial à trombectomia melhora o grau de incapacidade aos 90 dias em doentes com AVC por oclusão de uma grande artéria?",
+   "desenho": "Ensaio aleatorizado de superioridade em 12 centros de AVC de grande volume na China, com avaliação final cega. Um grupo recebeu 490 mL de soro a 4 °C em três fases durante a trombectomia; o outro, só a trombectomia.",
+   "participantes": "258 doentes dos 18 aos 80 anos (mediana de 65; 34% mulheres), com oclusão da carótida interna ou M1 e défice neurológico moderado a grave (NIHSS 6–25), tratados até 24 horas.",
+   "resultado": "Sem diferença na escala de Rankin aos 90 dias: mediana 2 com soro frio contra 3 sem (odds ratio ajustado 1,16; IC 95% 0,75–1,79; p=0,51). Houve menos hemorragias cerebrais de qualquer tipo (26,9% contra 45,3%), mas mais complicações do procedimento (8,5% contra 4,7%) e reperfusão bem-sucedida um pouco menos frequente (92,3% contra 98,4%). Morte aos 90 dias: 12,3% contra 13,3%.",
+   "limitacao": "Amostra pequena e doentes com enfartes pequenos à partida, pelo que pode não detetar benefício em AVC mais extensos; testou apenas um protocolo de arrefecimento.",
+   "importa": "Lado a lado com o ensaio anterior, mostra porque um único ensaio positivo não basta para mudar a prática: é preciso replicação e, idealmente, uma meta-análise com os dados individuais.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858159"
   }
  ]
 }
