@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "updated_at": "2026-12-16T06:12:04+00:00",
+ "updated_at": "2026-12-16T19:09:39+00:00",
  "items": [
   {
    "id": "n-20261216-zelensky-eleicoes",
@@ -93,6 +93,40 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/2026/12/15/dois-dias-de-descanso-entre-jogos-uma-folga-por-semana-tres-semanas-seguidas-de-pausa-por-epoca-uefa-quer-proteger-os-jogadores/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261216-capacetes",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Disparo de artilharia israelita mata capacetes azuis nepaleses no sul da Síria",
+   "summary": "Israel diz que o obus atingiu por engano um posto da ONU perto do monte Hermon e pediu desculpa ao Nepal.",
+   "body": "António Guterres confirmou a morte de dois militares nepaleses da força da ONU que vigia a zona-tampão entre Israel e a Síria, e outros 12 ficaram feridos, segundo a BBC; o governo israelita fala em quatro mortos. O exército israelita lamentou o que diz ter sido um disparo não intencional durante operações na zona e o chefe do Estado-Maior ordenou uma investigação rápida. O Nepal considerou o ataque inaceitável e o governo sírio condenou-o; segundo a Al Jazeera, o primeiro-ministro Gadi Eisenkot reuniu-se com os chefes da segurança para avaliar a situação.",
+   "context": "A UNDOF foi criada em 1974 para vigiar o acordo de separação de forças nos Montes Golã e tem perto de mil militares, sobretudo do Nepal, Uruguai, Índia, Fiji e Cazaquistão. Israel entrou com tropas na zona-tampão depois da queda de Bashar al-Assad, há dois anos.",
+   "sources": [
+    {
+     "name": "BBC (Yahoo)",
+     "url": "https://ca.news.yahoo.com/two-un-peacekeepers-killed-israeli-164818196.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
+    }
+   ]
+  },
+  {
+   "id": "n-20261216-tdt",
+   "tema": "tecnologia",
+   "edicao": "tarde",
+   "title": "RTP, SIC e TVI propõem acabar com a televisão digital terrestre até 2031",
+   "summary": "As três estações querem substituir a TDT por uma oferta gratuita de televisão pela Internet, com migração assistida das casas que dela dependem.",
+   "body": "A proposta, entregue ao Governo, à Anacom e à ERC, prevê começar a migração em janeiro de 2028, reduzir a cobertura exigida à rede em 2029 e 2030 e não renovar a licença em 2031, segundo a Lusa no Observador. Idosos e zonas rurais teriam apoio casa a casa, com equipamento e instalação gratuitos, e as estações garantem que nenhuma casa fica sem televisão antes de ter alternativa. A libertação da faixa dos 600 MHz poderia ser vendida para comunicações móveis, com receitas que estimam comparáveis aos 567 milhões de euros do leilão do 5G.",
+   "context": "A TDT é o sinal gratuito captado por antena que substituiu a televisão analógica em 2012; com a expansão da fibra ótica e da televisão paga, as estações estimam que em 2030 só cerca de 100 mil casas (2%) dependam dela. A Flandres e a Suíça já desligaram a TDT e o Reino Unido discute fazê-lo em 2034.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/16/rtp-sic-e-tvi-propoem-ao-governo-acabar-com-a-tdt-ate-2031-e-substitui-la-por-televisao-gratuita-via-internet/"
     }
    ]
   }
