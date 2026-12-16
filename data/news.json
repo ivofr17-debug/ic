@@ -1,132 +1,98 @@
 {
- "date": "2026-12-15",
- "updated_at": "2026-12-15T19:09:47+00:00",
+ "date": "2026-12-16",
+ "updated_at": "2026-12-16T06:12:04+00:00",
  "items": [
   {
-   "id": "n-20261215-g20",
+   "id": "n-20261216-zelensky-eleicoes",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "G20 abre em Miami dividido sobre a Ucrânia, o comércio e a inteligência artificial",
-   "summary": "No primeiro dia da cimeira, Xi Jinping criticou o protecionismo e hoje encontra-se com Trump à margem do encontro.",
-   "body": "Trump abriu a sessão a falar de um momento de grandes oportunidades, mas os líderes divergiram sobre o que pode estabilizar a economia mundial: desregulação, proteção comercial, cadeias de abastecimento ou o fim das guerras na Ucrânia e no Irão, segundo a Al Jazeera. Xi disse que o protecionismo não cria indústrias nem empregos, numa altura em que Washington aperta o acesso da China a chips avançados; a regulação da inteligência artificial foi outro ponto de choque. O encontro Trump–Xi desta terça-feira será o quarto entre os dois este ano.",
-   "context": "Esta é a primeira cimeira do G20 nos EUA desde 2009, com a Rússia representada por Lavrov e Putin por vídeo, e sem a África do Sul, excluída por Trump. O ministro Paulo Rangel criticou a ausência de Zelensky, mas disse não ver problema na participação de Putin.",
+   "title": "Trump desafia Zelensky a marcar eleições e o ucraniano admite sair se isso ajudar à paz",
+   "summary": "No fecho do G20, que terminou sem consenso, Trump disse-se neutro na guerra e criticou o adiamento das eleições na Ucrânia.",
+   "body": "Na conferência de imprensa final, Trump afirmou dar-se bem com Putin e com Zelensky e disse não perceber porque é que o Presidente ucraniano adiou as eleições, sugerindo que devia candidatar-se. No mesmo dia, numa entrevista à Reuters, Zelensky disse estar disposto a deixar o cargo e a comprometer-se a nunca mais concorrer, se isso garantir a paz. A cimeira acabou sem consenso e o Brasil não assinou a declaração final.",
+   "context": "A Ucrânia está sob lei marcial desde a invasão russa de 2022, e a Constituição ucraniana não permite eleições nacionais enquanto ela vigorar; além disso, milhões de eleitores estão deslocados ou em território ocupado. Moscovo tem usado a falta de eleições para questionar a legitimidade de Zelensky.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+     "name": "Observador / Reuters",
+     "url": "https://observador.pt/2026/12/16/trump-volta-a-pressionar-zelensky-e-desafia-o-a-convocar-eleicoes-presidente-ucraniano-admite-sair-do-poder-se-isso-ajudar-a-paz/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261216-prazos-mp",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Reforma da justiça pode impor prazos obrigatórios ao Ministério Público para fechar investigações",
+   "summary": "Peritos propõem um máximo de quatro anos nos casos mais complexos; o sindicato dos procuradores avisa que isso pode gerar impunidade.",
+   "body": "O grupo de peritos chamado pela ministra da Justiça, Rita Alarcão Júdice, propõe prazos que vão de 18 meses a quatro anos, consoante a gravidade e a complexidade, e seis meses quando o arguido está preso; no fim, o procurador tem de acusar ou arquivar. O Governo inclina-se para um teto mais baixo, com exceções para crimes económicos com diligências no estrangeiro, e a proposta inclui também recursos mais curtos e o regresso dos acordos de sentença para penas abaixo de cinco anos. Paulo Lona, do sindicato do MP, diz que sem mais meios os prazos favorecem a impunidade no crime organizado; o bastonário dos advogados, João Massano, considera que a medida vai no caminho certo.",
+   "context": "O inquérito é a fase em que o Ministério Público investiga e decide se leva alguém a julgamento; hoje o prazo geral é de oito meses, mas os tribunais tratam-no como indicativo, e há processos que duram mais de uma década. A ministra já começou a apresentar as ideias aos partidos antes de a proposta ir a Conselho de Ministros.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/"
     },
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/rangel-critica-ausencia-de-zelensky-no-g20-mas-nao-ve-problema-em-participacao-de-putin/"
+     "url": "https://observador.pt/2026/12/15/presidente-do-sindicato-dos-magistrados-do-mp-avisa-que-imposicao-de-prazos-obrigatorios-para-acabar-inqueritos-vai-gerar-impunidade/"
     }
    ]
   },
   {
-   "id": "n-20261215-chega-oposicao",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Chega fica a um deputado de perder a liderança da oposição para o PS",
-   "summary": "Com a saída de Bruno Nunes, o Chega tem 59 deputados contra 58 do PS, e um empate daria o lugar aos socialistas.",
-   "body": "Bruno Nunes passou a deputado não-inscrito depois de ser expulso do partido, e outro deputado, José Dias Fernandes, eleito pela emigração na Europa, já ameaçou sair e não exclui fazê-lo. Num empate, o desempate faz-se pelos votos nas legislativas, onde o PS teve cerca de 4300 votos a mais. André Ventura defende que os mandatos pertencem ao partido, mas a prática parlamentar dá a última palavra ao deputado eleito.",
-   "context": "Ser o maior partido da oposição dá vantagens concretas: falar primeiro nos debates com o primeiro-ministro, lugares na Mesa da Assembleia e, possivelmente, mais subvenção e pessoal de apoio. Em Portugal, o mandato é pessoal: um deputado que sai do partido mantém o lugar como não-inscrito.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/especiais/andre-ventura-esta-a-um-deputado-de-perder-lideranca-da-oposicao/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261215-inflacao-pensoes",
+   "id": "n-20261216-luz-gas",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Inflação de novembro fica em 3,4% e fixa o aumento das pensões em janeiro",
-   "summary": "O INE confirmou o valor, que leva a uma subida de 3,4% para a maioria das pensões e do indexante dos apoios sociais.",
-   "body": "A inflação abrandou face a outubro sobretudo por causa dos combustíveis e dos hotéis; a inflação subjacente desceu para 2,5% e as rendas por metro quadrado subiram 5,2% num ano. Com a fórmula legal, as pensões até 1110,78 euros sobem 3,4%, as que ficam entre esse valor e 3332,34 euros sobem 2,89% e as mais altas 2,64%. O indexante dos apoios sociais (IAS) passa de 537,13 para 555,39 euros.",
-   "context": "A inflação subjacente exclui a energia e os alimentos não transformados, que variam muito, e mostra melhor a tendência dos preços. O IAS é o valor de referência para calcular apoios como o subsídio de desemprego e o abono de família, por isso a sua atualização mexe com muitas prestações.",
+   "title": "Eletricidade do mercado regulado sobe 1,9% em janeiro e o gás natural cerca de 2%",
+   "summary": "A ERSE aponta o gás mais caro e um outono com pouca chuva e vento como as principais causas.",
+   "body": "Para um casal sem filhos, a fatura mensal de luz passa a cerca de 38,50 euros; a subida fica entre 0,73 e 1,50 euros por mês, consoante o consumo. As novas tarifas aplicam-se a 775 mil clientes do mercado regulado; os mais de seis milhões no mercado livre dependem das comercializadoras, várias das quais já anunciaram aumentos. O preço médio grossista da eletricidade em Portugal ronda este ano os 100 euros por megawatt-hora, contra 66 no ano passado.",
+   "context": "No mercado ibérico, a última central a ser chamada para cobrir a procura, muitas vezes a gás, define o preço de toda a eletricidade nessa hora; por isso o gás mais caro, com o conflito no Médio Oriente, puxa tudo para cima. Quando há menos produção eólica e hídrica, o gás é chamado mais vezes.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/inflacao-em-novembro-ficou-nos-34-com-descida-dos-combustiveis-e-hoteis/"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/maior-parte-das-pensoes-de-reforma-vai-mesmo-subir-34-em-janeiro/"
+     "url": "https://observador.pt/2026/12/15/precos-da-eletricidade-aumentam-19-em-janeiro/"
     }
    ]
   },
   {
-   "id": "n-20261215-estrangeiros-sns",
-   "tema": "saúde",
+   "id": "n-20261216-tempestades",
+   "tema": "tempo",
    "edicao": "manhã",
-   "title": "Estrangeiros inscritos nos centros de saúde passam 1,1 milhões e quase metade não tem médico de família",
-   "summary": "Os dados do Portal da Transparência do SNS mostram 45% dos estrangeiros sem médico atribuído, contra cerca de 9% dos portugueses.",
-   "body": "No fim de outubro havia 1 114 763 estrangeiros inscritos, mais 36 mil do que em julho; em 2017 eram 165 mil. Nas unidades locais de saúde do Arco Ribeirinho, Arrábida, Loures-Odivelas e Oeste, mais de 80% não têm médico de família, e em 37 das 39 ULS a percentagem é pior entre estrangeiros do que entre portugueses. A administração do SNS sublinha que os números, por si só, não provam tratamento desigual.",
-   "context": "Os estrangeiros chegaram mais recentemente e concentram-se nas zonas onde já faltavam médicos de família, como a Grande Lisboa e a península de Setúbal. Os dados por nacionalidade só são publicados desde setembro.",
+   "title": "Três frentes até ao fim de semana trazem chuva forte, ondas até 18 metros e neve",
+   "summary": "A primeira chega hoje de manhã ao Norte e a mais forte está prevista para sábado.",
+   "body": "O IPMA emitiu avisos amarelos para chuva em 11 distritos e para neve na Guarda e em Castelo Branco, com cota a descer para 1200 metros na quinta-feira de madrugada. No conjunto, podem cair 100 a 150 mm em zonas do Norte e Centro; no sábado, os modelos apontam rajadas de 70 a 120 km/h e ondas de 8 a 10 metros, com máximos de 17 a 18. No domingo chega ar polar e as máximas descem até quatro graus.",
+   "context": "A cota de neve é a altitude a partir da qual a precipitação cai como neve. As depressões mais intensas recebem nomes de uma lista partilhada por Portugal, Espanha, França, Bélgica e Luxemburgo, e a de sábado poderá chamar-se Diane, se for nomeada.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/numero-de-estrangeiros-nos-centros-de-saude-atinge-novo-recorde-com-11-milhoes-de-inscritos-mas-ha-zonas-onde-80-nao-tem-medico/"
+     "url": "https://observador.pt/2026/12/15/a-sucessao-de-tempestades-antes-do-natal-tres-frentes-em-quatro-dias-chuva-intensa-mar-perigoso-e-neve/"
     }
    ]
   },
   {
-   "id": "n-20261215-raoni",
-   "tema": "mundo",
+   "id": "n-20261216-oscares-animacao",
+   "tema": "cultura",
    "edicao": "manhã",
-   "title": "Morreu Raoni, o líder kayapó que se tornou símbolo da defesa da Amazónia",
-   "summary": "O cacique tinha 94 anos e estava em cuidados paliativos desde setembro.",
-   "body": "Raoni foi internado no sábado em Peixoto de Azevedo, no Mato Grosso, com um choque séptico, depois de uma infeção pulmonar se agravar; tinha um cancro digestivo. O ministro brasileiro dos Povos Indígenas, Eloy Terena, confirmou a morte e descreveu-o como símbolo mundial da resistência indígena.",
-   "context": "Raoni liderou o povo Mẽbêngôkre, ou Kayapó, e passou décadas a defender a demarcação de terras indígenas contra a desflorestação. Em 2023 subiu a rampa do Palácio do Planalto ao lado de Lula, na tomada de posse do Presidente brasileiro.",
+   "title": "Curta portuguesa de animação está entre as finalistas aos Óscares",
+   "summary": "Porque Hoje é Sábado, de Alice Eça Guimarães, passou à lista curta da Academia na categoria de curta-metragem de animação.",
+   "body": "A Academia de Hollywood publicou na terça-feira as listas de finalistas de 12 categorias. Os nomeados são anunciados a 21 de janeiro e a cerimónia da 99.ª edição realiza-se a 14 de março em Los Angeles.",
+   "context": "A lista curta é uma pré-seleção: só os filmes que lá estão podem chegar à nomeação, que reduz cada categoria a cinco. Portugal tem tradição forte na animação de autor, sobretudo em curtas-metragens.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/brasil-morreu-o-cacique-raoni-simbolo-mundial-da-luta-pelos-direitos-indigenas-e-pela-defesa-da-amazonia/"
+     "url": "https://observador.pt/2026/12/15/animacao-porque-hoje-e-sabado-e-finalista-para-nomeacoes-aos-oscares/"
     }
    ]
   },
   {
-   "id": "n-20261215-casamentos",
-   "tema": "sociedade",
+   "id": "n-20261216-uefa-descanso",
+   "tema": "desporto",
    "edicao": "manhã",
-   "title": "Casamentos chegam ao máximo da década, mas casa-se cada vez mais tarde",
-   "summary": "Em 2025 houve 37 714 casamentos, e a idade média ao casar passou dos 40 anos nos homens.",
-   "body": "Segundo dados do INE analisados pelo Público, a separação de bens já abrange mais de um em cada cinco casamentos, com 7422 registos, mais 55% do que há dez anos. A idade média subiu mais de quatro anos numa década, para 40,8 nos homens e 38,4 nas mulheres, e quase um em cada três casamentos entre pessoas de sexo diferente envolve filhos de relações anteriores.",
-   "context": "O regime de bens define o que pertence a cada cônjuge: na comunhão de adquiridos, o mais comum, é de ambos o que se ganha depois do casamento; na separação de bens, cada um mantém o seu. Os casamentos com cidadãos estrangeiros passaram de 4820 para mais de 8700 em dez anos.",
+   "title": "UEFA, clubes, ligas e sindicato propõem folga semanal obrigatória para os futebolistas",
+   "summary": "A resolução conjunta pede pelo menos dois dias completos entre jogos e três semanas seguidas de férias por época.",
+   "body": "O documento, assinado também pelos clubes europeus, pelas ligas e pelo sindicato mundial FIFPRO, prevê ainda um regresso gradual ao treino depois de paragens, protocolos individuais de regresso após lesão e proteção reforçada para menores de 18 anos. Hoje, na maioria dos países, o mínimo entre jogos é de 72 horas; as organizações vão agora detalhar as regras, sem data de entrada em vigor.",
+   "context": "O calendário tem cada vez mais competições e jogos, o que os jogadores associam a mais lesões e esgotamento. A resolução serve sobretudo para dar à Europa uma posição comum nas negociações sobre o calendário internacional com a FIFA.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/14/casamentos-atingem-maximo-da-decada-e-separacao-de-bens-ja-abrange-quase-um-em-cada-cinco/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261215-oebelem",
-   "tema": "nacional",
-   "edicao": "tarde",
-   "title": "Orçamento de 2027 chega a Belém e começa a contar o prazo de Seguro",
-   "summary": "O Presidente tem agora 8 dias para pedir a fiscalização ao Tribunal Constitucional e 20 para promulgar ou vetar.",
-   "body": "O decreto do Orçamento deu entrada na Presidência às 10h de terça-feira, segundo uma fonte do Parlamento citada pelo ECO. Seguro pode promulgá-lo, devolvê-lo à Assembleia com um veto ou enviá-lo ao Tribunal Constitucional antes de decidir. Estão em disputa entre o Governo e a oposição o IVA zero, um aumento permanente das pensões e o fim dos benefícios fiscais para rendas moderadas até 2300 euros.",
-   "context": "O Governo considera o IVA zero, imposto pela oposição, inconstitucional e já disse que não o vai aplicar, o que coloca a decisão de Seguro no centro do braço de ferro. Se o Orçamento não estiver em vigor a 1 de janeiro, o Estado passa a funcionar em duodécimos, gastando por mês um doze avos do orçamento do ano anterior.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/15/seguro-ja-recebeu-o-orcamento-do-estado/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261215-prisioneiros",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Rússia e Ucrânia libertam 500 prisioneiros cada na primeira fase da maior troca da guerra",
-   "summary": "A troca, feita através da Bielorrússia, continua na quarta-feira e deve chegar aos 1702 prisioneiros de cada lado.",
-   "body": "O Ministério da Defesa russo confirmou a devolução de 500 militares russos e a entrega de 500 prisioneiros ucranianos, segundo a AFP. Zelensky agradeceu a mediação americana, disse que alguns dos libertados estão gravemente doentes ou feridos e que outras fases devem seguir-se em breve. O Kremlin diz que a ideia de uma troca antes do Natal partiu de Putin, numa chamada com Trump.",
-   "context": "A troca foi acertada em negociações diretas entre os dois países em novembro e anunciada na semana passada, juntamente com três tréguas curtas no Natal e no Ano Novo. As trocas de prisioneiros têm sido dos poucos acordos que Kiev e Moscovo conseguiram cumprir durante a guerra.",
-   "sources": [
-    {
-     "name": "AFP (Yahoo)",
-     "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-swap-500-pows-152753593.html"
+     "url": "https://observador.pt/2026/12/15/dois-dias-de-descanso-entre-jogos-uma-folga-por-semana-tres-semanas-seguidas-de-pausa-por-epoca-uefa-quer-proteger-os-jogadores/"
     }
    ]
   }
