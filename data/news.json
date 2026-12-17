@@ -1,132 +1,94 @@
 {
- "date": "2026-12-16",
- "updated_at": "2026-12-16T19:09:39+00:00",
+ "date": "2026-12-17",
+ "updated_at": "2026-12-17T06:11:44+00:00",
  "items": [
   {
-   "id": "n-20261216-zelensky-eleicoes",
+   "id": "n-20261217-trump-xi",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Trump desafia Zelensky a marcar eleições e o ucraniano admite sair se isso ajudar à paz",
-   "summary": "No fecho do G20, que terminou sem consenso, Trump disse-se neutro na guerra e criticou o adiamento das eleições na Ucrânia.",
-   "body": "Na conferência de imprensa final, Trump afirmou dar-se bem com Putin e com Zelensky e disse não perceber porque é que o Presidente ucraniano adiou as eleições, sugerindo que devia candidatar-se. No mesmo dia, numa entrevista à Reuters, Zelensky disse estar disposto a deixar o cargo e a comprometer-se a nunca mais concorrer, se isso garantir a paz. A cimeira acabou sem consenso e o Brasil não assinou a declaração final.",
-   "context": "A Ucrânia está sob lei marcial desde a invasão russa de 2022, e a Constituição ucraniana não permite eleições nacionais enquanto ela vigorar; além disso, milhões de eleitores estão deslocados ou em território ocupado. Moscovo tem usado a falta de eleições para questionar a legitimidade de Zelensky.",
+   "title": "Jantar entre Trump e Xi acaba em elogios mas sem acordos",
+   "summary": "Depois do G20, os dois líderes falaram de chips, Taiwan e da trégua comercial, que expira a 10 de janeiro, sem anunciar nada de concreto.",
+   "body": "O encontro privado durou duas horas e meia na residência de Trump em Doral, perto de Miami. Trump admitiu vender mais chips norte-americanos à China e disse confiar num prolongamento da trégua comercial, pedindo mais compras de produtos agrícolas como a soja; sobre Taiwan, garantiu que a posição dos EUA não mudou. Xi pediu respeito mútuo pelos interesses centrais de cada país, e o comunicado chinês não mencionou a inteligência artificial, um tema que Trump queria discutir.",
+   "context": "A trégua suspendeu parte das tarifas que EUA e China foram impondo um ao outro; se caducar sem acordo, os aumentos podem regressar. Os chips mais avançados, essenciais para a IA, são o principal instrumento de pressão de Washington sobre Pequim.",
    "sources": [
     {
-     "name": "Observador / Reuters",
-     "url": "https://observador.pt/2026/12/16/trump-volta-a-pressionar-zelensky-e-desafia-o-a-convocar-eleicoes-presidente-ucraniano-admite-sair-do-poder-se-isso-ajudar-a-paz/"
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/16/um-jantar-palmadas-nas-costas-e-nenhum-acordo-trump-admite-vender-mais-chips-a-xi-mas-taiwan-e-tregua-comercial-ficam-por-resolver/"
     }
    ]
   },
   {
-   "id": "n-20261216-prazos-mp",
+   "id": "n-20261217-bruno-nunes",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Reforma da justiça pode impor prazos obrigatórios ao Ministério Público para fechar investigações",
-   "summary": "Peritos propõem um máximo de quatro anos nos casos mais complexos; o sindicato dos procuradores avisa que isso pode gerar impunidade.",
-   "body": "O grupo de peritos chamado pela ministra da Justiça, Rita Alarcão Júdice, propõe prazos que vão de 18 meses a quatro anos, consoante a gravidade e a complexidade, e seis meses quando o arguido está preso; no fim, o procurador tem de acusar ou arquivar. O Governo inclina-se para um teto mais baixo, com exceções para crimes económicos com diligências no estrangeiro, e a proposta inclui também recursos mais curtos e o regresso dos acordos de sentença para penas abaixo de cinco anos. Paulo Lona, do sindicato do MP, diz que sem mais meios os prazos favorecem a impunidade no crime organizado; o bastonário dos advogados, João Massano, considera que a medida vai no caminho certo.",
-   "context": "O inquérito é a fase em que o Ministério Público investiga e decide se leva alguém a julgamento; hoje o prazo geral é de oito meses, mas os tribunais tratam-no como indicativo, e há processos que duram mais de uma década. A ministra já começou a apresentar as ideias aos partidos antes de a proposta ir a Conselho de Ministros.",
+   "title": "Bruno Nunes contesta no Tribunal Constitucional a expulsão do Chega",
+   "summary": "O deputado, agora não-inscrito, diz que não foi notificado nem ouvido no processo disciplinar que o afastou do partido.",
+   "body": "Segundo o Expresso, citado pelo Observador, o recurso dá entrada esta quarta-feira; o órgão de jurisdição do partido terá decidido em poucas horas a expulsão e a proibição de voltar a filiar-se durante sete anos, sem indicar um motivo concreto. Se ganhar, Bruno Nunes admite apresentar queixa-crime contra os membros desse órgão. André Ventura defende que os mandatos pertencem ao partido e que o deputado deveria renunciar ao lugar.",
+   "context": "O Tribunal Constitucional é também o tribunal dos partidos: julga recursos sobre as suas decisões internas, incluindo expulsões. A saída de Bruno Nunes deixou o Chega com apenas mais um deputado do que o PS, a margem que lhe dá a liderança da oposição.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/especiais/reforma-da-justica-ministerio-publico-pode-passar-a-ter-prazos-vinculativos-para-concluir-investigacoes/"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/15/presidente-do-sindicato-dos-magistrados-do-mp-avisa-que-imposicao-de-prazos-obrigatorios-para-acabar-inqueritos-vai-gerar-impunidade/"
+     "url": "https://observador.pt/2026/12/16/bruno-nunes-contesta-expulsao-do-chega-no-tribunal-constitucional-e-nao-descarta-queixa-crime/"
     }
    ]
   },
   {
-   "id": "n-20261216-luz-gas",
+   "id": "n-20261217-via-verde",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Eletricidade do mercado regulado sobe 1,9% em janeiro e o gás natural cerca de 2%",
-   "summary": "A ERSE aponta o gás mais caro e um outono com pouca chuva e vento como as principais causas.",
-   "body": "Para um casal sem filhos, a fatura mensal de luz passa a cerca de 38,50 euros; a subida fica entre 0,73 e 1,50 euros por mês, consoante o consumo. As novas tarifas aplicam-se a 775 mil clientes do mercado regulado; os mais de seis milhões no mercado livre dependem das comercializadoras, várias das quais já anunciaram aumentos. O preço médio grossista da eletricidade em Portugal ronda este ano os 100 euros por megawatt-hora, contra 66 no ano passado.",
-   "context": "No mercado ibérico, a última central a ser chamada para cobrir a procura, muitas vezes a gás, define o preço de toda a eletricidade nessa hora; por isso o gás mais caro, com o conflito no Médio Oriente, puxa tudo para cima. Quando há menos produção eólica e hídrica, o gás é chamado mais vezes.",
+   "title": "Deco denuncia à ASAE os novos aumentos da Via Verde",
+   "summary": "Algumas modalidades sobem mais de 23% a partir de 18 de janeiro, e a associação diz que os clientes não foram bem informados.",
+   "body": "Na Via Verde Mobilidade, a anuidade passa de 23,49 para 28,99 euros, e com extrato eletrónico há subidas acima de 30%; desde a atualização de abril, a subida acumulada chega a quase 59% em alguns casos. A Deco queixa-se de que o aviso seguiu com o extrato mensal sem indicar o aumento de cada contrato nem o direito de o rescindir, o que pode ser uma prática comercial desleal. Recomenda comparar o preço atual com o novo e, havendo desacordo, terminar o contrato.",
+   "context": "Quando uma empresa muda unilateralmente o preço de um serviço contínuo, a lei obriga a informar o cliente de forma clara e a dar-lhe a possibilidade de sair sem penalização. A ASAE é a autoridade que fiscaliza estas práticas e pode aplicar coimas.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/15/precos-da-eletricidade-aumentam-19-em-janeiro/"
+     "url": "https://observador.pt/2026/12/16/deco-apresenta-denuncia-a-asae-apos-novo-anuncio-de-aumento-de-precos-pela-via-verde/"
     }
    ]
   },
   {
-   "id": "n-20261216-tempestades",
-   "tema": "tempo",
+   "id": "n-20261217-anem",
+   "tema": "saúde",
    "edicao": "manhã",
-   "title": "Três frentes até ao fim de semana trazem chuva forte, ondas até 18 metros e neve",
-   "summary": "A primeira chega hoje de manhã ao Norte e a mais forte está prevista para sábado.",
-   "body": "O IPMA emitiu avisos amarelos para chuva em 11 distritos e para neve na Guarda e em Castelo Branco, com cota a descer para 1200 metros na quinta-feira de madrugada. No conjunto, podem cair 100 a 150 mm em zonas do Norte e Centro; no sábado, os modelos apontam rajadas de 70 a 120 km/h e ondas de 8 a 10 metros, com máximos de 17 a 18. No domingo chega ar polar e as máximas descem até quatro graus.",
-   "context": "A cota de neve é a altitude a partir da qual a precipitação cai como neve. As depressões mais intensas recebem nomes de uma lista partilhada por Portugal, Espanha, França, Bélgica e Luxemburgo, e a de sábado poderá chamar-se Diane, se for nomeada.",
+   "title": "Novo presidente da Associação Nacional de Estudantes de Medicina pede plano para reter médicos",
+   "summary": "António Costa, aluno do 6.º ano em Coimbra, defende metas que sobrevivam às mudanças de governo.",
+   "body": "O novo líder da ANEM, que assume o mandato de 2027, diz que não basta formar médicos: é preciso saber quantos querem ficar no país e em que condições. Defende que o planeamento comece nas escolas médicas e nos serviços que recebem estudantes, com objetivos de curto, médio e longo prazo, e que a formação médica entre no Pacto para a Saúde 2030.",
+   "context": "Um inquérito de outubro indicava que 36% dos estudantes de medicina ponderam emigrar e que metade pede menos horas e melhor salário para ficar no SNS. O Pacto para a Saúde propõe manter no SNS mais de 80% dos médicos cinco anos depois do internato.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/15/a-sucessao-de-tempestades-antes-do-natal-tres-frentes-em-quatro-dias-chuva-intensa-mar-perigoso-e-neve/"
+     "url": "https://observador.pt/2026/12/16/novo-presidente-da-associacao-de-estudantes-de-medicina-defende-estrategia-para-reter-medicos/"
     }
    ]
   },
   {
-   "id": "n-20261216-oscares-animacao",
+   "id": "n-20261217-incendios-emissoes",
+   "tema": "ambiente",
+   "edicao": "manhã",
+   "title": "Emissões dos incêndios no mundo são as mais baixas em 24 anos",
+   "summary": "O serviço europeu Copernicus estima cerca de 1320 megatoneladas de carbono em 2026, apesar de fogos intensos na Europa e nas Américas.",
+   "body": "A descida deve-se sobretudo a África, onde as emissões caíram. Portugal ficou abaixo da média, enquanto Espanha, França, Canadá e Chile tiveram incêndios graves; no Chile morreram 21 pessoas. O início do El Niño agravou a seca no sudeste asiático, e o fumo da Indonésia chegou a Singapura e à Malásia.",
+   "context": "O Copernicus estima as emissões a partir de satélites que medem o calor libertado pelos fogos, com registos desde 2003. O El Niño é um aquecimento anormal do Pacífico que muda a chuva em várias regiões e costuma secar o sudeste asiático.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/16/emissoes-globais-dos-incendios-deste-ano-sao-as-mais-baixas-em-24-anos-revela-o-copernicus/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261217-palavra-priberam",
    "tema": "cultura",
    "edicao": "manhã",
-   "title": "Curta portuguesa de animação está entre as finalistas aos Óscares",
-   "summary": "Porque Hoje é Sábado, de Alice Eça Guimarães, passou à lista curta da Academia na categoria de curta-metragem de animação.",
-   "body": "A Academia de Hollywood publicou na terça-feira as listas de finalistas de 12 categorias. Os nomeados são anunciados a 21 de janeiro e a cerimónia da 99.ª edição realiza-se a 14 de março em Los Angeles.",
-   "context": "A lista curta é uma pré-seleção: só os filmes que lá estão podem chegar à nomeação, que reduz cada categoria a cinco. Portugal tem tradição forte na animação de autor, sobretudo em curtas-metragens.",
+   "title": "Palavra mais procurada no Priberam em 2026 é um nome de doença com 45 letras",
+   "summary": "Pneumoultramicroscopicossilicovulcanoconiótico, uma doença pulmonar provocada por cinza vulcânica, liderou as pesquisas do dicionário.",
+   "body": "O dicionário não explica o motivo do interesse, mas a palavra é célebre por ser das mais longas da língua. Na iniciativa O Ano em Palavras, o Priberam destacou ainda termos que marcaram 2026, como intempérie, atrelado e acampada.",
+   "context": "A palavra descreve uma pneumoconiose, o grupo de doenças em que o pulmão fica lesado pela inalação de poeiras, como a silicose dos mineiros. Foi criada nos anos 30, em inglês, precisamente para ser a palavra mais longa do dicionário, e só depois ganhou uso como termo médico.",
    "sources": [
     {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/15/animacao-porque-hoje-e-sabado-e-finalista-para-nomeacoes-aos-oscares/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261216-uefa-descanso",
-   "tema": "desporto",
-   "edicao": "manhã",
-   "title": "UEFA, clubes, ligas e sindicato propõem folga semanal obrigatória para os futebolistas",
-   "summary": "A resolução conjunta pede pelo menos dois dias completos entre jogos e três semanas seguidas de férias por época.",
-   "body": "O documento, assinado também pelos clubes europeus, pelas ligas e pelo sindicato mundial FIFPRO, prevê ainda um regresso gradual ao treino depois de paragens, protocolos individuais de regresso após lesão e proteção reforçada para menores de 18 anos. Hoje, na maioria dos países, o mínimo entre jogos é de 72 horas; as organizações vão agora detalhar as regras, sem data de entrada em vigor.",
-   "context": "O calendário tem cada vez mais competições e jogos, o que os jogadores associam a mais lesões e esgotamento. A resolução serve sobretudo para dar à Europa uma posição comum nas negociações sobre o calendário internacional com a FIFA.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/15/dois-dias-de-descanso-entre-jogos-uma-folga-por-semana-tres-semanas-seguidas-de-pausa-por-epoca-uefa-quer-proteger-os-jogadores/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261216-capacetes",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Disparo de artilharia israelita mata capacetes azuis nepaleses no sul da Síria",
-   "summary": "Israel diz que o obus atingiu por engano um posto da ONU perto do monte Hermon e pediu desculpa ao Nepal.",
-   "body": "António Guterres confirmou a morte de dois militares nepaleses da força da ONU que vigia a zona-tampão entre Israel e a Síria, e outros 12 ficaram feridos, segundo a BBC; o governo israelita fala em quatro mortos. O exército israelita lamentou o que diz ter sido um disparo não intencional durante operações na zona e o chefe do Estado-Maior ordenou uma investigação rápida. O Nepal considerou o ataque inaceitável e o governo sírio condenou-o; segundo a Al Jazeera, o primeiro-ministro Gadi Eisenkot reuniu-se com os chefes da segurança para avaliar a situação.",
-   "context": "A UNDOF foi criada em 1974 para vigiar o acordo de separação de forças nos Montes Golã e tem perto de mil militares, sobretudo do Nepal, Uruguai, Índia, Fiji e Cazaquistão. Israel entrou com tropas na zona-tampão depois da queda de Bashar al-Assad, há dois anos.",
-   "sources": [
-    {
-     "name": "BBC (Yahoo)",
-     "url": "https://ca.news.yahoo.com/two-un-peacekeepers-killed-israeli-164818196.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria"
-    }
-   ]
-  },
-  {
-   "id": "n-20261216-tdt",
-   "tema": "tecnologia",
-   "edicao": "tarde",
-   "title": "RTP, SIC e TVI propõem acabar com a televisão digital terrestre até 2031",
-   "summary": "As três estações querem substituir a TDT por uma oferta gratuita de televisão pela Internet, com migração assistida das casas que dela dependem.",
-   "body": "A proposta, entregue ao Governo, à Anacom e à ERC, prevê começar a migração em janeiro de 2028, reduzir a cobertura exigida à rede em 2029 e 2030 e não renovar a licença em 2031, segundo a Lusa no Observador. Idosos e zonas rurais teriam apoio casa a casa, com equipamento e instalação gratuitos, e as estações garantem que nenhuma casa fica sem televisão antes de ter alternativa. A libertação da faixa dos 600 MHz poderia ser vendida para comunicações móveis, com receitas que estimam comparáveis aos 567 milhões de euros do leilão do 5G.",
-   "context": "A TDT é o sinal gratuito captado por antena que substituiu a televisão analógica em 2012; com a expansão da fibra ótica e da televisão paga, as estações estimam que em 2030 só cerca de 100 mil casas (2%) dependam dela. A Flandres e a Suíça já desligaram a TDT e o Reino Unido discute fazê-lo em 2034.",
-   "sources": [
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/16/rtp-sic-e-tvi-propoem-ao-governo-acabar-com-a-tdt-ate-2031-e-substitui-la-por-televisao-gratuita-via-internet/"
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/16/palavra-mais-procurada-no-priberam-em-2026-foi-pneumoultramicroscopicossilicovulcanoconiotico/"
     }
    ]
   }
