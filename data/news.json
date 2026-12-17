@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "updated_at": "2026-12-17T06:11:44+00:00",
+ "updated_at": "2026-12-17T19:08:48+00:00",
  "items": [
   {
    "id": "n-20261217-trump-xi",
@@ -89,6 +89,36 @@
     {
      "name": "Observador / Lusa",
      "url": "https://observador.pt/2026/12/16/palavra-mais-procurada-no-priberam-em-2026-foi-pneumoultramicroscopicossilicovulcanoconiotico/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261217-bce",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "BCE sobe os juros pela terceira vez este ano e a taxa de depósito chega a 2,75%",
+   "summary": "É o nível mais alto em quase dois anos, e vários economistas esperam mais uma subida no início de 2027.",
+   "body": "As três taxas de referência subiram 0,25 pontos, segundo o DN. O Conselho do BCE justificou a decisão com o choque energético iniciado em março, que se revelou mais persistente do que o previsto e deve continuar a pressionar os preços, sobretudo nos próximos meses. Alguns analistas admitem nova subida já a 4 de fevereiro, data em que Christine Lagarde deixa a presidência do banco.",
+   "context": "Quando o BCE sobe as taxas, a Euribor tende a acompanhar, o que encarece a prestação dos créditos à habitação com taxa variável, a maioria em Portugal. Em contrapartida, os depósitos a prazo devem render um pouco mais, embora os bancos costumem passar essas subidas mais devagar.",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/economia/bce-sobe-taxas-de-juro-para-o-nvel-mais-alto-dos-ltimos-dois-anos"
+    }
+   ]
+  },
+  {
+   "id": "n-20261217-judite",
+   "tema": "sociedade",
+   "edicao": "tarde",
+   "title": "Morreu a jornalista Judite Sousa, aos 66 anos",
+   "summary": "Foi durante décadas uma das caras mais conhecidas dos telejornais da RTP e da TVI.",
+   "body": "O corpo foi encontrado em casa na manhã de quinta-feira, segundo o Observador, que não indica a causa da morte. Entrou na RTP em 1979, foi enviada especial à guerra dos Balcãs e ao genocídio do Ruanda, apresentou o Telejornal a partir de 1991 e chegou a diretora-adjunta de informação. Passou em 2011 para a TVI, onde apresentou o Jornal das 8, e em 2022 para a CNN Portugal.",
+   "context": "Nascida no Porto em 1960, foi distinguida em 2005 como comendadora da Ordem de Mérito. No início deste ano deixou o jornalismo para se dedicar à escrita, e o seu último romance saiu em novembro.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/17/morreu-judite-sousa-um-das-mais-reconhecidas-jornalistas-e-pivos-portuguesas-tinha-66-anos/"
     }
    ]
   }
