@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18T06:12:43+00:00",
+ "updated_at": "2026-12-18T19:09:09+00:00",
  "items": [
   {
    "id": "n-20261218-epstein-veto",
@@ -89,6 +89,36 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/2026/12/17/gruta-na-cantabria-revela-vida-quotidiana-numa-cabana-paleolitica-de-ha-17-mil-anos/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261218-carris",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Carris é constituída arguida no processo do acidente do Elevador da Glória",
+   "summary": "A empresa confirmou a decisão do Ministério Público mais de um ano depois do descarrilamento que matou 16 pessoas.",
+   "body": "O presidente da Carris, Rui Lopo, disse que ser arguida não significa uma conclusão sobre o grau de responsabilidade da empresa e garantiu que esta continuará a colaborar com as autoridades, segundo o Observador. Aos trabalhadores, admitiu que a Carris não fazia tudo bem, mas também não fazia tudo mal, e prometeu continuar a rever os procedimentos de segurança. Um advogado de algumas vítimas espera que a acusação seja deduzida por volta de março.",
+   "context": "O ascensor da Glória descarrilou a 3 de setembro de 2025, em Lisboa, no acidente mais mortífero de sempre nos elevadores históricos da cidade. As investigações técnicas apontaram indícios de riscos na estrutura; ser arguido dá direitos de defesa no processo, mas não equivale a ser acusado.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/18/carris-foi-formalmente-constituida-arguida-no-caso-do-acidente-do-elevador-da-gloria/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261218-diane",
+   "tema": "tempo",
+   "edicao": "tarde",
+   "title": "Depressão Diane põe toda a costa ocidental sob aviso vermelho a partir de sábado",
+   "summary": "O IPMA prevê ondas de 8 a 10 metros, que podem chegar aos 18, entre o meio-dia de sábado e a tarde de domingo.",
+   "body": "O pior deve ser na noite de sábado para domingo e sobretudo a norte do Cabo Carvoeiro, segundo o DN. Há ainda aviso amarelo para chuva forte, por vezes com trovoada, nos distritos do Porto, Braga, Viana do Castelo, Vila Real e Viseu, e para neve em Castelo Branco e na Guarda, com a cota a descer até cerca de 1100 metros. No litoral as rajadas podem chegar aos 80 km/h e nas terras altas aos 100 km/h.",
+   "context": "O aviso vermelho é o nível mais alto do IPMA e significa risco extremo; em situações de agitação marítima forte, as autoridades pedem que se evite a orla costeira, os paredões e as praias. É o fim de semana de arranque das operações de Natal e Ano Novo nas estradas.",
+   "sources": [
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/sociedade/fim-de-semana-marcado-pela-depresso-diane-com-forte-agitao-martima-chuva-neve-e-vento"
     }
    ]
   }
