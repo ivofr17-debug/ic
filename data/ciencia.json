@@ -1,31 +1,31 @@
 {
- "updated": "15 dez",
+ "updated": "18 dez",
  "items": [
   {
-   "id": "c-arrefecer-cerebro-avc-1",
-   "journal": "JAMA",
-   "date": "11 dez 2026",
-   "title": "Soro frio injetado na artéria durante a trombectomia melhorou a recuperação após AVC num ensaio chinês",
-   "pergunta": "Arrefecer o cérebro com soro gelado dado diretamente na artéria, durante a remoção do coágulo (trombectomia), ajuda os doentes com AVC isquémico grave a recuperar a autonomia?",
-   "desenho": "Ensaio aleatorizado (os doentes foram sorteados para cada grupo) em 26 centros na China, aberto (médicos e doentes sabiam o tratamento), mas com avaliação final feita por quem não sabia. Um grupo recebeu 350 mL de soro a 4 °C na artéria antes e depois da trombectomia; o outro, soro à temperatura ambiente.",
-   "participantes": "262 adultos dos 18 aos 85 anos (mediana de 70) com oclusão de uma grande artéria cerebral anterior (carótida interna ou segmento M1 da cerebral média), tratados até 24 horas após o início dos sintomas.",
-   "resultado": "Aos 90 dias, 54,7% do grupo do soro frio eram funcionalmente independentes (escala de Rankin 0–2, ou seja, fazem a vida sozinhos) contra 39,8% no controlo: diferença de 14,8 pontos percentuais (IC 95% 2,7–26,4). Hemorragia cerebral sintomática 7,0% contra 9,0% e mortalidade 13,3% contra 18,0%, sem excesso de efeitos adversos.",
-   "limitacao": "Ensaio aberto, só num país e com intervalo de confiança largo; os próprios autores pedem confirmação independente — e o ensaio seguinte, publicado no mesmo dia, não a deu.",
-   "importa": "A neuroproteção (proteger os neurónios enquanto se repõe o fluxo de sangue) é procurada há décadas sem sucesso, e este é um sinal positivo raro, mas ainda frágil.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858158"
+   "id": "c-oseltamivir-uci",
+   "journal": "The Lancet",
+   "date": "17 dez 2026",
+   "title": "Tamiflu não ajudou doentes com gripe em cuidados intensivos e pode até ter aumentado a mortalidade",
+   "pergunta": "O oseltamivir (Tamiflu), um antiviral que impede o vírus da gripe de sair das células infetadas, melhora a sobrevivência de doentes com gripe internados em cuidados intensivos?",
+   "desenho": "Ensaio aleatorizado aberto, dentro da plataforma internacional REMAP-CAP, que testa vários tratamentos ao mesmo tempo e usa estatística bayesiana (calcula a probabilidade de um tratamento ser melhor ou pior à medida que os dados chegam). Comparou 5 dias de oseltamivir, 10 dias ou nenhum antiviral; o recrutamento parou quando o fármaco atingiu o limiar pré-definido de inferioridade.",
+   "participantes": "442 doentes críticos com 12 ou mais anos e gripe confirmada, recrutados entre 2020 e março de 2026 em hospitais de mais de 20 países (162 com 5 dias, 156 com 10 dias e 124 sem antiviral).",
+   "resultado": "Mortalidade aos 90 dias: 13,7% sem antiviral, 19,8% com 5 dias e 19,4% com 10 dias. Odds ratio ajustado de 2,13 (intervalo credível 95% 1,03–4,52) e 2,17 (1,05–4,64), com probabilidade de dano de cerca de 98% para ambas as durações. Números do resumo da versão preliminar; a equipa indica que os valores finais foram atualizados.",
+   "limitacao": "Ensaio aberto e relativamente pequeno, e os resultados só se aplicam a doentes críticos em cuidados intensivos, não à gripe em casa nem a doentes internados fora da UCI.",
+   "importa": "O oseltamivir é dado por rotina a doentes graves com base em estudos em doentes menos graves, e este é o primeiro ensaio aleatorizado a pôr essa prática em causa em plena época de gripe.",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext"
   },
   {
-   "id": "c-arrefecer-cerebro-avc-2",
+   "id": "c-bcg-bexiga",
    "journal": "JAMA",
-   "date": "11 dez 2026",
-   "title": "Um segundo ensaio com a mesma ideia não encontrou benefício do soro frio no AVC",
-   "pergunta": "Juntar soro frio intra-arterial à trombectomia melhora o grau de incapacidade aos 90 dias em doentes com AVC por oclusão de uma grande artéria?",
-   "desenho": "Ensaio aleatorizado de superioridade em 12 centros de AVC de grande volume na China, com avaliação final cega. Um grupo recebeu 490 mL de soro a 4 °C em três fases durante a trombectomia; o outro, só a trombectomia.",
-   "participantes": "258 doentes dos 18 aos 80 anos (mediana de 65; 34% mulheres), com oclusão da carótida interna ou M1 e défice neurológico moderado a grave (NIHSS 6–25), tratados até 24 horas.",
-   "resultado": "Sem diferença na escala de Rankin aos 90 dias: mediana 2 com soro frio contra 3 sem (odds ratio ajustado 1,16; IC 95% 0,75–1,79; p=0,51). Houve menos hemorragias cerebrais de qualquer tipo (26,9% contra 45,3%), mas mais complicações do procedimento (8,5% contra 4,7%) e reperfusão bem-sucedida um pouco menos frequente (92,3% contra 98,4%). Morte aos 90 dias: 12,3% contra 13,3%.",
-   "limitacao": "Amostra pequena e doentes com enfartes pequenos à partida, pelo que pode não detetar benefício em AVC mais extensos; testou apenas um protocolo de arrefecimento.",
-   "importa": "Lado a lado com o ensaio anterior, mostra porque um único ensaio positivo não basta para mudar a prática: é preciso replicação e, idealmente, uma meta-análise com os dados individuais.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858159"
+   "date": "14 dez 2026",
+   "title": "Estirpe japonesa de BCG é tão eficaz como a habitual no cancro da bexiga, e a vacina prévia na pele não ajuda",
+   "pergunta": "No cancro da bexiga superficial de alto grau, a estirpe Tokyo da BCG (uma bactéria viva atenuada instilada na bexiga para estimular o sistema imunitário) é pelo menos tão boa como a estirpe TICE, usada nos EUA? E dar antes uma dose de BCG na pele («priming») melhora a resposta?",
+   "desenho": "Ensaio de fase 3 aleatorizado e aberto, em 70 centros dos EUA, de não inferioridade (testa se um tratamento não é pior do que outro além de uma margem definida). Três grupos: BCG Tokyo na bexiga com ou sem priming intradérmico, ou BCG TICE na bexiga.",
+   "participantes": "984 doentes elegíveis, nunca tratados com BCG, com cancro da bexiga não músculo-invasivo de alto grau e teste da tuberculina (PPD) negativo, recrutados entre 2017 e 2020.",
+   "resultado": "Com seguimento mediano de 4,6 anos, recorrência de alto grau ou morte em 32% com Tokyo, 33% com Tokyo + priming e 39% com TICE. Tokyo foi não inferior (HR 0,82; IC 95,8% 0,63–1,08) e o priming não trouxe benefício (HR 1,00; 0,76–1,33). Efeitos adversos graves (grau 3–4) mais frequentes com Tokyo: 10,8% contra 6,4%.",
+   "limitacao": "Ensaio aberto, feito só nos EUA, e a estirpe Tokyo teve mais efeitos adversos graves.",
+   "importa": "Há falta crónica de BCG no mundo, e ter uma segunda estirpe comprovadamente eficaz ajuda a garantir o tratamento a quem precisa.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858037"
   }
  ]
 }

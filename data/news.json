@@ -1,124 +1,94 @@
 {
- "date": "2026-12-17",
- "updated_at": "2026-12-17T19:08:48+00:00",
+ "date": "2026-12-18",
+ "updated_at": "2026-12-18T06:12:43+00:00",
  "items": [
   {
-   "id": "n-20261217-trump-xi",
+   "id": "n-20261218-epstein-veto",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Jantar entre Trump e Xi acaba em elogios mas sem acordos",
-   "summary": "Depois do G20, os dois líderes falaram de chips, Taiwan e da trégua comercial, que expira a 10 de janeiro, sem anunciar nada de concreto.",
-   "body": "O encontro privado durou duas horas e meia na residência de Trump em Doral, perto de Miami. Trump admitiu vender mais chips norte-americanos à China e disse confiar num prolongamento da trégua comercial, pedindo mais compras de produtos agrícolas como a soja; sobre Taiwan, garantiu que a posição dos EUA não mudou. Xi pediu respeito mútuo pelos interesses centrais de cada país, e o comunicado chinês não mencionou a inteligência artificial, um tema que Trump queria discutir.",
-   "context": "A trégua suspendeu parte das tarifas que EUA e China foram impondo um ao outro; se caducar sem acordo, os aumentos podem regressar. Os chips mais avançados, essenciais para a IA, são o principal instrumento de pressão de Washington sobre Pequim.",
+   "title": "Congresso derruba o veto de Trump à lei sobre os documentos do caso Epstein",
+   "summary": "É o primeiro veto anulado no segundo mandato de Trump, com 415 votos a favor na Câmara dos Representantes e 98 no Senado.",
+   "body": "A lei abre a porta a que vítimas, investigadores e congressistas peçam a um tribunal federal que obrigue o Departamento de Justiça a divulgar mais documentos, incluindo processos das vítimas. Trump vetou-a alegando que desviava recursos do combate ao crime e expunha a privacidade das vítimas, e garantiu que nunca foi alvo da investigação. Na Câmara, 204 republicanos juntaram-se aos democratas e, no Senado, só um senador votou contra.",
+   "context": "Nos EUA, o Congresso pode anular um veto presidencial com dois terços dos votos em cada câmara, algo raro quando o partido do Presidente tem maioria. Jeffrey Epstein, financeiro acusado de tráfico sexual de menores, morreu na prisão em 2019 e as suas ligações a figuras poderosas continuam a gerar pressão política.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/16/um-jantar-palmadas-nas-costas-e-nenhum-acordo-trump-admite-vender-mais-chips-a-xi-mas-taiwan-e-tregua-comercial-ficam-por-resolver/"
+     "url": "https://observador.pt/2026/12/17/camara-e-senado-anulam-veto-de-trump-a-lei-que-obriga-a-revelar-documentos-do-caso-epstein/"
     }
    ]
   },
   {
-   "id": "n-20261217-bruno-nunes",
+   "id": "n-20261218-jogo-online",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Bruno Nunes contesta no Tribunal Constitucional a expulsão do Chega",
-   "summary": "O deputado, agora não-inscrito, diz que não foi notificado nem ouvido no processo disciplinar que o afastou do partido.",
-   "body": "Segundo o Expresso, citado pelo Observador, o recurso dá entrada esta quarta-feira; o órgão de jurisdição do partido terá decidido em poucas horas a expulsão e a proibição de voltar a filiar-se durante sete anos, sem indicar um motivo concreto. Se ganhar, Bruno Nunes admite apresentar queixa-crime contra os membros desse órgão. André Ventura defende que os mandatos pertencem ao partido e que o deputado deveria renunciar ao lugar.",
-   "context": "O Tribunal Constitucional é também o tribunal dos partidos: julga recursos sobre as suas decisões internas, incluindo expulsões. A saída de Bruno Nunes deixou o Chega com apenas mais um deputado do que o PS, a margem que lhe dá a liderança da oposição.",
+   "title": "Governo anuncia limites à publicidade do jogo online e proíbe apostas a crédito",
+   "summary": "Anúncios só entre a meia-noite e as sete na televisão e rádio, e fim de caras famosas nas campanhas.",
+   "body": "O secretário de Estado do Turismo, Comércio e Serviços, Pedro Machado, anunciou no Parlamento que a publicidade ao jogo fica proibida nos transportes públicos e em publicações para jovens, e que os logótipos nas camisolas desportivas só poderão aparecer nas costas. A revisão da lei do jogo, prevista para janeiro, proíbe apostar com cartão de crédito ou descobertos, sobe a autoexclusão mínima de três para seis meses e bloqueia pagamentos a operadores ilegais. O debate foi pedido pelo Livre, e a oposição, incluindo o Chega, levantou dúvidas sobre conflitos de interesse.",
+   "context": "A autoexclusão permite a um jogador pedir para ser impedido de apostar durante um período, uma ferramenta usada contra a dependência do jogo. As novas regras têm de ser comunicadas à Comissão Europeia pelo menos três meses antes de serem aprovadas.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/16/bruno-nunes-contesta-expulsao-do-chega-no-tribunal-constitucional-e-nao-descarta-queixa-crime/"
+     "url": "https://observador.pt/2026/12/17/governo-apresenta-na-proxima-semana-restricoes-a-publicidade-do-jogo-online/"
     }
    ]
   },
   {
-   "id": "n-20261217-via-verde",
+   "id": "n-20261218-passes-navegante",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Deco denuncia à ASAE os novos aumentos da Via Verde",
-   "summary": "Algumas modalidades sobem mais de 23% a partir de 18 de janeiro, e a associação diz que os clientes não foram bem informados.",
-   "body": "Na Via Verde Mobilidade, a anuidade passa de 23,49 para 28,99 euros, e com extrato eletrónico há subidas acima de 30%; desde a atualização de abril, a subida acumulada chega a quase 59% em alguns casos. A Deco queixa-se de que o aviso seguiu com o extrato mensal sem indicar o aumento de cada contrato nem o direito de o rescindir, o que pode ser uma prática comercial desleal. Recomenda comparar o preço atual com o novo e, havendo desacordo, terminar o contrato.",
-   "context": "Quando uma empresa muda unilateralmente o preço de um serviço contínuo, a lei obriga a informar o cliente de forma clara e a dar-lhe a possibilidade de sair sem penalização. A ASAE é a autoridade que fiscaliza estas práticas e pode aplicar coimas.",
+   "title": "Passes Navegante não aumentam em 2027, mas os bilhetes avulsos sobem",
+   "summary": "Na área de Lisboa, o passe municipal continua a 30 euros e o metropolitano a 40, como desde 2019.",
+   "body": "A decisão foi tomada pelos 18 autarcas do Conselho Metropolitano de Lisboa. Os bilhetes ocasionais sobem em média 2,66%: o zapping de 0,85 passa a 0,87 euros e o bilhete de bordo das linhas próximas de 1,30 a 1,35. A área metropolitana justifica o congelamento com o peso dos passes, mais de 92% dos títulos vendidos, e com o custo de vida.",
+   "context": "Os passes Navegante foram criados em 2019 com um preço único que juntou dezenas de títulos de transporte e baixou muito o custo para quem se desloca entre concelhos. O Navegante +65 custa 20 euros e há passes família de 60 e 80 euros.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/16/deco-apresenta-denuncia-a-asae-apos-novo-anuncio-de-aumento-de-precos-pela-via-verde/"
+     "url": "https://observador.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/"
     }
    ]
   },
   {
-   "id": "n-20261217-anem",
+   "id": "n-20261218-enfermeiros-greve",
    "tema": "saúde",
    "edicao": "manhã",
-   "title": "Novo presidente da Associação Nacional de Estudantes de Medicina pede plano para reter médicos",
-   "summary": "António Costa, aluno do 6.º ano em Coimbra, defende metas que sobrevivam às mudanças de governo.",
-   "body": "O novo líder da ANEM, que assume o mandato de 2027, diz que não basta formar médicos: é preciso saber quantos querem ficar no país e em que condições. Defende que o planeamento comece nas escolas médicas e nos serviços que recebem estudantes, com objetivos de curto, médio e longo prazo, e que a formação médica entre no Pacto para a Saúde 2030.",
-   "context": "Um inquérito de outubro indicava que 36% dos estudantes de medicina ponderam emigrar e que metade pede menos horas e melhor salário para ficar no SNS. O Pacto para a Saúde propõe manter no SNS mais de 80% dos médicos cinco anos depois do internato.",
+   "title": "Enfermeiros marcam duas semanas de greves para o fim de janeiro e início de fevereiro",
+   "summary": "O Sindicato dos Enfermeiros Portugueses diz que o Ministério da Saúde não apresentou propostas e prepara paralisações alternadas por instituição.",
+   "body": "O SEP pede mais contratações, que o tempo de vínculo precário conte para a carreira, concursos de progressão e o pagamento de dívidas de 2018 a 2021. Reclama também acréscimo salarial para os cerca de 4000 a 5000 enfermeiros especialistas, que diz não serem pagos como tal; o calendário das greves ainda não está definido.",
+   "context": "Em Portugal há sindicatos diferentes de enfermeiros, e o SEP é um dos maiores. As greves na saúde obrigam a serviços mínimos, mas costumam adiar cirurgias programadas e consultas.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/16/novo-presidente-da-associacao-de-estudantes-de-medicina-defende-estrategia-para-reter-medicos/"
+     "url": "https://observador.pt/2026/12/17/enfermeiros-preparam-quinzena-de-greves-para-janeiro-e-fevereiro-ministerio-empurrou-nos-para-uma-luta-longa/"
     }
    ]
   },
   {
-   "id": "n-20261217-incendios-emissoes",
-   "tema": "ambiente",
+   "id": "n-20261218-premio-pessoa",
+   "tema": "ciência",
    "edicao": "manhã",
-   "title": "Emissões dos incêndios no mundo são as mais baixas em 24 anos",
-   "summary": "O serviço europeu Copernicus estima cerca de 1320 megatoneladas de carbono em 2026, apesar de fogos intensos na Europa e nas Américas.",
-   "body": "A descida deve-se sobretudo a África, onde as emissões caíram. Portugal ficou abaixo da média, enquanto Espanha, França, Canadá e Chile tiveram incêndios graves; no Chile morreram 21 pessoas. O início do El Niño agravou a seca no sudeste asiático, e o fumo da Indonésia chegou a Singapura e à Malásia.",
-   "context": "O Copernicus estima as emissões a partir de satélites que medem o calor libertado pelos fogos, com registos desde 2003. O El Niño é um aquecimento anormal do Pacífico que muda a chuva em várias regiões e costuma secar o sudeste asiático.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/16/emissoes-globais-dos-incendios-deste-ano-sao-as-mais-baixas-em-24-anos-revela-o-copernicus/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261217-palavra-priberam",
-   "tema": "cultura",
-   "edicao": "manhã",
-   "title": "Palavra mais procurada no Priberam em 2026 é um nome de doença com 46 letras",
-   "summary": "Pneumoultramicroscopicossilicovulcanoconiótico, uma doença pulmonar provocada por cinza vulcânica, liderou as pesquisas do dicionário.",
-   "body": "O dicionário não explica o motivo do interesse, mas a palavra é célebre por ser das mais longas da língua. Na iniciativa O Ano em Palavras, o Priberam destacou ainda termos que marcaram 2026, como intempérie, atrelado e acampada.",
-   "context": "A palavra descreve uma pneumoconiose, o grupo de doenças em que o pulmão fica lesado pela inalação de poeiras, como a silicose dos mineiros. Com 46 letras, é conhecida sobretudo como curiosidade e quase não se usa na prática clínica.",
+   "title": "Físico Vítor Cardoso, especialista em buracos negros, vence o Prémio Pessoa",
+   "summary": "O júri destacou os contributos para a física teórica e para a compreensão do Universo.",
+   "body": "Vítor Cardoso é apontado como pioneiro da espectroscopia de buracos negros e antecipou o que as ondas gravitacionais poderiam revelar antes de serem detetadas pela primeira vez, incluindo formas de testar os limites da relatividade geral de Einstein. O prémio, na 40.ª edição, vale 75 mil euros e é atribuído pelo Expresso e pela Caixa Geral de Depósitos.",
+   "context": "Quando um buraco negro é perturbado, por exemplo ao fundir-se com outro, vibra com frequências próprias, como um sino; medir essas frequências nas ondas gravitacionais é a espectroscopia de buracos negros. Se não baterem com as previsões, a teoria de Einstein teria de ser revista.",
    "sources": [
     {
      "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/16/palavra-mais-procurada-no-priberam-em-2026-foi-pneumoultramicroscopicossilicovulcanoconiotico/"
+     "url": "https://observador.pt/2026/12/17/fisico-vitor-cardoso-vence-premio-pessoa-2026/"
     }
    ]
   },
   {
-   "id": "n-20261217-bce",
-   "tema": "economia",
-   "edicao": "tarde",
-   "title": "BCE sobe os juros pela terceira vez este ano e a taxa de depósito chega a 2,75%",
-   "summary": "É o nível mais alto em quase dois anos, e vários economistas esperam mais uma subida no início de 2027.",
-   "body": "As três taxas de referência subiram 0,25 pontos, segundo o DN. O Conselho do BCE justificou a decisão com o choque energético iniciado em março, que se revelou mais persistente do que o previsto e deve continuar a pressionar os preços, sobretudo nos próximos meses. Alguns analistas admitem nova subida já a 4 de fevereiro, data em que Christine Lagarde deixa a presidência do banco.",
-   "context": "Quando o BCE sobe as taxas, a Euribor tende a acompanhar, o que encarece a prestação dos créditos à habitação com taxa variável, a maioria em Portugal. Em contrapartida, os depósitos a prazo devem render um pouco mais, embora os bancos costumem passar essas subidas mais devagar.",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/economia/bce-sobe-taxas-de-juro-para-o-nvel-mais-alto-dos-ltimos-dois-anos"
-    }
-   ]
-  },
-  {
-   "id": "n-20261217-judite",
-   "tema": "sociedade",
-   "edicao": "tarde",
-   "title": "Morreu a jornalista Judite Sousa, aos 66 anos",
-   "summary": "Foi durante décadas uma das caras mais conhecidas dos telejornais da RTP e da TVI.",
-   "body": "O corpo foi encontrado em casa na manhã de quinta-feira, segundo o Observador, que não indica a causa da morte. Entrou na RTP em 1979, foi enviada especial à guerra dos Balcãs e ao genocídio do Ruanda, apresentou o Telejornal a partir de 1991 e chegou a diretora-adjunta de informação. Passou em 2011 para a TVI, onde apresentou o Jornal das 8, e em 2022 para a CNN Portugal.",
-   "context": "Nascida no Porto em 1960, foi distinguida em 2005 como comendadora da Ordem de Mérito. No início deste ano deixou o jornalismo para se dedicar à escrita, e o seu último romance saiu em novembro.",
+   "id": "n-20261218-cabana-paleolitica",
+   "tema": "ciência",
+   "edicao": "manhã",
+   "title": "Cabana de há 17 mil anos numa gruta da Cantábria mostra como se organizava o dia a dia",
+   "summary": "A análise de mais de 4000 restos de animais revela que cada canto da cabana tinha tarefas diferentes.",
+   "body": "Na gruta de La Garma, os investigadores perceberam que os veados chegavam inteiros e eram desmanchados no local, enquanto os cavalos vinham já cortados, só com as partes mais nutritivas. Marcas de corte e ossos partidos de propósito mostram a extração de carne e de tutano. O estudo, publicado na PLOS ONE, foi feito sem retirar nada do sítio: cada peça voltou à posição original.",
+   "context": "O Magdaleniano é a última fase do Paleolítico Superior na Europa, a época das grandes pinturas rupestres. La Garma faz parte do conjunto da gruta de Altamira classificado pela UNESCO.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/morreu-judite-sousa-um-das-mais-reconhecidas-jornalistas-e-pivos-portuguesas-tinha-66-anos/"
+     "url": "https://observador.pt/2026/12/17/gruta-na-cantabria-revela-vida-quotidiana-numa-cabana-paleolitica-de-ha-17-mil-anos/"
     }
    ]
   }
