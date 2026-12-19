@@ -1,124 +1,102 @@
 {
- "date": "2026-12-18",
- "updated_at": "2026-12-18T19:09:09+00:00",
+ "date": "2026-12-19",
+ "updated_at": "2026-12-19T06:12:15+00:00",
  "items": [
   {
-   "id": "n-20261218-epstein-veto",
+   "id": "n-20261219-ormuz-minas",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Congresso derruba o veto de Trump à lei sobre os documentos do caso Epstein",
-   "summary": "É o primeiro veto anulado no segundo mandato de Trump, com 415 votos a favor na Câmara dos Representantes e 98 no Senado.",
-   "body": "A lei abre a porta a que vítimas, investigadores e congressistas peçam a um tribunal federal que obrigue o Departamento de Justiça a divulgar mais documentos, incluindo processos das vítimas. Trump vetou-a alegando que desviava recursos do combate ao crime e expunha a privacidade das vítimas, e garantiu que nunca foi alvo da investigação. Na Câmara, 204 republicanos juntaram-se aos democratas e, no Senado, só um senador votou contra.",
-   "context": "Nos EUA, o Congresso pode anular um veto presidencial com dois terços dos votos em cada câmara, algo raro quando o partido do Presidente tem maioria. A lei já tinha passado no Senado sem oposição a 2 de dezembro, e os democratas assumem a maioria na Câmara a 3 de janeiro.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/camara-e-senado-anulam-veto-de-trump-a-lei-que-obriga-a-revelar-documentos-do-caso-epstein/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-jogo-online",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Governo anuncia limites à publicidade do jogo online e proíbe apostas a crédito",
-   "summary": "Anúncios só entre a meia-noite e as sete na televisão e rádio, e fim de caras famosas nas campanhas.",
-   "body": "O secretário de Estado do Turismo, Comércio e Serviços, Pedro Machado, anunciou no Parlamento que a publicidade ao jogo fica proibida nos transportes públicos e em publicações para jovens, e que os logótipos nas camisolas desportivas só poderão aparecer nas costas. A revisão da lei do jogo, prevista para janeiro, proíbe apostar com cartão de crédito ou descobertos, sobe a autoexclusão mínima de três para seis meses e bloqueia pagamentos a operadores ilegais. O debate foi pedido pelo Livre, e a oposição, incluindo o Chega, levantou dúvidas sobre conflitos de interesse.",
-   "context": "A autoexclusão permite a um jogador pedir para ser impedido de apostar durante um período, uma ferramenta usada contra a dependência do jogo. As novas regras têm de ser comunicadas à Comissão Europeia pelo menos três meses antes de serem aprovadas.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/governo-apresenta-na-proxima-semana-restricoes-a-publicidade-do-jogo-online/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-passes-navegante",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "Passes Navegante não aumentam em 2027, mas os bilhetes avulsos sobem",
-   "summary": "Na área de Lisboa, o passe municipal continua a 30 euros e o metropolitano a 40, como desde 2019.",
-   "body": "A decisão foi tomada pelos 18 autarcas do Conselho Metropolitano de Lisboa. Os bilhetes ocasionais sobem em média 2,66%: o zapping de 0,85 passa a 0,87 euros e o bilhete de bordo das linhas próximas de 1,30 a 1,35. A área metropolitana justifica o congelamento com o peso dos passes, mais de 92% dos títulos vendidos, e com o custo de vida.",
-   "context": "Os passes Navegante foram criados em 2019 com um preço único que juntou dezenas de títulos de transporte e baixou muito o custo para quem se desloca entre concelhos. O Navegante +65 custa 20 euros e há passes família de 60 e 80 euros.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/passes-navegante-sem-aumentos-em-2027-na-area-metropolitana-de-lisboa/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-enfermeiros-greve",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "Enfermeiros marcam duas semanas de greves para o fim de janeiro e início de fevereiro",
-   "summary": "O Sindicato dos Enfermeiros Portugueses diz que o Ministério da Saúde não apresentou propostas e prepara paralisações alternadas por instituição.",
-   "body": "O SEP pede mais contratações, que o tempo de vínculo precário conte para a carreira, concursos de progressão e o pagamento de dívidas de 2018 a 2021. Reclama também acréscimo salarial para os cerca de 4000 a 5000 enfermeiros especialistas, que diz não serem pagos como tal; o calendário das greves ainda não está definido.",
-   "context": "Em Portugal há sindicatos diferentes de enfermeiros, e o SEP é um dos maiores. As greves na saúde obrigam a serviços mínimos, mas costumam adiar cirurgias programadas e consultas.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/enfermeiros-preparam-quinzena-de-greves-para-janeiro-e-fevereiro-ministerio-empurrou-nos-para-uma-luta-longa/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-premio-pessoa",
-   "tema": "ciência",
-   "edicao": "manhã",
-   "title": "Físico Vítor Cardoso, especialista em buracos negros, vence o Prémio Pessoa",
-   "summary": "O júri destacou os contributos para a física teórica e para a compreensão do Universo.",
-   "body": "Vítor Cardoso é apontado como pioneiro da espectroscopia de buracos negros e antecipou o que as ondas gravitacionais poderiam revelar antes de serem detetadas pela primeira vez, incluindo formas de testar os limites da relatividade geral de Einstein. O prémio, na 40.ª edição, vale 75 mil euros e é atribuído pelo Expresso e pela Caixa Geral de Depósitos.",
-   "context": "Quando um buraco negro é perturbado, por exemplo ao fundir-se com outro, vibra com frequências próprias, como um sino; medir essas frequências nas ondas gravitacionais é a espectroscopia de buracos negros. Se não baterem com as previsões, a teoria de Einstein teria de ser revista.",
+   "title": "Irão diz que quatro petroleiros chocaram com minas no estreito de Ormuz",
+   "summary": "A Guarda Revolucionária afirma que os navios usavam rotas não autorizadas; dois tiveram explosões e grandes incêndios.",
+   "body": "Os incidentes aconteceram na quinta-feira a norte do porto de Khasab, em Omã, segundo a agência iraniana Irna citada pela Lusa. Teerão avisou ainda que vai vigiar de perto as transferências de crude entre navios no mar. Dias antes, um navio dos Emirados tinha sido atacado perto de Omã, com três tripulantes indianos feridos e dois desaparecidos.",
+   "context": "A guerra começou no fim de fevereiro com ataques dos EUA e de Israel ao Irão e, mais de nove meses depois, as negociações estão paradas; os EUA bloqueiam os portos iranianos e escoltam petroleiros. Por Ormuz passa uma grande parte do petróleo exportado do Golfo, por isso cada incidente pesa no preço dos combustíveis.",
    "sources": [
     {
      "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/17/fisico-vitor-cardoso-vence-premio-pessoa-2026/"
+     "url": "https://observador.pt/2026/12/18/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz/"
     }
    ]
   },
   {
-   "id": "n-20261218-cabana-paleolitica",
+   "id": "n-20261219-plano-integracao",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Governo apresenta plano de integração de imigrantes com incentivos a quem queira regressar",
+   "summary": "O plano será pago com fundos europeus e com as taxas cobradas pela AIMA, e inclui um apoio financeiro ao retorno voluntário.",
+   "body": "O ministro da Presidência, António Leitão Amaro, apresentou o plano no Dia Internacional dos Migrantes, com medidas que vão da informação nos países de origem à digitalização dos processos, incluindo o título de residência online. O incentivo ao regresso será maior quanto mais cedo a pessoa decidir sair e pode depender das contribuições que fez para a Segurança Social, mas o Governo não indicou valores. Leitão Amaro garantiu que o plano não põe imigrantes à frente dos portugueses.",
+   "context": "Programas de retorno voluntário existem em vários países europeus e costumam pagar a viagem e um apoio para recomeçar no país de origem. No mesmo dia, uma investigadora do Instituto de Higiene e Medicina Tropical alertou que a demora na regularização, que pode chegar a dois anos, empurra imigrantes para as urgências por não terem número de utente.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/18/governo-lanca-plano-de-integracao-financiado-pelos-proprios-imigrantes-e-fundos-europeus/"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/18/governo-da-incentivos-financeiros-a-imigrantes-que-queiram-voltar-a-pais-de-origem/"
+    },
+    {
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/18/atrasos-na-regularizacao-levam-imigrantes-as-urgencias-pressionando-hospitais/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-galp-mocambique",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Tribunal de Maputo condena a Galp a pagar 150 milhões de euros em impostos",
+   "summary": "Em causa está a venda da participação no gás do Rovuma à ADNOC; a Galp vai recorrer.",
+   "body": "O tribunal fiscal moçambicano rejeitou por unanimidade o recurso da empresa e exige cerca de 176 milhões de dólares de imposto sobre mais-valias, com prazo até 25 de dezembro para pagar ou recorrer. A Galp vendeu em 2024 os 10% que detinha na Área 4 do Rovuma por 550 milhões de dólares iniciais e defende que não teve ganho, porque o que pagou pela participação foi superior ao que recebeu. Há também uma arbitragem internacional a correr em paralelo.",
+   "context": "A mais-valia é o lucro obtido ao vender um ativo por mais do que custou, e é sobre esse ganho que incide o imposto; a disputa é sobre como se calcula esse custo. A bacia do Rovuma, no norte de Moçambique, tem algumas das maiores reservas de gás natural de África.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/19/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-diane",
+   "tema": "tempo",
+   "edicao": "manhã",
+   "title": "Agitação marítima da depressão Diane põe a costa sob aviso vermelho a partir do meio-dia",
+   "summary": "Dez distritos do litoral podem ter ondas de 8 a 10 metros, com máximos de 18, até às 7h de domingo.",
+   "body": "A Diane está centrada sobre a Irlanda e não atinge diretamente o continente, mas a frente associada traz vento com rajadas até 80 km/h no litoral, chuva e trovoada no Norte e neve acima dos 1600 metros, descendo até 1100. A Autoridade Marítima fechou as barras de Caminha, Douro, Esposende, Póvoa de Varzim, Vila do Conde, Vila Praia de Âncora e Ericeira. Na Madeira há aviso laranja na costa norte e no Porto Santo durante a madrugada.",
+   "context": "O aviso vermelho é o mais alto do IPMA e indica risco extremo; para a ondulação, conta também o período da onda, e ondas longas, de 18 a 19 segundos, chegam a terra com muito mais energia. Nestes dias, a recomendação habitual é evitar molhes, paredões e zonas de rebentação.",
+   "sources": [
+    {
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/18/ipma-emite-para-o-fim-de-semana-avisos-devido-a-ondulacao-chuva-vento-e-neve/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-ia-computadores",
+   "tema": "tecnologia",
+   "edicao": "manhã",
+   "title": "Corrida à inteligência artificial está a encarecer os computadores",
+   "summary": "Na zona euro, computadores, portáteis e tablets custavam em outubro mais 13,4% do que há um ano; em Portugal a subida foi de 2,7%.",
+   "body": "Segundo dados do Eurostat citados pelo ECO, a procura de memória RAM e de discos SSD pelos centros de dados de IA está a pressionar os preços dos equipamentos para consumidores. O setor está dividido sobre 2027, entre novas subidas e estabilização.",
+   "context": "A memória RAM guarda os dados com que o processador está a trabalhar e o SSD armazena ficheiros; os mesmos fabricantes abastecem os servidores de IA e os computadores pessoais. Quando os centros de dados compram em massa, sobra menos oferta para o resto do mercado.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-cranio-trofeu",
    "tema": "ciência",
    "edicao": "manhã",
-   "title": "Cabana de há 17 mil anos numa gruta da Cantábria mostra como se organizava o dia a dia",
-   "summary": "A análise de mais de 4000 restos de animais revela que cada canto da cabana tinha tarefas diferentes.",
-   "body": "Na gruta de La Garma, os investigadores perceberam que os veados chegavam inteiros e eram desmanchados no local, enquanto os cavalos vinham já cortados, só com as partes mais nutritivas. Marcas de corte e ossos partidos de propósito mostram a extração de carne e de tutano. O estudo, publicado na PLOS ONE, foi feito sem retirar nada do sítio: cada peça voltou à posição original.",
-   "context": "O Magdaleniano é a última fase do Paleolítico Superior na Europa, a época das grandes pinturas rupestres. La Garma faz parte do conjunto da gruta de Altamira classificado pela UNESCO.",
+   "title": "Crânio de há 7000 anos na Alemanha sugere cabeça guardada como troféu",
+   "summary": "O homem morreu à pancada e o couro cabeludo foi retirado com ferramentas de pedra.",
+   "body": "O crânio, de Drigge, no nordeste da Alemanha, tem várias fraturas de golpes por volta da morte, sem sinais de cicatrização, e muitos cortes paralelos da testa à nuca. A equipa do instituto catalão IPHES-CERCA, que publicou no Journal of Archaeological Science: Reports, admite que a cabeça tenha sido exibida como troféu, embora continue em debate se seria um ritual funerário.",
+   "context": "O Mesolítico é o período dos últimos caçadores-recoletores na Europa, antes da agricultura. Na antropologia forense, a ausência de osso novo à volta de uma fratura indica que a lesão aconteceu perto da morte.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/17/gruta-na-cantabria-revela-vida-quotidiana-numa-cabana-paleolitica-de-ha-17-mil-anos/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-carris",
-   "tema": "nacional",
-   "edicao": "tarde",
-   "title": "Carris é constituída arguida no processo do acidente do Elevador da Glória",
-   "summary": "A empresa confirmou a decisão do Ministério Público mais de um ano depois do descarrilamento que matou 16 pessoas.",
-   "body": "O presidente da Carris, Rui Lopo, disse que ser arguida não significa uma conclusão sobre o grau de responsabilidade da empresa e garantiu que esta continuará a colaborar com as autoridades, segundo o Observador. Aos trabalhadores, admitiu que a Carris não fazia tudo bem, mas também não fazia tudo mal, e prometeu continuar a rever os procedimentos de segurança. Um advogado de algumas vítimas espera que a acusação seja deduzida por volta de março.",
-   "context": "O ascensor da Glória descarrilou a 3 de setembro de 2025, em Lisboa, e as investigações técnicas apontaram indícios de riscos na estrutura. Ser arguido dá direitos de defesa no processo, mas não equivale a ser acusado.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/18/carris-foi-formalmente-constituida-arguida-no-caso-do-acidente-do-elevador-da-gloria/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261218-diane",
-   "tema": "tempo",
-   "edicao": "tarde",
-   "title": "Depressão Diane põe toda a costa ocidental sob aviso vermelho a partir de sábado",
-   "summary": "O IPMA prevê ondas de 8 a 10 metros, que podem chegar aos 18, entre o meio-dia de sábado e a tarde de domingo.",
-   "body": "O pior deve ser na noite de sábado para domingo e sobretudo a norte do Cabo Carvoeiro, segundo o DN. Há ainda aviso amarelo para chuva forte, por vezes com trovoada, nos distritos do Porto, Braga, Viana do Castelo, Vila Real e Viseu, e para neve em Castelo Branco e na Guarda, com a cota a descer até cerca de 1100 metros. No litoral as rajadas podem chegar aos 80 km/h e nas terras altas aos 100 km/h.",
-   "context": "O aviso vermelho é o nível mais alto do IPMA e significa risco extremo; em situações de agitação marítima forte, as autoridades pedem que se evite a orla costeira, os paredões e as praias. É o fim de semana de arranque das operações de Natal e Ano Novo nas estradas.",
-   "sources": [
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/sociedade/fim-de-semana-marcado-pela-depresso-diane-com-forte-agitao-martima-chuva-neve-e-vento"
+     "url": "https://observador.pt/2026/12/18/cranio-com-7-000-anos-evidencia-violencia-com-objetivo-de-exibir-cabeca-como-trofeu/"
     }
    ]
   }
