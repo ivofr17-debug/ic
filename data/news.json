@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "updated_at": "2026-12-19T06:12:15+00:00",
+ "updated_at": "2026-12-19T19:10:07+00:00",
  "items": [
   {
    "id": "n-20261219-ormuz-minas",
@@ -97,6 +97,36 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/2026/12/18/cranio-com-7-000-anos-evidencia-violencia-com-objetivo-de-exibir-cabeca-como-trofeu/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-diane",
+   "tema": "tempo",
+   "edicao": "tarde",
+   "title": "Aviso vermelho por causa da depressão Diane prolongado até às 15h de domingo",
+   "summary": "O IPMA estendeu em oito horas o alerta máximo para os dez distritos do litoral, onde as ondas podem chegar aos 18 metros.",
+   "body": "A previsão anterior apontava o fim do aviso vermelho para as 7h de domingo, segundo a Lusa no Observador. O IPMA alerta para correntes de retorno muito fortes, perigo extremo de arrastamento para o mar, galgamentos em zonas urbanas e danos em estruturas junto à costa; depois do vermelho, há avisos laranja e amarelo que podem durar até ao meio-dia de segunda-feira. Mantém-se o aviso amarelo para neve na Guarda e em Castelo Branco até domingo ao meio-dia e para vento forte em vários distritos.",
+   "context": "Os distritos em aviso vermelho são Viana do Castelo, Braga, Porto, Aveiro, Coimbra, Leiria, Lisboa, Setúbal, Beja e Faro. Também a costa norte da Madeira e o Porto Santo estão sob aviso laranja no domingo, com ondas que podem chegar aos 10 metros.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/19/aviso-vermelho-de-agitacao-maritima-no-continente-prolongado-ate-as-15-horas-de-domingo/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261219-franca",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "França mobiliza 70 mil polícias e proíbe marchas para travar protestos contra o custo de vida",
+   "summary": "O governo quer evitar que se repitam os saques e confrontos das manifestações de 17 de outubro, no último fim de semana de compras antes do Natal.",
+   "body": "Um tribunal proibiu a marcha prevista para o centro de Paris e propôs, em alternativa, uma concentração parada no leste da cidade, e o sindicato CGT desconvocou o seu desfile, segundo a Al Jazeera. Em Bordéus e Marselha ficaram proibidos protestos e ajuntamentos junto a centros comerciais e nas zonas centrais. Macron já admitiu falhas na preparação das autoridades antes dos protestos de outubro.",
+   "context": "A contestação começou em setembro com estudantes a protestar contra a falta de professores e as reformas no ensino, e alargou-se depois a sindicatos e ativistas, com o custo de vida como bandeira. A 17 de outubro, várias manifestações terminaram com lojas saqueadas e confrontos violentos com a polícia.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
     }
    ]
   }
