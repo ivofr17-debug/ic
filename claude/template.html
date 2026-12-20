@@ -86,6 +86,19 @@
   .opp .top{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:600;color:var(--muted)}
   .opp .tt{display:block;margin-top:4px;font-family:var(--serif);font-size:18px;font-weight:600}
   .opp .dd{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:var(--body)}
+  .cult{margin-top:14px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+  .cult figure{margin:0}
+  .cult img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#1E2228}
+  .cult figcaption{padding:6px 16px 0;font-size:11.5px;line-height:1.35;color:var(--muted)}
+  .cult figcaption a{color:inherit}
+  .cult .in{padding:10px 16px 14px}
+  .cult .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .cult .ends{font-size:12px;font-weight:600;color:var(--warn)}
+  .cult h2{margin:8px 0 0;font-family:var(--serif);font-size:21px;line-height:1.2}
+  .cult .wh{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--body)}
+  .cult .wh b{color:var(--ink);font-weight:600}
+  .cult .why{border-top:0;padding-top:0;margin-top:10px}
+  .alt-link{margin-top:4px;align-self:center;background:none;border:0;color:var(--night-muted);font-size:14px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;gap:6px}
   .section-label{margin:18px 0 0;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
   nav.tabs{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:560px;
@@ -158,7 +171,7 @@
   ];
 
   // ---------- estado ----------
-  let NEWS = null, WEEK = null, SCI = null;   // ficheiros de dados
+  let NEWS = null, WEEK = null, SCI = null, CULT = null;   // ficheiros de dados
   let ED = null;                 // vista composta para hoje
   let sample = null, tts = null, db = null;   // capacidades do Claude, quando disponíveis
 
@@ -183,7 +196,8 @@
       poem: poems[pIdx] || { title: "", author: "", source: "", text: "O poema de hoje ainda não chegou." },
       news: items, obra, aprende, aprendeNext,
       ciencia: (SCI && SCI.items) || [], cienciaUpdated: SCI && SCI.updated,
-      radar: (WEEK && WEEK.radar) || { updated: "—", urgent: [], items: [] }
+      radar: (WEEK && WEEK.radar) || { updated: "—", urgent: [], items: [] },
+      cultura: (CULT && Array.isArray(CULT.items)) ? CULT : { updated: "—", items: [] }
     };
   }
   let progress = { obraAberta: {}, aprendeFeito: {} };
@@ -256,9 +270,10 @@
     else if (r === "obra") html = viewObra();
     else if (r === "aprende") html = viewAprende();
     else if (r === "ciencia") html = viewCiencia();
-    else if (r === "radar") html = viewRadar();
+    else if (r === "radar") html = viewCultura();
+    else if (r === "oportunidades") html = viewRadar();
     else html = viewPoem();
-    const tab = r.startsWith("n-") ? "noticias" : r;
+    const tab = r.startsWith("n-") ? "noticias" : (r === "oportunidades" ? "radar" : r);
     app.innerHTML = html + (r === "poema" ? "" : tabsHtml(tab));
     bind();
   }
@@ -284,6 +299,7 @@
         </div>
       </div>
       <button class="enter" data-go="noticias"><span><b>Entrar</b><small>${ED.news.length} notícias${ED.tardeCount ? ` · ${ED.tardeCount} novas ao fim do dia` : ""}</small></span>${ico.arrow}</button>
+      <button class="alt-link" data-go="oportunidades">Radar de oportunidades ${ico.arrow.replace('width="22" height="22"', 'width="16" height="16"')}</button>
     </section>`;
   }
 
@@ -384,13 +400,37 @@
     </main>`;
   }
 
+  function viewCultura() {
+    const C = ED.cultura;
+    const card = i => { const u = safeUrl(i.url), src = i.image_data && /^data:image\//.test(i.image_data) ? i.image_data : null, cu = safeUrl(i.image_url);
+      return `<article class="cult">
+        ${src ? `<figure><img src="${esc(src)}" alt="${esc(i.title)}" loading="lazy" referrerpolicy="no-referrer">
+          ${i.image_credit ? `<figcaption>${cu ? `<a href="${esc(cu)}" target="_blank" rel="noopener">${esc(i.image_credit)}</a>` : esc(i.image_credit)}</figcaption>` : ""}</figure>` : ""}
+        <div class="in">
+          <div class="top"><span class="kind">${esc(i.kind)}</span>${i.ends_soon ? `<span class="ends">${esc(i.ends_soon)}</span>` : ""}</div>
+          <h2>${esc(i.title)}</h2>
+          <p class="wh"><b>${esc(i.where)}</b><br>${esc(i.when)}${i.price ? ` · ${esc(i.price)}` : ""}</p>
+          <p class="why">${esc(i.why)}</p>
+          <div class="row">
+            ${u ? `<a class="textlink" href="${esc(u)}" target="_blank" rel="noopener">Página oficial ${ico.out}</a>` : ""}
+            ${sample ? `<button class="textlink" data-ask="cultura:${esc(i.id)}">${ico.chat} Perguntar</button>` : ""}
+          </div></div></article>`; };
+    return `<main class="screen">${head("Semana de " + (C.week_of ? new Date(C.week_of + "T12:00:00").toLocaleDateString("pt-PT", { day: "numeric", month: "short" }) : C.updated))}
+      <h1>Radar</h1><p class="sub">Sugestões culturais da semana em Lisboa</p>
+      ${C.intro ? `<p class="lead">${esc(C.intro)}</p>` : ""}
+      ${C.items.length ? C.items.map(card).join("") : `<p class="lead">As sugestões desta semana ainda não chegaram.</p>`}
+      ${C.items.length ? askBtn("cultura", "O que me recomendas desta lista?") : ""}
+      <button class="textlink" data-go="oportunidades" style="margin-top:14px">Radar de oportunidades ${ico.out}</button>
+    </main>`;
+  }
+
   function viewRadar() {
     const R = ED.radar;
     const card = i => { const u = safeUrl(i.url); return `<a class="opp" ${u ? `href="${esc(u)}" target="_blank" rel="noopener"` : ""}>
       <span class="top"><span>${esc(i.kind)}</span><span>${esc(i.status)}</span></span>
       <span class="tt">${esc(i.title)}</span><span class="dd">${esc(i.detail)}</span></a>`; };
     return `<main class="screen">${head("Atualizado " + R.updated)}
-      <h1>Radar</h1><p class="sub">Bolsas, estágios e oportunidades</p>
+      <h1>Oportunidades</h1><p class="sub">Bolsas, estágios e congressos</p>
       ${R.urgent.length ? `<p class="section-label" style="color:var(--warn)">Prazo a chegar</p>${R.urgent.map(card).join("")}` : ""}
       <p class="section-label">No radar</p>${R.items.map(card).join("")}
       ${sample ? `<button class="ask" data-ask="radar">${ico.chat} Ajuda-me a preparar uma candidatura</button>` : ""}
@@ -434,6 +474,8 @@
     if (key === "obra") { const o = ED.obra; return { kind: "Obra", title: o.title, text: `${o.kind}: ${o.title}, ${o.author} (${o.year}). ${o.teaser}\n${o.context.join("\n")}`, sugs: [o.kind === "Livro" ? "Vale a pena ler? Porquê?" : "O que devo reparar nisto?", "Que obras parecidas me sugeres?", "Fala-me do autor e da época"] }; }
     if (key === "aprende") { const a = ED.aprende; return { kind: "Aprende", title: a.title, text: `${a.title}\n${a.body}\n${a.example}\n${a.note}`, sugs: ["Explica com outro exemplo", "Como se calcula a parcela a abater?", "Testa-me com uma pergunta"] }; }
     if (key.startsWith("ciencia:")) { const c = ED.ciencia.find(x => x.id === key.slice(8)); return { kind: "Ciência", title: c.title, text: `${c.journal}, ${c.date}: ${c.title}\nPergunta: ${c.pergunta}\nDesenho: ${c.desenho}\nParticipantes: ${c.participantes}\nResultado: ${c.resultado}\nLimitação: ${c.limitacao}`, sugs: ["Explica ao nível do 2.º ano", "O que é um ensaio de não-inferioridade?", "Como leio estes resultados?"] }; }
+    if (key === "cultura") return { kind: "Radar cultural", title: "Sugestões da semana", text: ED.cultura.items.map(i => `${i.title} (${i.kind}), ${i.where}: ${i.when}. ${i.why}`).join("\n"), sugs: ["Se só puder ir a uma, qual?", "Como combino duas no mesmo dia?", "Sugere-me coisas parecidas"] };
+    if (key.startsWith("cultura:")) { const i = ED.cultura.items.find(x => x.id === key.slice(8)); return { kind: "Radar cultural", title: i.title, text: `${i.title} (${i.kind}), ${i.where}: ${i.when}. ${i.why}`, sugs: ["Fala-me mais disto", "O que devo saber antes de ir?", "Que outras coisas do mesmo autor?"] }; }
     if (key === "radar") return { kind: "Radar", title: "Oportunidades", text: ED.radar.items.map(i => `${i.title} (${i.kind}) — ${i.status}. ${i.detail}`).join("\n"), sugs: ["Por qual devo começar?", "O que costuma pedir uma candidatura?", "Como escrevo uma carta de motivação?"] };
     return { kind: "", title: "", text: "", sugs: [] };
   }
@@ -517,7 +559,7 @@
   // Os dados vêm embutidos na página: as tarefas diárias voltam a publicá-la com a edição nova.
   const DATA = /*__DATA__*/null;
   if (DATA && (DATA.news || DATA.weekly)) {
-    NEWS = DATA.news; WEEK = DATA.weekly; SCI = DATA.ciencia;
+    NEWS = DATA.news; WEEK = DATA.weekly; SCI = DATA.ciencia; CULT = DATA.cultura || null;
     render(); initCaps();
   } else app.innerHTML = '<p style="padding:40px;color:#5B5E66">Não foi possível carregar a edição de hoje.</p>';
 })();

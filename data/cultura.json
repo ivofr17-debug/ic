@@ -1,0 +1,96 @@
+{
+  "week_of": "2026-12-21",
+  "updated": "domingo, 20 dez",
+  "intro": "Semana de Natal: os teatros estão quase todos parados, por isso a seleção puxa para o cinema e as exposições.",
+  "items": [
+    {
+      "id": "k-pomar-equus",
+      "kind": "Exposição",
+      "title": "Júlio Pomar, Equus",
+      "where": "Panteão Nacional (Igreja de Santa Engrácia)",
+      "when": "Até domingo, 27 dez · 10h–17h",
+      "price": "10 €",
+      "why": "No centenário de Pomar, a Culturgest junta os cavalos dele, do D. Quixote de 1959 ao tríptico Tropel de 1989, passando pelas Tauromaquias dos anos 60. Confirma se abre a 24 e 25.",
+      "ends_soon": "Acaba domingo",
+      "url": "https://www.visitportugal.com/pt-pt/node/523789",
+      "image": "images/cultura/pomar.jpg",
+      "image_credit": "Júlio Pomar, Tropel (1989) · Coleção Caixa Geral de Depósitos / Culturgest",
+      "image_url": "https://www.culturgest.pt/pt/colecao/detail/tropel-i-tropel-ii-e-tropel-iii/"
+    },
+    {
+      "id": "k-shimizu-borzage",
+      "kind": "Cinema · ciclos",
+      "title": "Shimizu e Borzage na Cinemateca",
+      "where": "Cinemateca Portuguesa, Rua Barata Salgueiro 39",
+      "when": "Ter 22 dez, 19h: Kanzashi (Shimizu, 1941) · Qua 23 dez, 19h: Lucky Star (Borzage, 1929)",
+      "price": "3,20 € (estudantes 2,15 €)",
+      "why": "Dois ciclos de autor em paralelo: Shimizu em cópias de 35 mm vindas do arquivo japonês, quase nunca vistas fora do Japão, e um dos grandes mudos de Borzage.",
+      "ends_soon": "",
+      "url": "https://www.cinemateca.pt/Programacao.aspx?ciclo=2137",
+      "image": "images/cultura/shimizu.jpg",
+      "image_credit": "Imagem do ciclo Hiroshi Shimizu · Agenda Cultural de Lisboa",
+      "image_url": "https://www.agendalx.pt/events/event/hiroshi-shimizu-a-luz-do-movimento/"
+    },
+    {
+      "id": "k-paulo-branco",
+      "kind": "Cinema · conversa",
+      "title": "Paulo Branco e Peixe Lua",
+      "where": "Cinemateca Portuguesa, Sala Luís de Pina",
+      "when": "Ter 22 dez · 19h conversa · 21h Peixe Lua",
+      "price": "3,20 €",
+      "why": "Conversa com o produtor de Oliveira, Ruiz e Wenders, seguida de Peixe Lua, de José Álvaro Morais, um filme português raro. Faz parte do maior ciclo que a Cinemateca já dedicou a um produtor.",
+      "ends_soon": "",
+      "url": "https://www.cinemateca.pt/Programacao.aspx?ciclo=2145",
+      "image": "images/cultura/branco.jpg",
+      "image_credit": "Paulo Branco · fotografia de Rui André Soares / Comunidade Cultura e Arte",
+      "image_url": "https://comunidadeculturaearte.com/cinemateca-portuguesa-comeca-em-setembro-um-dos-maiores-ciclos-jamais-realizados-dedicado-ao-produtor-portugues-paulo-branco/"
+    },
+    {
+      "id": "k-nimas",
+      "kind": "Cinema",
+      "title": "A Savana e a Montanha, com o realizador",
+      "where": "Cinema Medeia Nimas, Av. 5 de Outubro 42B",
+      "when": "Seg 21 dez, 19h · Gradiva em sala toda a semana",
+      "price": "",
+      "why": "Sessão especial do filme de Paulo Carneiro sobre a luta contra a mina de lítio em Covas do Barroso, com conversa a seguir. Na mesma sala está Gradiva, de Marine Atlan, que venceu a Semana da Crítica de Cannes deste ano.",
+      "ends_soon": "",
+      "url": "https://medeiafilmes.com/cinemas/cinema-medeia-nimas",
+      "image": "images/cultura/savana.jpg",
+      "image_credit": "A Savana e a Montanha, de Paulo Carneiro · Medeia Filmes",
+      "image_url": "https://medeiafilmes.com/filmes/a-savana-e-a-montanha-2024"
+    },
+    {
+      "id": "k-paraiso-hoje",
+      "kind": "Exposição · arquitetura",
+      "title": "Paraíso, hoje.",
+      "where": "MAC/CCB, Belém",
+      "when": "Até 3 jan · ter–dom, 10h–18h30",
+      "price": "15 € (domingo grátis até às 14h para residentes)",
+      "why": "A instalação que representou Portugal na Bienal de Arquitetura de Veneza: um atlas de cerca de 700 imagens que reage ao movimento de quem a visita.",
+      "ends_soon": "Acaba a 3 jan",
+      "url": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-20/",
+      "image": "images/cultura/paraiso.jpg",
+      "image_credit": "Paraíso, hoje. · Centro Cultural de Belém",
+      "image_url": "https://www.ccb.pt/evento/paraiso-hoje/2026-12-20/"
+    },
+    {
+      "id": "k-natsumi-aoyagi",
+      "kind": "Instalação",
+      "title": "Natsumi Aoyagi, Fábulas Sanitárias",
+      "where": "CAM Gulbenkian, Sala de Som",
+      "when": "Até 4 jan · 10h–18h, fecha à terça",
+      "price": "Grátis (bilhete no próprio dia)",
+      "why": "Primeira mostra em Portugal da artista japonesa: uma videoinstalação sobre os esgotos de Lisboa, a partir de uma fábula de Esopo. Ao lado, na Biblioteca de Arte, está o espólio de Helena Almeida, de entrada livre.",
+      "ends_soon": "Acaba a 4 jan",
+      "url": "https://gulbenkian.pt/agenda/natsumi-aoyagi-fabulas-sanitarias/",
+      "image": "images/cultura/natsumi.jpg",
+      "image_credit": "Natsumi Aoyagi, Fábulas Sanitárias · Fundação Calouste Gulbenkian",
+      "image_url": "https://gulbenkian.pt/agenda/natsumi-aoyagi-fabulas-sanitarias/"
+    }
+  ],
+  "sources_failed": [
+    "Cinema Ideal: site em baixo (erro 526 de certificado)",
+    "MNAA: certificado TLS inválido em museudearteantiga.pt e .gov.pt",
+    "Teatro do Bairro: página de programação dá 404"
+  ]
+}
