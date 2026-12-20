@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_at": "2026-12-20T06:12:09+00:00",
+ "updated_at": "2026-12-20T19:08:59+00:00",
  "items": [
   {
    "id": "n-20261220-franca-protestos",
@@ -97,6 +97,36 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/2026/12/19/substituicao-da-mascote-vasco-por-personagens-criadas-por-inteligencia-artificial-gera-criticas-oceanario-aponta-reacao-positiva-do-publico/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-berlim",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Polícia de Berlim detém jovem suspeito de planear atentado num mercado de Natal",
+   "summary": "O homem, de 23 anos, tem ligações ao extremismo islâmico e já estava sob vigilância desde o verão.",
+   "body": "Foi detido entre sexta-feira e sábado por violar as condições da liberdade condicional, depois de ter visitado vários mercados de Natal que estava proibido de frequentar, segundo a Lusa no Observador. Um juiz decretou a detenção preventiva até 25 de dezembro, o máximo de sete dias que a lei de Berlim permite neste regime. Segundo o jornal Die Zeit, citado pela Lusa, é sírio e simpatizante do Estado Islâmico.",
+   "context": "A detenção coincide com os 10 anos do ataque com um camião ao mercado de Natal de Breitscheidplatz, em Berlim, e com os dois anos do atropelamento em Magdeburgo, que fez seis mortos. A Alemanha está em alerta máximo e o chanceler Friedrich Merz garante que o Governo está a fazer tudo para manter os mercados seguros.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/20/policia-de-berlim-detem-suspeito-de-planear-atentado-contra-mercado-de-natal/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-teerao",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Explosão de um carro perto de Teerão mata um especialista técnico e o motorista",
+   "summary": "Agências iranianas falam num alvo deliberado, mas não há confirmação oficial de que tenha sido um assassinato.",
+   "body": "O carro explodiu no domingo em Safadasht, a cerca de 65 quilómetros a oeste de Teerão, e o fogo passou para outro veículo, segundo a Al Jazeera. A agência Tasnim diz que a vítima era um especialista sénior de uma empresa tecnológica e a Fars que dirigia uma empresa privada de trabalho técnico especializado, sem que nenhuma o identifique. A justiça iraniana abriu uma investigação e ninguém foi oficialmente apontado como responsável.",
+   "context": "O Irão está em guerra com os EUA e Israel desde o fim de fevereiro, e Teerão tem culpado Israel por uma série de assassinatos de cientistas e técnicos iranianos durante o conflito. Entre 2010 e 2020 vários cientistas iranianos já tinham sido mortos em ataques semelhantes.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
     }
    ]
   }
