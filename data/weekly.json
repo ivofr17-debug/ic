@@ -1,5 +1,5 @@
 {
- "week_of": "2026-12-14",
+ "week_of": "2026-12-21",
  "poems": [
   {
    "title": "Ao longe os barcos de flores",
@@ -46,210 +46,212 @@
  ],
  "obras": [
   {
-   "id": "o-cacadores-neve",
+   "id": "o-avercamp",
    "kind": "Pintura",
-   "title": "Caçadores na Neve",
-   "author": "Pieter Bruegel, o Velho",
-   "year": "1565",
-   "teaser": "Três caçadores voltam a casa com os cães exaustos e quase nada para mostrar: uma raposa pendurada numa lança. Lá em baixo, a aldeia inteira patina nos lagos gelados.",
+   "title": "Paisagem de Inverno com Patinadores",
+   "author": "Hendrick Avercamp",
+   "year": "c. 1608",
+   "teaser": "Centenas de pessoas num rio gelado: uns patinam, outros jogam, outros trabalham. E, num canto, corvos e um cão comem um cavalo que morreu de frio.",
    "context": [
-    "Os caçadores descem a colina de costas para nós, e o olhar segue-os até ao vale: uma fogueira onde se chamusca um porco, gente a patinar, montanhas recortadas ao fundo. É um óleo sobre madeira de carvalho, assinado e datado 1565, hoje no Kunsthistorisches Museum de Viena, que o descreve como a primeira grande paisagem de inverno da pintura europeia.",
-    "Fazia parte de uma série sobre os momentos do ano, herdeira dos calendários medievais dos «trabalhos dos meses»; sobreviveram cinco quadros. Pertenceu a Nicolaas Jongelinck, foi oferecido pela cidade de Antuérpia ao arquiduque Ernesto em 1594 e passou pelas coleções dos Habsburgo. 1565 coincide com o início dos invernos duríssimos da chamada Pequena Idade do Gelo.",
-    "É um dos quadros mais citados no cinema: Tarkovsky usa-o em Solaris e Lars von Trier em Melancholia. Vale a pena procurar os pormenores — e reparar como Bruegel faz sentir o frio sem mostrar um único termómetro."
+    "Vista de cima, a cena mostra uma aldeia holandesa inteira em cima do gelo: trenós, barcos de vela sobre o gelo, jogadores de kolf (um antepassado do golfe), um pescador com um arpão para enguias, uma armadilha para pássaros copiada de Bruegel. É óleo sobre madeira de carvalho, com cerca de 77 × 132 cm, no Rijksmuseum de Amesterdão.",
+    "Avercamp nasceu surdo e mudo e era conhecido como «o Mudo» de Kampen. Especializou-se em paisagens de inverno cheias de gente. As sombras dos patinadores são só traços horizontais finíssimos, e ao longe há um moinho quase invisível, talvez um símbolo de que tudo passa.",
+    "Na semana passada viste os Caçadores na Neve de Bruegel; este quadro é herdeiro direto dele, cerca de 40 anos depois, e até lhe copia a armadilha para pássaros. Abre a imagem em grande no site do museu e procura os pormenores: há uma história em cada canto."
    ],
    "image": null,
    "link": {
-    "label": "Ver no Kunsthistorisches Museum",
-    "url": "https://khm.at/en/object/327"
+    "label": "Ver no Rijksmuseum",
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-1718"
    }
   },
   {
-   "id": "o-laennec",
+   "id": "o-rontgen",
    "kind": "História",
-   "title": "O médico que tinha vergonha de encostar o ouvido",
-   "author": "Paris, Hospital Necker, 1816",
-   "year": "1816",
-   "teaser": "Um médico jovem tinha de auscultar o coração de uma doente e achou impróprio encostar a cabeça ao peito dela. Enrolou um maço de papel — e ouviu melhor do que nunca.",
+   "title": "«Vi a minha morte»",
+   "author": "Würzburg, Alemanha, 22 de dezembro de 1895",
+   "year": "1895",
+   "teaser": "Três dias antes do Natal de 1895, um professor de física pediu à mulher que pousasse a mão sobre uma chapa fotográfica. Quando ela viu os próprios ossos e o anel a flutuar, disse: «Vi a minha morte».",
    "context": [
-    "No outono de 1816, René Laennec, chefe de serviço no Hospital Necker, enrolou papel num cilindro, encostou uma ponta ao peito da doente e a outra ao ouvido. Durante três anos testou tubos ocos de cedro e ébano até chegar a um cilindro de madeira com cerca de 30 cm. Chamou-lhe estetoscópio, do grego stethos (peito) e skopein (observar).",
-    "Conta-se que a ideia lhe veio ao ver crianças a brincar no pátio do Louvre, uma a raspar um tronco e outra a ouvir na ponta oposta — mas não se sabe se aconteceu. Em 1819 publicou De l'auscultation médiate, em dois volumes, vendido com um estetoscópio por mais 3 francos. Laennec morreu em 1826, de tuberculose, a doença que mais ajudou a diagnosticar.",
-    "O mais importante não foi o tubo: foi Laennec comparar sistematicamente o que ouvia em vida com o que via nas autópsias, criando o vocabulário que ainda usas — fervores, sopros, egofonia. A semiologia que estás a aprender começa aqui."
+    "Em novembro de 1895, Wilhelm Röntgen, professor em Würzburg, trabalhava com um tubo de raios catódicos coberto de cartão preto quando reparou que um ecrã de platinocianeto de bário ali perto brilhava. Fechou-se no laboratório durante seis semanas. A 22 de dezembro fez a primeira radiografia de uma pessoa: a mão da mulher, Anna Bertha.",
+    "Chamou-lhes raios X, porque não sabia o que eram. Publicou os resultados no fim de dezembro e, em poucas semanas, a notícia correu o mundo. Em 1901 recebeu o primeiro Prémio Nobel da Física da história.",
+    "Foi a primeira vez que se viu o interior de um corpo vivo sem o abrir. Toda a imagiologia que vais estudar — TAC, angiografia, radiologia de intervenção — começa naquela mão com um anel."
    ],
    "image": null,
    "link": null
   },
   {
-   "id": "o-a-peste",
+   "id": "o-christmas-carol",
    "kind": "Livro",
-   "title": "A Peste",
-   "author": "Albert Camus",
-   "year": "1947",
-   "teaser": "Numa cidade argelina, os ratos começam a sair para a rua para morrer. Um médico percebe antes dos outros o que isso significa — e decide ficar.",
+   "title": "Um Conto de Natal",
+   "author": "Charles Dickens",
+   "year": "1843",
+   "teaser": "Um velho avarento recebe, na noite de Natal, a visita de três fantasmas. Dickens escreveu-o em seis semanas, pagou a edição do próprio bolso — e esgotou antes da consoada.",
    "context": [
-    "Oran, anos 1940: a peste fecha a cidade ao mundo durante meses. Acompanhamos o médico Bernard Rieux, o jornalista Rambert, preso longe da mulher, o padre Paneloux, que vê na epidemia um castigo, e Tarrou, que organiza equipas sanitárias de voluntários. Só no fim se descobre quem narra a crónica.",
-    "Camus publicou-o em 1947 e inspirou-se numa epidemia de cólera que atingiu Oran em 1849. Muitos leem-no como alegoria da ocupação nazi e da Resistência; outros como uma reflexão sobre o sofrimento e o absurdo. Em 2020, durante os confinamentos, voltou às listas de mais vendidos.",
-    "Rieux não é herói nem santo: faz o seu trabalho, dia após dia, sabendo que não vence a doença. É talvez o melhor retrato literário da ética do médico em tempo de crise — e lê-lo depois da COVID-19 é outra experiência."
+    "Ebenezer Scrooge, usurário de Londres, é visitado pelo fantasma do sócio morto e depois pelos espíritos do Natal passado, presente e futuro. Pelo caminho conhece a família pobre do seu empregado, Bob Cratchit, e o filho doente, Tiny Tim.",
+    "Dickens precisava de dinheiro depois do fracasso de Martin Chuzzlewit. Escreveu o livro em cerca de seis semanas e pagou toda a edição, de luxo, com gravuras coloridas à mão. A primeira tiragem, de 6000 exemplares a cinco xelins, saiu a 19 de dezembro de 1843 e esgotou até à véspera de Natal. Mesmo assim, o lucro ficou longe do esperado.",
+    "Lê-se numa tarde e é a história que inventou boa parte do Natal como o imaginamos hoje. Repara em Tiny Tim, o filho doente de Cratchit: Dickens usa-o para mostrar o que a pobreza fazia à saúde das crianças da Londres industrial."
    ],
    "image": null,
    "link": null
   },
   {
-   "id": "o-agnew-clinic",
+   "id": "o-sequeira-magos",
    "kind": "Pintura",
-   "title": "A Clínica Agnew",
-   "author": "Thomas Eakins",
-   "year": "1889",
-   "teaser": "Catorze anos depois da Clínica Gross, Eakins voltou ao anfiteatro cirúrgico. Desta vez os cirurgiões vestem branco — e quem opera é uma mulher.",
+   "title": "Adoração dos Magos",
+   "author": "Domingos Sequeira",
+   "year": "1828",
+   "teaser": "Em 2016, milhares de portugueses juntaram dinheiro para comprar um quadro para o Estado. É este: um presépio em que a luz parece sair do Menino.",
    "context": [
-    "David Hayes Agnew, professor de cirurgia da Universidade da Pensilvânia, faz uma mastectomia parcial perante os alunos. Um assistente faz o penso, outro toma o pulso, outro administra a anestesia; ao lado está a enfermeira Mary Clymer. Eakins aparece na extrema direita, mas foi a mulher, a pintora Susan Macdowell Eakins, quem pintou essa figura.",
-    "Três turmas de estudantes pagaram 750 dólares para homenagear Agnew na reforma. Com 2,14 × 3 m, é o maior quadro de Eakins. Foi recusado pela Pennsylvania Academy of the Fine Arts em 1891 e pela Society of American Artists em 1892, em parte por mostrar uma mulher meio despida diante de uma plateia de homens. Pertence à Universidade da Pensilvânia.",
-    "Compara-o com A Clínica Gross (1875): em 14 anos, as batas brancas, os instrumentos fervidos e a luz limpa mostram que a antissepsia tinha chegado ao bloco. Mas ainda ninguém usa luvas nem máscara."
-   ],
-   "image": null,
-   "link": {
-    "label": "Ver na Wikipédia",
-    "url": "https://en.wikipedia.org/wiki/The_Agnew_Clinic"
-   }
-  },
-  {
-   "id": "o-pare-oleo",
-   "kind": "História",
-   "title": "A noite em que acabou o óleo a ferver",
-   "author": "Cerco de Turim, Itália, 1537",
-   "year": "1537",
-   "teaser": "A regra era deitar óleo a ferver nas feridas de arma de fogo, que se julgavam envenenadas pela pólvora. Um jovem cirurgião-barbeiro ficou sem óleo — e na manhã seguinte não queria acreditar no que viu.",
-   "context": [
-    "Ambroise Paré acompanhava o exército francês no cerco de Turim. Sem óleo para cauterizar, improvisou um bálsamo de gema de ovo, óleo de rosas e terebintina. Passou a noite sem dormir, com medo de que esses feridos morressem. De manhã, estavam a descansar; os tratados com óleo a ferver tinham febre, dor e feridas inchadas.",
-    "Paré não era médico: era cirurgião-barbeiro, formado como aprendiz no Hôtel-Dieu de Paris e tão pobre que só fez o exame de mestre depois de voltar de Itália. Chegou a cirurgião de quatro reis de França e popularizou a laqueação das artérias nas amputações, em vez do ferro em brasa.",
-    "É um dos primeiros exemplos de comparar dois tratamentos e mudar a prática pelo resultado — por acaso, mas com olhos abertos. Paré resumia a modéstia do cirurgião numa frase que ficou célebre: «Eu tratei-o, Deus curou-o.»"
-   ],
-   "image": null,
-   "link": null
-  },
-  {
-   "id": "o-kalanithi",
-   "kind": "Livro",
-   "title": "Quando o Respirar se Torna Ar",
-   "author": "Paul Kalanithi",
-   "year": "2016",
-   "teaser": "Aos 36 anos, a meses de acabar a especialidade de neurocirurgia em Stanford, Paul Kalanithi viu numa TAC os seus próprios pulmões cheios de tumores. Passou de médico a doente — e escreveu sobre isso até ao fim.",
-   "context": [
-    "Kalanithi recebeu o diagnóstico de cancro do pulmão de não pequenas células, EGFR positivo, em estádio IV, em maio de 2013, e morreu em março de 2015, com 37 anos. O livro, publicado em janeiro de 2016, conta a formação, o diagnóstico e o regresso ao bloco durante o tratamento; o epílogo é da mulher, a médica Lucy Kalanithi.",
-    "Antes da medicina, licenciou-se em literatura inglesa e biologia humana em Stanford e fez um mestrado em história e filosofia da ciência em Cambridge; só depois estudou medicina em Yale. O prefácio é de Abraham Verghese. Foi finalista do Prémio Pulitzer de 2017.",
-    "A pergunta que o atravessa é a que ele próprio fazia aos doentes: o que dá sentido a uma vida quando o tempo encolhe? É uma leitura curta e muito usada em cursos de humanidades médicas."
-   ],
-   "image": null,
-   "link": null
-  },
-  {
-   "id": "o-grupo-leao",
-   "kind": "Pintura",
-   "title": "O Grupo do Leão",
-   "author": "Columbano Bordalo Pinheiro",
-   "year": "1885",
-   "teaser": "Uma mesa de cervejaria no Chiado, catorze homens de bigode e o quadro que juntou de uma vez a geração naturalista da pintura portuguesa.",
-   "context": [
-    "Columbano pintou os amigos que se reuniam na cervejaria Leão de Ouro, na atual Rua 1.º de Dezembro: Silva Porto ao centro, José Malhoa, João Vaz, António Ramalho, Henrique Pinto, o irmão Rafael Bordalo Pinheiro, o dono da casa e até o empregado de mesa. O próprio Columbano está de cartola.",
-    "Foi encomendado para a remodelação da cervejaria, que abriu um restaurante, e esteve lá à entrada até 1945. Hoje está no Museu Nacional de Arte Contemporânea (Museu do Chiado). É um óleo enorme, com cerca de 2 × 3,8 m, que segue a tradição dos retratos de grupo holandeses dos séculos XVI e XVII.",
-    "Fica a poucos minutos a pé de qualquer ponto da Baixa: é a obra deste lote que podes mesmo ir ver ao vivo. Tenta reconhecer os pintores e depois procurar os quadros deles nas salas ao lado."
+    "Os Reis Magos ajoelham-se diante do Menino, no meio de uma multidão que se perde na sombra; a luz espalha-se a partir do centro, quase como um nevoeiro dourado. É um óleo sobre tela de 100 × 140 cm, pintado em Roma em 1828, já no fim da vida do pintor.",
+    "Domingos Sequeira (1768–1837) foi o grande pintor português da passagem do século XVIII para o XIX e viveu os últimos anos em Itália. O quadro estava em mãos privadas; em 2015–2016, o Museu Nacional de Arte Antiga lançou uma campanha pública inédita para o comprar, com meta de 600 mil euros, que foi superada.",
+    "Está no Museu de Arte Antiga, às Janelas Verdes: é um passeio de Natal possível em Lisboa. E é um bom exemplo de como uma coleção pública também pode ser feita pelos cidadãos."
    ],
    "image": null,
    "link": {
     "label": "Ver no Google Arts & Culture",
-    "url": "https://artsandculture.google.com/asset/o-grupo-do-leão/nwGi3mHDOoK5UQ"
+    "url": "https://artsandculture.google.com/asset/the-adoration-of-the-magi/CAHFHpsmUDHdZQ"
+   }
+  },
+  {
+   "id": "o-tregua-natal",
+   "kind": "História",
+   "title": "A trégua de Natal de 1914",
+   "author": "Frente Ocidental, Bélgica e França, 1914",
+   "year": "1914",
+   "teaser": "Na consoada de 1914, os soldados britânicos ouviram os alemães a cantar nas trincheiras em frente e viram pequenos pinheiros iluminados. Na manhã seguinte, inimigos apertavam as mãos na terra de ninguém.",
+   "context": [
+    "Em vários pontos da frente, sobretudo onde estavam britânicos e alemães, os soldados saíram das trincheiras no dia de Natal. Trocaram prendas e cigarros, tiraram fotografias, jogaram futebol improvisado — e aproveitaram para enterrar os mortos que estavam entre as linhas e reparar as trincheiras.",
+    "Não foi geral: noutros sectores continuou a haver combates e mortos no próprio dia de Natal. Muitos oficiais não gostaram e, nos anos seguintes, os dois comandos fizeram tudo para que não se repetisse. Com o gás e a guerra cada vez mais dura, nunca voltou a acontecer nesta escala.",
+    "Mostra como a vontade de parar a violência pode nascer de baixo, entre pessoas comuns. Vale a pena ouvir os testemunhos gravados de veteranos que o Imperial War Museum disponibiliza."
+   ],
+   "image": null,
+   "link": {
+    "label": "Ler no Imperial War Museum",
+    "url": "https://www.iwm.org.uk/history/first-world-war/western-front/the-christmas-truce-of-1914"
+   }
+  },
+  {
+   "id": "o-imperador-doencas",
+   "kind": "Livro",
+   "title": "O Imperador de Todas as Doenças",
+   "author": "Siddhartha Mukherjee",
+   "year": "2010",
+   "teaser": "Uma biografia do cancro, contada como se a doença fosse uma personagem. Começa num papiro egípcio e acaba nos laboratórios de hoje.",
+   "context": [
+    "Mukherjee, oncologista, conta a história do cancro e das pessoas que o combateram: a rainha persa Atossa e o seu tumor da mama, o cirurgião William Halsted e a mastectomia radical, Sidney Farber e as primeiras remissões de leucemia infantil com antifolatos, e Mary Lasker, que transformou a luta contra o cancro numa causa política.",
+    "Saiu em 2010 e ganhou o Prémio Pulitzer de não-ficção em 2011. Foi escrito a partir das perguntas de uma doente que queria saber contra o que estava a lutar. Em 2025 saiu uma edição atualizada com uma parte nova sobre os últimos quinze anos.",
+    "É talvez a melhor forma de chegar à oncologia já com a história na cabeça: percebes porque se fazem os tratamentos que se fazem, e quantos erros custaram até lá chegar."
+   ],
+   "image": null,
+   "link": null
+  },
+  {
+   "id": "o-bomba-ar",
+   "kind": "Pintura",
+   "title": "Experiência com um Pássaro numa Bomba de Ar",
+   "author": "Joseph Wright of Derby",
+   "year": "1768",
+   "teaser": "Um conferencista tira o ar de um balão de vidro onde está uma catatua viva. Uma menina não consegue olhar; os outros esperam para ver se o pássaro morre.",
+   "context": [
+    "À luz de uma única vela, um conferencista demonstra o vácuo: se continuar a bombear, a catatua sufoca; se deixar entrar ar, vive. Um homem cronometra a experiência pelo relógio de bolso, a irmã mais velha tapa os olhos à mais nova, um casal de namorados só tem olhos um para o outro e um velho contempla um crânio humano dentro de um frasco. A lua espreita pela janela.",
+    "Wright of Derby pintou nos anos 1760 uma série de cenas à luz das velas; esta, com 1,83 × 2,44 m, é a maior e a mais ambiciosa. Está na National Gallery de Londres. Mostra o novo gosto do século XVIII por ver ciência ao vivo, e funciona ao mesmo tempo como uma vanitas sobre o tempo e a morte.",
+    "É, no fundo, um retrato de uma experiência com animais e de quem a olha: uns por curiosidade, outros com horror, outros indiferentes. Um bom quadro para pensar na ética da investigação — e em onde estarias tu naquela sala."
+   ],
+   "image": null,
+   "link": {
+    "label": "Ver na National Gallery",
+    "url": "https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump"
    }
   }
  ],
  "aprende": [
   {
-   "id": "a-14-dias-online",
-   "serie": "Compras de Natal",
+   "id": "a-subsidio-natal",
+   "serie": "Dinheiro de fim de ano",
    "part": 1,
    "total": 3,
    "minutes": 2,
-   "title": "Nas compras online tens 14 dias para devolver, sem explicar porquê",
-   "body": "Na União Europeia, quem compra à distância (online, por telefone, por catálogo) pode desistir da compra num prazo de 14 dias, sem dar razões. O vendedor tem de te devolver o dinheiro no prazo de 14 dias depois de saber que desististe, embora possa esperar até receber o artigo de volta.",
-   "example_label": "Exemplo",
-   "example": "Compras uma camisola num site a 15 de dezembro e chega a 18. Até ao início de janeiro ainda a podes devolver, mesmo que simplesmente não gostes da cor.",
-   "note": "Há exceções: bilhetes de avião, comboio e concertos, reservas de hotel, artigos personalizados, conteúdos digitais já descarregados e compras a particulares."
+   "title": "O subsídio de Natal é obrigatório e tem prazo: 15 de dezembro",
+   "body": "No setor privado, o Código do Trabalho (artigo 263.º) obriga a pagar um subsídio de Natal igual a um mês de retribuição até 15 de dezembro. No ano em que entras ou sais da empresa, recebes só a parte proporcional ao tempo trabalhado.",
+   "example_label": "Exemplo (números simplificados)",
+   "example": "Começas a trabalhar a 1 de julho com 1200 € de salário base. Em dezembro recebes metade: 600 € de subsídio, antes dos descontos.",
+   "note": "O subsídio também desconta para a Segurança Social e tem retenção de IRS própria, calculada à parte do salário do mês."
   },
   {
-   "id": "a-trocas-loja",
-   "serie": "Compras de Natal",
+   "id": "a-efatura",
+   "serie": "Dinheiro de fim de ano",
    "part": 2,
    "total": 3,
    "minutes": 2,
-   "title": "Uma loja física não é obrigada a trocar uma prenda que não serve",
-   "body": "Se o artigo não tem defeito, a loja só aceita trocá-lo ou devolvê-lo se quiser — é política comercial, não lei. Os 14 dias de desistência valem para compras à distância, não para o que compras ao balcão.",
+   "title": "As faturas que pedes com NIF só contam no IRS se estiverem bem classificadas",
+   "body": "Durante o ano, as faturas com o teu NIF vão parar ao portal e-fatura. Algumas ficam «pendentes» porque o comerciante tem várias atividades e as Finanças não sabem se a despesa foi de saúde, educação ou outra coisa. Tens até ao fim de fevereiro do ano seguinte para as validar.",
    "example_label": "Exemplo",
-   "example": "Recebes uma camisola repetida no Natal. Se a loja tiver política de trocas, as condições (prazo, talão, vale ou dinheiro) são as dela. Por isso é útil pedir talão de oferta e confirmar as regras antes de comprar.",
-   "note": "Um defeito é outra história: nos bens novos, o vendedor responde durante 3 anos, troque ou não por gosto."
+   "example": "Compras óculos numa ótica que também vende acessórios. Se a fatura ficar pendente e não a classificares como saúde, passa para as despesas gerais e familiares, que têm um limite de 250 € de dedução.",
+   "note": "Em 2026, o prazo para as faturas de 2025 foi 2 de março, porque 28 de fevereiro calhou a um sábado."
   },
   {
-   "id": "a-livro-reclamacoes",
-   "serie": "Compras de Natal",
+   "id": "a-salario-minimo",
+   "serie": "Dinheiro de fim de ano",
    "part": 3,
    "total": 3,
    "minutes": 2,
-   "title": "O Livro de Reclamações também existe online",
-   "body": "Além do livro em papel, há o Livro de Reclamações Eletrónico (livroreclamacoes.pt), uma plataforma do Estado onde apresentas a queixa contra uma empresa e acompanhas o estado da reclamação. Desde 2018 abrange a generalidade dos setores, incluindo as lojas que só vendem online.",
+   "title": "Quem decide o salário mínimo é o Governo, por decreto-lei",
+   "body": "O salário mínimo nacional não é votado no Parlamento: é fixado todos os anos pelo Governo num decreto-lei, normalmente depois de negociar com os sindicatos e as associações patronais na Concertação Social. Para 2027, o Conselho de Ministros de 16 de dezembro de 2026 aprovou 970 € por mês, a partir de 1 de janeiro.",
    "example_label": "Exemplo",
-   "example": "A loja recusa resolver um defeito. Primeiro reclamas por escrito ao vendedor; se não resolver, fazes a reclamação na plataforma ou recorres a um centro de arbitragem de conflitos de consumo.",
-   "note": "Nos conflitos até 5000 €, o consumidor pode escolher a arbitragem, e a empresa fica obrigada a aceitá-la."
+   "example": "970 € é o valor bruto mensal, pago 14 vezes por ano. Ao fim do ano dá 13 580 € brutos, antes dos 11% para a Segurança Social.",
+   "note": "Nenhum contrato a tempo inteiro pode pagar menos do que este valor, mesmo que o trabalhador aceite."
   },
   {
-   "id": "a-orcamento-estado",
+   "id": "a-natal-25",
    "serie": "",
    "part": 1,
    "total": 1,
    "minutes": 2,
-   "title": "Quem decide o Orçamento do Estado é o Parlamento, não o Governo",
-   "body": "O Governo escreve a proposta e tem de a entregar na Assembleia da República até 10 de outubro. Os deputados votam-na primeiro na generalidade, depois discutem e votam alterações na especialidade, e por fim fazem a votação final global. Só então segue para o Presidente da República.",
+   "title": "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
+   "body": "Os Evangelhos não dizem a data do nascimento de Jesus. A celebração a 25 de dezembro aparece em Roma no século IV, e uma das explicações mais citadas é que coincidia com festas romanas ligadas ao solstício de inverno e ao Sol. Outra hipótese liga a data a cálculos feitos a partir da data atribuída à morte de Jesus.",
    "example_label": "Exemplo",
-   "example": "No Orçamento para 2027, houve quase 2900 propostas de alteração dos partidos. Algumas foram aprovadas e mudaram o documento do Governo antes da votação final, a 24 de novembro.",
-   "note": "Se um Orçamento chumbar, o país não pára: o Estado vai gastando, mês a mês, com base no orçamento do ano anterior."
+   "example": "As igrejas ortodoxas que seguem o calendário juliano celebram o Natal a 7 de janeiro: é o mesmo 25 de dezembro, contado num calendário que está 13 dias atrasado.",
+   "note": "Durante séculos, a festa religiosa mais importante do ano não foi o Natal, mas a Páscoa."
   },
   {
-   "id": "a-pao-duro",
+   "id": "a-tribunal-constitucional",
    "serie": "",
    "part": 1,
    "total": 1,
    "minutes": 2,
-   "title": "O pão não fica duro por secar — fica duro porque o amido se reorganiza",
-   "body": "No forno, o amido da farinha absorve água e perde a sua estrutura cristalina, o que torna o miolo macio. Ao arrefecer, as moléculas de amido voltam lentamente a arrumar-se em cristais e expulsam a água: chama-se retrogradação. Por isso um pão pode estar duro sem ter perdido quase água nenhuma.",
+   "title": "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
+   "body": "O Tribunal Constitucional verifica se as leis respeitam a Constituição. Pode fazê-lo antes de a lei ser promulgada, a pedido do Presidente da República, ou depois, quando a questão surge num processo ou é pedida por certas entidades. Tem 13 juízes: 10 eleitos pela Assembleia da República por maioria de dois terços e 3 escolhidos pelos próprios juízes eleitos.",
    "example_label": "Exemplo",
-   "example": "Aquece um pão do dia anterior no forno uns minutos e volta a ficar macio: o calor desfaz outra vez os cristais. Mas se o deixares arrefecer, endurece mais depressa ainda.",
-   "note": "Curiosamente, o frigorífico acelera a retrogradação: guardar pão no frio torna-o duro mais cedo. O congelador, pelo contrário, trava-a."
+   "example": "O Parlamento aprova uma lei e o Presidente tem dúvidas. Envia-a ao Tribunal Constitucional; se este a considerar inconstitucional, o Presidente tem de a vetar e a lei volta à Assembleia.",
+   "note": "Cada juiz cumpre um mandato de 9 anos, que não pode ser renovado — para não ter de agradar a ninguém para ficar."
   },
   {
-   "id": "a-etf",
+   "id": "a-fogo-artificio",
    "serie": "",
    "part": 1,
    "total": 1,
    "minutes": 2,
-   "title": "Um ETF é um cesto de ações que compras de uma só vez",
-   "body": "Um ETF (fundo cotado em bolsa) é um fundo que replica um índice — por exemplo, as 500 maiores empresas americanas ou as maiores empresas europeias — e que se compra e vende na bolsa como se fosse uma ação. Com uma única compra ficas com um bocadinho de centenas de empresas.",
-   "example_label": "Exemplo (números simplificados)",
-   "example": "Em vez de escolher 20 ações, compras 100 € de um ETF de um índice mundial. Se uma das empresas falir, perdes só a pequena fração que ela pesa no índice, e não 1/20 do teu dinheiro.",
-   "note": "Os ETF diversificam, mas não garantem ganhos: se o mercado inteiro cair, o ETF cai com ele. Compara sempre os custos anuais (a TER)."
+   "title": "As cores do fogo de artifício vêm de metais diferentes",
+   "body": "Quando certos metais aquecem, os seus eletrões saltam para níveis de energia mais altos e, ao voltar, libertam luz com uma cor específica de cada elemento. O fogo de artifício usa sais desses metais misturados com pólvora.",
+   "example_label": "Exemplo",
+   "example": "Estrôncio dá vermelho, sódio dá amarelo-laranja, bário dá verde e cobre dá azul. O azul é o mais difícil de conseguir forte e limpo.",
+   "note": "É o mesmo princípio do teste de chama das aulas de química e da luz amarela dos antigos candeeiros de rua de sódio."
   },
   {
-   "id": "a-por-do-sol",
+   "id": "a-ano-bissexto",
    "serie": "",
    "part": 1,
    "total": 1,
    "minutes": 2,
-   "title": "O dia mais curto não é o dia em que o Sol se põe mais cedo",
-   "body": "O dia mais curto do ano no hemisfério norte é o solstício, por volta de 21 de dezembro. Mas o pôr do sol mais cedo acontece umas duas semanas antes, no início de dezembro, e o nascer do sol mais tardio só chega no início de janeiro. A culpa é da órbita elíptica e da inclinação do eixo da Terra, que fazem o «meio-dia solar» deslizar ao longo do ano.",
+   "title": "Nem todos os anos divisíveis por 4 são bissextos",
+   "body": "Um ano solar dura cerca de 365,2422 dias, um pouco menos do que 365 dias e um quarto. Por isso, no calendário gregoriano, criado em 1582, os anos terminados em 00 só são bissextos se forem divisíveis por 400. Sem essa correção, o calendário escorregava um dia a cada cerca de 128 anos em relação às estações.",
    "example_label": "Exemplo",
-   "example": "Em Lisboa, a meio de dezembro, as tardes já começam a ganhar uns segundos de luz, mesmo antes do solstício — mas as manhãs continuam a ficar mais escuras até janeiro.",
-   "note": "A diferença entre a hora do relógio e a hora do Sol chama-se equação do tempo, e chega a mais de 15 minutos ao longo do ano."
+   "example": "2000 foi bissexto (divisível por 400); 1900 não foi e 2100 também não vai ser. O próximo bissexto é 2028.",
+   "note": "Quando o calendário gregoriano entrou em vigor, em outubro de 1582, Portugal e outros países saltaram diretamente de 4 para 15 de outubro."
   }
  ],
  "radar": {
-  "updated": "domingo, 13 dez",
-  "urgent": [],
-  "items": [
+  "updated": "domingo, 20 dez",
+  "urgent": [
    {
     "id": "r-vbc",
     "kind": "Estágio de verão",
@@ -257,7 +259,9 @@
     "status": "Fecha a 11 jan",
     "detail": "Nove semanas de investigação paga em Viena (cerca de 820 € líquidos por mês, alojamento e viagem pagos). Pede pelo menos dois anos de curso completos e é para ciências da vida: medicina não é referida, por isso confirma antes de te candidatares.",
     "url": "https://training.vbc.ac.at/summer-school/"
-   },
+   }
+  ],
+  "items": [
    {
     "id": "r-amgen-cambridge",
     "kind": "Estágio de verão",
@@ -375,7 +379,14 @@
    "A Clínica Agnew",
    "A noite em que acabou o óleo a ferver",
    "Quando o Respirar se Torna Ar",
-   "O Grupo do Leão"
+   "O Grupo do Leão",
+   "Paisagem de Inverno com Patinadores",
+   "«Vi a minha morte»",
+   "Um Conto de Natal",
+   "Adoração dos Magos",
+   "A trégua de Natal de 1914",
+   "O Imperador de Todas as Doenças",
+   "Experiência com um Pássaro numa Bomba de Ar"
   ],
   "aprende": [
    "Porque é que subir de escalão no IRS não te faz ganhar menos",
@@ -405,7 +416,14 @@
    "Quem decide o Orçamento do Estado é o Parlamento, não o Governo",
    "O pão não fica duro por secar — fica duro porque o amido se reorganiza",
    "Um ETF é um cesto de ações que compras de uma só vez",
-   "O dia mais curto não é o dia em que o Sol se põe mais cedo"
+   "O dia mais curto não é o dia em que o Sol se põe mais cedo",
+   "O subsídio de Natal é obrigatório e tem prazo: 15 de dezembro",
+   "As faturas que pedes com NIF só contam no IRS se estiverem bem classificadas",
+   "Quem decide o salário mínimo é o Governo, por decreto-lei",
+   "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
+   "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
+   "As cores do fogo de artifício vêm de metais diferentes",
+   "Nem todos os anos divisíveis por 4 são bissextos"
   ]
  }
 }
