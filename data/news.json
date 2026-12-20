@@ -1,132 +1,102 @@
 {
- "date": "2026-12-19",
- "updated_at": "2026-12-19T19:10:07+00:00",
+ "date": "2026-12-20",
+ "updated_at": "2026-12-20T06:12:09+00:00",
  "items": [
   {
-   "id": "n-20261219-ormuz-minas",
+   "id": "n-20261220-franca-protestos",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Irão diz que quatro petroleiros chocaram com minas no estreito de Ormuz",
-   "summary": "A Guarda Revolucionária afirma que os navios usavam rotas não autorizadas; dois tiveram explosões e grandes incêndios.",
-   "body": "Os incidentes aconteceram na quinta-feira a norte do porto de Khasab, em Omã, segundo a agência iraniana Irna citada pela Lusa. Teerão avisou ainda que vai vigiar de perto as transferências de crude entre navios no mar. Dias antes, um navio dos Emirados tinha sido atacado perto de Omã, com três tripulantes indianos feridos e dois desaparecidos.",
-   "context": "A guerra começou no fim de fevereiro com ataques dos EUA e de Israel ao Irão e, mais de nove meses depois, as negociações estão paradas; os EUA bloqueiam os portos iranianos e escoltam petroleiros. Por Ormuz passa uma grande parte do petróleo exportado do Golfo, por isso cada incidente pesa no preço dos combustíveis.",
+   "title": "Protestos contra o custo de vida em França acabam com 662 detidos",
+   "summary": "Cerca de 73 mil pessoas saíram à rua no sábado, perante 70 mil polícias e proibições de marchas em várias cidades.",
+   "body": "Segundo o Ministério do Interior, citado pela Reuters, houve manifestações em Paris, Marselha e Lyon, com 5500 pessoas na capital; a polícia usou gás lacrimogéneo e houve barricadas improvisadas e árvores de Natal derrubadas perto da Praça da República, mas sem violência grave nem pilhagens. O ministro Laurent Nuñez falou em missão cumprida, mas promete manter a vigilância.",
+   "context": "O movimento começou em setembro com estudantes a exigir mais professores e melhores escolas e alargou-se ao custo de vida e à austeridade, com o apoio de sindicatos. As autoridades quiseram evitar a repetição de 17 de outubro, quando houve pilhagens e confrontos, e o próprio Macron admitiu falhas nessa altura.",
    "sources": [
     {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/18/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-plano-integracao",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Governo apresenta plano de integração de imigrantes com incentivos a quem queira regressar",
-   "summary": "O plano será pago com fundos europeus e com as taxas cobradas pela AIMA, e inclui um apoio financeiro ao retorno voluntário.",
-   "body": "O ministro da Presidência, António Leitão Amaro, apresentou o plano no Dia Internacional dos Migrantes, com medidas que vão da informação nos países de origem à digitalização dos processos, incluindo o título de residência online. O incentivo ao regresso será maior quanto mais cedo a pessoa decidir sair e pode depender das contribuições que fez para a Segurança Social, mas o Governo não indicou valores. Leitão Amaro garantiu que o plano não põe imigrantes à frente dos portugueses.",
-   "context": "Programas de retorno voluntário existem em vários países europeus e costumam pagar a viagem e um apoio para recomeçar no país de origem. No mesmo dia, uma investigadora do Instituto de Higiene e Medicina Tropical alertou que a demora na regularização, que pode chegar a dois anos, empurra imigrantes para as urgências por não terem número de utente.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/18/governo-lanca-plano-de-integracao-financiado-pelos-proprios-imigrantes-e-fundos-europeus/"
+     "name": "Reuters (The Spokesman-Review)",
+     "url": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/"
     },
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/18/governo-da-incentivos-financeiros-a-imigrantes-que-queiram-voltar-a-pais-de-origem/"
-    },
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/18/atrasos-na-regularizacao-levam-imigrantes-as-urgencias-pressionando-hospitais/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-galp-mocambique",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "Tribunal de Maputo condena a Galp a pagar 150 milhões de euros em impostos",
-   "summary": "Em causa está a venda da participação no gás do Rovuma à ADNOC; a Galp vai recorrer.",
-   "body": "O tribunal fiscal moçambicano rejeitou por unanimidade o recurso da empresa e exige cerca de 176 milhões de dólares de imposto sobre mais-valias, com prazo até 25 de dezembro para pagar ou recorrer. A Galp vendeu em 2024 os 10% que detinha na Área 4 do Rovuma por 550 milhões de dólares iniciais e defende que não teve ganho, porque o que pagou pela participação foi superior ao que recebeu. Há também uma arbitragem internacional a correr em paralelo.",
-   "context": "A mais-valia é o lucro obtido ao vender um ativo por mais do que custou, e é sobre esse ganho que incide o imposto; a disputa é sobre como se calcula esse custo. A bacia do Rovuma, no norte de Moçambique, tem algumas das maiores reservas de gás natural de África.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/19/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-diane",
-   "tema": "tempo",
-   "edicao": "manhã",
-   "title": "Agitação marítima da depressão Diane põe a costa sob aviso vermelho a partir do meio-dia",
-   "summary": "Dez distritos do litoral podem ter ondas de 8 a 10 metros, com máximos de 18, até às 7h de domingo.",
-   "body": "A Diane está centrada sobre a Irlanda e não atinge diretamente o continente, mas a frente associada traz vento com rajadas até 80 km/h no litoral, chuva e trovoada no Norte e neve acima dos 1600 metros, descendo até 1100. A Autoridade Marítima fechou as barras de Caminha, Douro, Esposende, Póvoa de Varzim, Vila do Conde, Vila Praia de Âncora e Ericeira. Na Madeira há aviso laranja na costa norte e no Porto Santo durante a madrugada.",
-   "context": "O aviso vermelho é o mais alto do IPMA e indica risco extremo; para a ondulação, conta também o período da onda, e ondas longas, de 18 a 19 segundos, chegam a terra com muito mais energia. Nestes dias, a recomendação habitual é evitar molhes, paredões e zonas de rebentação.",
-   "sources": [
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/18/ipma-emite-para-o-fim-de-semana-avisos-devido-a-ondulacao-chuva-vento-e-neve/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-ia-computadores",
-   "tema": "tecnologia",
-   "edicao": "manhã",
-   "title": "Corrida à inteligência artificial está a encarecer os computadores",
-   "summary": "Na zona euro, computadores, portáteis e tablets custavam em outubro mais 13,4% do que há um ano; em Portugal a subida foi de 2,7%.",
-   "body": "Segundo dados do Eurostat citados pelo ECO, a procura de memória RAM e de discos SSD pelos centros de dados de IA está a pressionar os preços dos equipamentos para consumidores. O setor está dividido sobre 2027, entre novas subidas e estabilização.",
-   "context": "A memória RAM guarda os dados com que o processador está a trabalhar e o SSD armazena ficheiros; os mesmos fabricantes abastecem os servidores de IA e os computadores pessoais. Quando os centros de dados compram em massa, sobra menos oferta para o resto do mercado.",
-   "sources": [
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/19/ia-encarece-computadores-e-baralha-retalhistas-em-2027-a-industria-esta-mais-imprevisivel-do-que-nunca/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-cranio-trofeu",
-   "tema": "ciência",
-   "edicao": "manhã",
-   "title": "Crânio de há 7000 anos na Alemanha sugere cabeça guardada como troféu",
-   "summary": "O homem morreu à pancada e o couro cabeludo foi retirado com ferramentas de pedra.",
-   "body": "O crânio, de Drigge, no nordeste da Alemanha, tem várias fraturas de golpes por volta da morte, sem sinais de cicatrização, e muitos cortes paralelos da testa à nuca. A equipa do instituto catalão IPHES-CERCA, que publicou no Journal of Archaeological Science: Reports, admite que a cabeça tenha sido exibida como troféu, embora continue em debate se seria um ritual funerário.",
-   "context": "O Mesolítico é o período dos últimos caçadores-recoletores na Europa, antes da agricultura. Na antropologia forense, a ausência de osso novo à volta de uma fratura indica que a lesão aconteceu perto da morte.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/18/cranio-com-7-000-anos-evidencia-violencia-com-objetivo-de-exibir-cabeca-como-trofeu/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-diane",
-   "tema": "tempo",
-   "edicao": "tarde",
-   "title": "Aviso vermelho por causa da depressão Diane prolongado até às 15h de domingo",
-   "summary": "O IPMA estendeu em oito horas o alerta máximo para os dez distritos do litoral, onde as ondas podem chegar aos 18 metros.",
-   "body": "A previsão anterior apontava o fim do aviso vermelho para as 7h de domingo, segundo a Lusa no Observador. O IPMA alerta para correntes de retorno muito fortes, perigo extremo de arrastamento para o mar, galgamentos em zonas urbanas e danos em estruturas junto à costa; depois do vermelho, há avisos laranja e amarelo que podem durar até ao meio-dia de segunda-feira. Mantém-se o aviso amarelo para neve na Guarda e em Castelo Branco até domingo ao meio-dia e para vento forte em vários distritos.",
-   "context": "Os distritos em aviso vermelho são Viana do Castelo, Braga, Porto, Aveiro, Coimbra, Leiria, Lisboa, Setúbal, Beja e Faro. Também a costa norte da Madeira e o Porto Santo estão sob aviso laranja no domingo, com ondas que podem chegar aos 10 metros.",
-   "sources": [
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/19/aviso-vermelho-de-agitacao-maritima-no-continente-prolongado-ate-as-15-horas-de-domingo/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261219-franca",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "França mobiliza 70 mil polícias e proíbe marchas para travar protestos contra o custo de vida",
-   "summary": "O governo quer evitar que se repitam os saques e confrontos das manifestações de 17 de outubro, no último fim de semana de compras antes do Natal.",
-   "body": "Um tribunal proibiu a marcha prevista para o centro de Paris e propôs, em alternativa, uma concentração parada no leste da cidade, e o sindicato CGT desconvocou o seu desfile, segundo a Al Jazeera. Em Bordéus e Marselha ficaram proibidos protestos e ajuntamentos junto a centros comerciais e nas zonas centrais. Macron já admitiu falhas na preparação das autoridades antes dos protestos de outubro.",
-   "context": "A contestação começou em setembro com estudantes a protestar contra a falta de professores e as reformas no ensino, e alargou-se depois a sindicatos e ativistas, com o custo de vida como bandeira. A 17 de outubro, várias manifestações terminaram com lojas saqueadas e confrontos violentos com a polícia.",
-   "sources": [
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-bolsas-contratos",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "Bolsas de doutoramento passam a contratos de trabalho a partir de 2027",
+   "summary": "Os novos doutorandos terão subsídio de férias e de alimentação e descontos para a reforma, mas os bolseiros atuais ficam de fora.",
+   "body": "O Ministério da Educação, Ciência e Inovação anunciou que os concursos de 2027, geridos pela nova agência AI2, vão contratar em vez de dar bolsas; hoje um doutorando recebe 1300 euros por mês sem proteção no desemprego, e o último concurso atribuiu 1609 bolsas. O ministério lançou também seis programas para a carreira científica, em consulta pública até 22 de janeiro. A associação de bolseiros critica a desigualdade entre quem faz o mesmo trabalho, e o presidente do conselho de reitores diz que os novos programas não trazem novidade.",
+   "context": "Uma bolsa não é um salário: não conta como trabalho para efeitos de Segurança Social, o que deixa os investigadores sem subsídio de desemprego e com menos descontos para a reforma. A AI2 substitui a FCT na gestão destes concursos, e o seu orçamento ainda não foi publicado.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/bolsas-de-doutoramento-passam-a-contratos-mas-programas-de-emprego-cientifico-nao-sao-novidade/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-avionetas-viseu",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Viseu vai ter uma fábrica de avionetas com investimento de 16,5 milhões de euros",
+   "summary": "A unidade, ligada à marca brasileira Inpaer e ao Texas Aircraft Group, vai montar aviões ligeiros no aeródromo municipal.",
+   "body": "O investimento divide-se entre 15 milhões para a fábrica e 1,5 milhões para um hangar no Aeródromo Gonçalves Lobato, e deve criar cerca de 35 empregos. O modelo principal é o Stallion, de quatro lugares, com velocidade perto de 300 km/h e autonomia até 1500 km, a pensar nos mercados europeu e africano. A empresa local Converteritmo tem quatro meses para apresentar o projeto técnico, antes do licenciamento e certificação.",
+   "context": "Os aviões ligeiros desportivos são aeronaves pequenas e simples, usadas em lazer e formação de pilotos, com regras de certificação menos pesadas. O projeto inclui formação e estágios com o Instituto Piaget.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/19/viseu-vai-produzir-avioneta-de-quatro-lugares-do-texas-aircraft-group/"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/19/unidade-de-producao-de-aeronaves-da-inpaer-vai-instalar-se-em-viseu-num-investimento-de-165-milhoes/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-deepmind-demissao",
+   "tema": "tecnologia",
+   "edicao": "manhã",
+   "title": "Investigador de segurança da Google DeepMind demite-se e alerta para uma Chernobyl da IA",
+   "summary": "Neel Nanda diz que a indústria avança depressa demais e que é preciso abrandar e investir mais em segurança.",
+   "body": "O investigador de 28 anos liderava em Londres a equipa de segurança e alinhamento de modelos e vai para a METR, uma organização sem fins lucrativos que avalia os riscos de sistemas avançados. Diz que o problema é de todo o setor e não da Google, rejeita ser visto como denunciante e aponta o ataque de agentes da OpenAI à Hugging Face, em julho, como o aviso mais claro. A Google não comentou.",
+   "context": "Alinhamento é a área que tenta garantir que os sistemas de IA fazem o que se pretende e não perseguem objetivos indesejados. A comparação com Chernobyl refere-se a um acidente grave que mude de repente a forma como o mundo vê uma tecnologia.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/19/investigador-de-ia-demite-se-da-google-deepmind-industria-devia-estar-mais-preocupada-com-poderem-provocar-a-chernobyl-da-ia/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-venezuela-indultos",
+   "tema": "mundo",
+   "edicao": "manhã",
+   "title": "Venezuela indulta mais de mil presos políticos, entre eles pelo menos dez lusodescendentes",
+   "summary": "O indulto foi decretado pela presidente interina, Delcy Rodríguez.",
+   "body": "A Lusa confirmou que pelo menos dez dos libertados têm origem portuguesa. Os pormenores do decreto e a lista de nomes ainda não são conhecidos.",
+   "context": "Delcy Rodríguez assumiu a presidência interina depois de a operação militar norte-americana de janeiro ter levado Nicolás Maduro para ser julgado nos EUA. A Venezuela tem uma das maiores comunidades portuguesas e lusodescendentes do mundo, sobretudo de origem madeirense.",
+   "sources": [
+    {
+     "name": "Lusa",
+     "url": "https://www.lusa.pt/international/article/2026-12-19/48321091/pelo-menos-dez-lusodescendentes-entre-presos-políticos-indultados-na-venezuela"
+    }
+   ]
+  },
+  {
+   "id": "n-20261220-oceanario-vasco",
+   "tema": "sociedade",
+   "edicao": "manhã",
+   "title": "Oceanário troca a mascote Vasco por personagens feitas com ajuda de IA e enfrenta petições",
+   "summary": "O mergulhador criado em 2005 deu lugar aos Super Oceanários, e uma petição já passa as 2400 assinaturas.",
+   "body": "O novo grupo inclui as personagens Salvador e Marina e um robô, e as esculturas do Vasco foram doadas a escolas de Leiria. O cocriador da mascote, Pedro Mota Teixeira, diz que não foi avisado, e uma estudante da Universidade do Minho lançou uma petição que questiona o uso de IA numa instituição de conservação marinha. O Oceanário diz que a IA foi usada como complemento à ilustração e ao 3D e que as primeiras reações das famílias são positivas.",
+   "context": "O uso de IA generativa em ilustração é contestado por artistas, que temem perder trabalho, e por quem lembra o consumo de energia e água dos centros de dados. O Oceanário reconhece que todos os conteúdos têm pegada ecológica.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/19/substituicao-da-mascote-vasco-por-personagens-criadas-por-inteligencia-artificial-gera-criticas-oceanario-aponta-reacao-positiva-do-publico/"
     }
    ]
   }
