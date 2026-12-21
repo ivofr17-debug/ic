@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Gera claude/dist.html: a versão da IC que vive dentro do Claude, com os dados de data/ embutidos.
-As imagens do radar cultural (images/cultura/) entram como data: URI, porque a página do Claude
+As imagens do radar cultural (images/cultura/) e das obras (images/obras/) entram como data: URI, porque a página do Claude
 não carrega imagens de outros sites.
 Uso (a partir da raiz do repositório): python3 claude/build.py"""
 import base64, json, pathlib
@@ -9,7 +9,7 @@ def load(f, default=None):
     p = root / "data" / f
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 data = {"news": load("news.json"), "weekly": load("weekly.json"), "ciencia": load("ciencia.json"), "cultura": load("cultura.json")}
-for item in (data["cultura"] or {}).get("items", []):
+for item in (data["cultura"] or {}).get("items", []) + (data["weekly"] or {}).get("obras", []):
     img = item.get("image") or ""
     f = (root / img).resolve()
     if img and not img.startswith(("http:", "https:")) and f.is_relative_to(root) and f.suffix.lower() in (".jpg", ".jpeg") and f.exists():

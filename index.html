@@ -387,9 +387,11 @@
       <p class="lead">A obra de hoje ainda não chegou.</p></main>`;
     const open = !!progress.obraAberta[o.id];
     const link = o.link && safeUrl(o.link.url);
+    // imagem guardada no repositório (images/obras/…) ou endereço https direto
+    const img = o.image && !/^[a-z]+:/i.test(o.image) && !o.image.startsWith("/") ? o.image : safeUrl(o.image);
     return `<main class="screen">${head("Obra do dia")}
-      ${o.image && safeUrl(o.image)
-        ? `<img class="art" src="${esc(safeUrl(o.image))}" alt="${esc(o.title)}, ${esc(o.author)}" loading="lazy">`
+      ${img
+        ? `<img class="art" src="${esc(img)}" alt="${esc(o.title)}, ${esc(o.author)}" loading="lazy">`
         : `<div class="img-ph" aria-hidden="true">${esc(o.title.split(" ").slice(-1)[0])}</div>`}
       ${link ? `<div class="links"><a href="${esc(link)}" target="_blank" rel="noopener">${esc(o.link.label || "Ver a obra")} ${ico.out}</a></div>` : ""}
       <p style="margin:14px 0 0"><span class="kind">${esc(o.kind)}</span></p>
