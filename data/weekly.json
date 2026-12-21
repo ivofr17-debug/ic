@@ -147,40 +147,40 @@
  ],
  "aprende": [
   {
-   "id": "a-subsidio-natal",
-   "serie": "Dinheiro de fim de ano",
+   "id": "a-mar-salgado",
+   "serie": "",
    "part": 1,
-   "total": 3,
+   "total": 1,
    "minutes": 2,
-   "title": "O subsídio de Natal é obrigatório e tem prazo: 15 de dezembro",
-   "body": "No setor privado, o Código do Trabalho (artigo 263.º) obriga a pagar um subsídio de Natal igual a um mês de retribuição até 15 de dezembro. No ano em que entras ou sais da empresa, recebes só a parte proporcional ao tempo trabalhado.",
-   "example_label": "Exemplo (números simplificados)",
-   "example": "Começas a trabalhar a 1 de julho com 1200 € de salário base. Em dezembro recebes metade: 600 € de subsídio, antes dos descontos.",
-   "note": "O subsídio também desconta para a Segurança Social e tem retenção de IRS própria, calculada à parte do salário do mês."
+   "title": "O mar é salgado porque os rios lhe levam sal há milhões de anos",
+   "body": "A chuva é ligeiramente ácida e vai dissolvendo minerais das rochas. Os rios levam esses sais até ao mar. A água do mar evapora-se e volta a cair como chuva doce, mas o sal fica lá — e acumula-se.",
+   "example_label": "Exemplo",
+   "example": "Um litro de água do mar tem cerca de 35 g de sais dissolvidos, a maior parte cloreto de sódio. No mar Morto, onde a evaporação é enorme e não há saída, há quase dez vezes mais: por isso se flutua sem esforço.",
+   "note": "Os rios também levam sal, mas tão pouco que não se sente o sabor: a diferença está em o mar ser o fim da linha, onde o sal se vai juntando."
   },
   {
-   "id": "a-efatura",
-   "serie": "Dinheiro de fim de ano",
-   "part": 2,
-   "total": 3,
+   "id": "a-dedos-enrugados",
+   "serie": "",
+   "part": 1,
+   "total": 1,
    "minutes": 2,
-   "title": "As faturas que pedes com NIF só contam no IRS se estiverem bem classificadas",
-   "body": "Durante o ano, as faturas com o teu NIF vão parar ao portal e-fatura. Algumas ficam «pendentes» porque o comerciante tem várias atividades e as Finanças não sabem se a despesa foi de saúde, educação ou outra coisa. Tens até ao fim de fevereiro do ano seguinte para as validar.",
+   "title": "Os dedos enrugam na água por ordem dos nervos, não por absorverem água",
+   "body": "Durante muito tempo pensou-se que a pele inchava com a água. Afinal, as rugas aparecem porque o sistema nervoso simpático contrai os vasos sanguíneos da ponta dos dedos, o volume por baixo da pele diminui e a pele dobra-se.",
    "example_label": "Exemplo",
-   "example": "Compras óculos numa ótica que também vende acessórios. Se a fatura ficar pendente e não a classificares como saúde, passa para as despesas gerais e familiares, que têm um limite de 250 € de dedução.",
-   "note": "Em 2026, o prazo para as faturas de 2025 foi 2 de março, porque 28 de fevereiro calhou a um sábado."
+   "example": "Se o nervo de um dedo estiver lesionado, esse dedo não enruga dentro de água. Há médicos que usam este «teste da imersão» como sinal simples de função nervosa.",
+   "note": "Uma das hipóteses para a utilidade das rugas é darem melhor aderência a objetos molhados, como os sulcos de um pneu."
   },
   {
-   "id": "a-salario-minimo",
-   "serie": "Dinheiro de fim de ano",
-   "part": 3,
-   "total": 3,
+   "id": "a-mudanca-hora",
+   "serie": "",
+   "part": 1,
+   "total": 1,
    "minutes": 2,
-   "title": "Quem decide o salário mínimo é o Governo, por decreto-lei",
-   "body": "O salário mínimo nacional não é votado no Parlamento: é fixado todos os anos pelo Governo num decreto-lei, normalmente depois de negociar com os sindicatos e as associações patronais na Concertação Social. Para 2027, o Conselho de Ministros de 16 de dezembro de 2026 aprovou 970 € por mês, a partir de 1 de janeiro.",
+   "title": "A mudança da hora é decidida em Bruxelas, não em Lisboa",
+   "body": "Na União Europeia, todos os países mudam a hora no mesmo dia: adiantam uma hora no último domingo de março e atrasam-na no último domingo de outubro. Portugal escolhe o fuso em que está, mas não as datas da mudança.",
    "example_label": "Exemplo",
-   "example": "970 € é o valor bruto mensal, pago 14 vezes por ano. Ao fim do ano dá 13 580 € brutos, antes dos 11% para a Segurança Social.",
-   "note": "Nenhum contrato a tempo inteiro pode pagar menos do que este valor, mesmo que o trabalhador aceite."
+   "example": "No último domingo de outubro, às 2h da manhã voltam a ser 1h: dormes mais uma hora. Em março perdes essa hora.",
+   "note": "Em 2019 o Parlamento Europeu votou para acabar com a mudança da hora, mas os países nunca chegaram a acordo, por isso tudo continua igual."
   },
   {
    "id": "a-natal-25",
@@ -195,16 +195,16 @@
    "note": "Durante séculos, a festa religiosa mais importante do ano não foi o Natal, mas a Páscoa."
   },
   {
-   "id": "a-tribunal-constitucional",
+   "id": "a-rasto-avioes",
    "serie": "",
    "part": 1,
    "total": 1,
    "minutes": 2,
-   "title": "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
-   "body": "O Tribunal Constitucional verifica se as leis respeitam a Constituição. Pode fazê-lo antes de a lei ser promulgada, a pedido do Presidente da República, ou depois, quando a questão surge num processo ou é pedida por certas entidades. Tem 13 juízes: 10 eleitos pela Assembleia da República por maioria de dois terços e 3 escolhidos pelos próprios juízes eleitos.",
+   "title": "O rasto branco dos aviões é uma nuvem feita pelo próprio avião",
+   "body": "Os motores libertam vapor de água quente. A 10 km de altitude o ar está a cerca de −50 °C, e esse vapor congela quase de imediato em minúsculos cristais de gelo, à volta das partículas do escape. É, literalmente, uma nuvem fininha.",
    "example_label": "Exemplo",
-   "example": "O Parlamento aprova uma lei e o Presidente tem dúvidas. Envia-a ao Tribunal Constitucional; se este a considerar inconstitucional, o Presidente tem de a vetar e a lei volta à Assembleia.",
-   "note": "Cada juiz cumpre um mandato de 9 anos, que não pode ser renovado — para não ter de agradar a ninguém para ficar."
+   "example": "Num dia seco, o rasto desaparece em segundos. Num dia húmido em altitude, fica no céu durante horas e espalha-se — é muitas vezes sinal de que o tempo vai mudar.",
+   "note": "É o mesmo fenómeno do bafo que vês quando expiras num dia frio."
   },
   {
    "id": "a-fogo-artificio",
@@ -405,7 +405,11 @@
    "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
    "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
    "As cores do fogo de artifício vêm de metais diferentes",
-   "Nem todos os anos divisíveis por 4 são bissextos"
+   "Nem todos os anos divisíveis por 4 são bissextos",
+   "O mar é salgado porque os rios lhe levam sal há milhões de anos",
+   "Os dedos enrugam na água por ordem dos nervos, não por absorverem água",
+   "A mudança da hora é decidida em Bruxelas, não em Lisboa",
+   "O rasto branco dos aviões é uma nuvem feita pelo próprio avião"
   ]
  }
 }
