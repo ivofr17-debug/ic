@@ -1,132 +1,98 @@
 {
- "date": "2026-12-20",
- "updated_at": "2026-12-20T19:08:59+00:00",
+ "date": "2026-12-21",
+ "updated_at": "2026-12-21T06:11:50+00:00",
  "items": [
   {
-   "id": "n-20261220-franca-protestos",
+   "id": "n-20261221-cuba-raul-castro",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Protestos contra o custo de vida em França acabam com 662 detidos",
-   "summary": "Cerca de 73 mil pessoas saíram à rua no sábado, perante 70 mil polícias e proibições de marchas em várias cidades.",
-   "body": "Segundo o Ministério do Interior, citado pela Reuters, houve manifestações em Paris, Marselha e Lyon, com 5500 pessoas na capital; a polícia usou gás lacrimogéneo e houve barricadas improvisadas e árvores de Natal derrubadas perto da Praça da República, mas sem violência grave nem pilhagens. O ministro Laurent Nuñez falou em missão cumprida, mas promete manter a vigilância.",
-   "context": "O movimento começou em setembro com estudantes a exigir mais professores e melhores escolas e alargou-se ao custo de vida e à austeridade, com o apoio de sindicatos. As autoridades quiseram evitar a repetição de 17 de outubro, quando houve pilhagens e confrontos, e o próprio Macron admitiu falhas nessa altura.",
-   "sources": [
-    {
-     "name": "Reuters (The Spokesman-Review)",
-     "url": "https://www.spokesman.com/stories/2026/dec/19/police-arrest-hundreds-as-anti-government-protests/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests"
-    }
-   ]
-  },
-  {
-   "id": "n-20261220-bolsas-contratos",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Bolsas de doutoramento passam a contratos de trabalho a partir de 2027",
-   "summary": "Os novos doutorandos terão subsídio de férias e de alimentação e descontos para a reforma, mas os bolseiros atuais ficam de fora.",
-   "body": "O Ministério da Educação, Ciência e Inovação anunciou que os concursos de 2027, geridos pela nova agência AI2, vão contratar em vez de dar bolsas; hoje um doutorando recebe 1300 euros por mês sem proteção no desemprego, e o último concurso atribuiu 1609 bolsas. O ministério lançou também seis programas para a carreira científica, em consulta pública até 22 de janeiro. A associação de bolseiros critica a desigualdade entre quem faz o mesmo trabalho, e o presidente do conselho de reitores diz que os novos programas não trazem novidade.",
-   "context": "Uma bolsa não é um salário: não conta como trabalho para efeitos de Segurança Social, o que deixa os investigadores sem subsídio de desemprego e com menos descontos para a reforma. A AI2 substitui a FCT na gestão destes concursos, e o seu orçamento ainda não foi publicado.",
+   "title": "Embaixador dos EUA na ONU admite que Raúl Castro possa ser detido como Maduro",
+   "summary": "Mike Waltz disse que a acusação contra o antigo líder cubano cabe na lei norte-americana e no direito internacional, e que a decisão será de Trump.",
+   "body": "Numa entrevista à CBS, Waltz sublinhou que as opções sobre Cuba não se limitam à via militar e comparou o caso à operação de janeiro em Caracas, que levou Nicolás Maduro a julgamento em Nova Iorque. Trump disse na sexta-feira que algo muito dramático acontecerá em Cuba no prazo de dois anos, sem confirmar uma operação militar. Washington promete manter a pressão económica e diplomática sobre Havana.",
+   "context": "Em maio, o Departamento de Justiça acusou Raúl Castro pela morte de quatro aviadores da organização Hermanos al Rescate, abatidos em 1996. Na véspera, o Presidente cubano tinha ameaçado com um inferno na Terra qualquer país que atacasse a ilha.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/especiais/bolsas-de-doutoramento-passam-a-contratos-mas-programas-de-emprego-cientifico-nao-sao-novidade/"
+     "url": "https://observador.pt/2026/12/20/onu-embaixador-dos-estados-unidos-da-a-entender-que-raul-castro-pode-vir-a-ser-detido-como-nicolas-maduro/"
     }
    ]
   },
   {
-   "id": "n-20261220-avionetas-viseu",
-   "tema": "economia",
+   "id": "n-20261221-jornalista-detido",
+   "tema": "nacional",
    "edicao": "manhã",
-   "title": "Viseu vai ter uma fábrica de avionetas com investimento de 16,5 milhões de euros",
-   "summary": "A unidade, ligada à marca brasileira Inpaer e ao Texas Aircraft Group, vai montar aviões ligeiros no aeródromo municipal.",
-   "body": "O investimento divide-se entre 15 milhões para a fábrica e 1,5 milhões para um hangar no Aeródromo Gonçalves Lobato, e deve criar cerca de 35 empregos. O modelo principal é o Stallion, de quatro lugares, com velocidade perto de 300 km/h e autonomia até 1500 km, a pensar nos mercados europeu e africano. A empresa local Converteritmo tem quatro meses para apresentar o projeto técnico, antes do licenciamento e certificação.",
-   "context": "Os aviões ligeiros desportivos são aeronaves pequenas e simples, usadas em lazer e formação de pilotos, com regras de certificação menos pesadas. O projeto inclui formação e estágios com o Instituto Piaget.",
+   "title": "Detenção de um repórter da CMTV pela PJ gera críticas da oposição e dos jornalistas",
+   "summary": "O repórter de imagem foi detido em Cascais por alegada desobediência, enquanto filmava a investigação a um assalto à mão armada.",
+   "body": "A Polícia Judiciária diz que o deteve em flagrante durante a inspeção ao local do crime; a comissão da carteira profissional de jornalista diz que não havia perímetro de segurança montado. O secretário-geral do PS, José Luís Carneiro, considerou a detenção inaceitável num Estado de direito, o Chega criticou o silêncio do primeiro-ministro e admite chamar ao Parlamento o ministro Luís Neves, tal como o Livre, e o Bloco enviou perguntas ao Governo. A ERC vai averiguar e o sindicato dos inspetores da PJ diz que, havendo dúvidas, as entidades competentes devem esclarecê-las.",
+   "context": "O crime de desobediência aplica-se a quem não cumpre uma ordem legítima de uma autoridade; a questão é saber se a ordem dada ao repórter era legítima. A liberdade de imprensa é protegida pela Constituição, mas não dá direito a entrar em zonas delimitadas de investigação criminal.",
    "sources": [
     {
      "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/19/viseu-vai-produzir-avioneta-de-quatro-lugares-do-texas-aircraft-group/"
+     "url": "https://eco.sapo.pt/2026/12/20/detencao-de-jornalista-da-cmtv-e-inaceitavel/"
     },
     {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/19/unidade-de-producao-de-aeronaves-da-inpaer-vai-instalar-se-em-viseu-num-investimento-de-165-milhoes/"
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/20/chega-critica-silencio-de-montenegro-sobre-detencao-de-jornalista/"
     }
    ]
   },
   {
-   "id": "n-20261220-deepmind-demissao",
+   "id": "n-20261221-euribor",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Euribor a seis meses chega ao valor mais alto em mais de dois anos",
+   "summary": "A taxa subiu para 3,159% e o INE divulga esta semana os juros do crédito à habitação de novembro.",
+   "body": "Em outubro, a taxa de juro implícita nos créditos à habitação tinha subido pelo quinto mês seguido, para 3,231%. Esta semana o Banco de Portugal apresenta novas projeções económicas e as bolsas fecham mais cedo por causa do Natal.",
+   "context": "A Euribor é a taxa a que os bancos da zona euro se emprestam dinheiro e serve de base à prestação da maioria dos créditos à habitação em Portugal; tem subido com os aumentos de juros do BCE. A taxa implícita é a média dos juros efetivamente pagos por todos os contratos, por isso reage mais devagar do que a Euribor.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/20/eco-da-semana-projecoes-do-banco-de-portugal-o-santa-rally-e-o-oe2027/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-china-ia-organizacao",
    "tema": "tecnologia",
    "edicao": "manhã",
-   "title": "Investigador de segurança da Google DeepMind demite-se e alerta para uma Chernobyl da IA",
-   "summary": "Neel Nanda diz que a indústria avança depressa demais e que é preciso abrandar e investir mais em segurança.",
-   "body": "O investigador de 28 anos liderava em Londres a equipa de segurança e alinhamento de modelos e vai para a METR, uma organização sem fins lucrativos que avalia os riscos de sistemas avançados. Diz que o problema é de todo o setor e não da Google, rejeita ser visto como denunciante e aponta o ataque de agentes da OpenAI à Hugging Face, em julho, como o aviso mais claro. A Google não comentou.",
-   "context": "Alinhamento é a área que tenta garantir que os sistemas de IA fazem o que se pretende e não perseguem objetivos indesejados. A comparação com Chernobyl refere-se a um acidente grave que mude de repente a forma como o mundo vê uma tecnologia.",
+   "title": "China põe a funcionar uma organização mundial de IA com 38 países, sem nenhum do G7 ou da UE",
+   "summary": "Com sede em Xangai, a nova organização promete ajudar os membros a criar os seus próprios modelos de inteligência artificial.",
+   "body": "Entre os fundadores estão o Brasil, Cuba, a Venezuela, a Nicarágua e a Rússia; a lista completa não foi divulgada. Pequim promete financiamento, formação e acesso a um sistema meteorológico baseado em IA, mas sem montantes definidos, e o chefe da diplomacia chinesa, Wang Yi, diz que a organização deve complementar a ONU.",
+   "context": "Os EUA restringem a venda de processadores avançados à China, e Pequim responde promovendo alternativas próprias e modelos de código aberto, como os da DeepSeek. Um modelo soberano é um sistema de IA treinado e controlado por um país, para não depender de empresas estrangeiras.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/19/investigador-de-ia-demite-se-da-google-deepmind-industria-devia-estar-mais-preocupada-com-poderem-provocar-a-chernobyl-da-ia/"
+     "url": "https://observador.pt/2026/12/20/organizacao-multilateral-de-ia-impulsionada-pela-china-entra-em-funcionamento/"
     }
    ]
   },
   {
-   "id": "n-20261220-venezuela-indultos",
-   "tema": "mundo",
-   "edicao": "manhã",
-   "title": "Venezuela indulta mais de mil presos políticos, entre eles pelo menos dez lusodescendentes",
-   "summary": "O indulto foi decretado pela presidente interina, Delcy Rodríguez.",
-   "body": "A Lusa confirmou que pelo menos dez dos libertados têm origem portuguesa. Os pormenores do decreto e a lista de nomes ainda não são conhecidos.",
-   "context": "Um indulto é um perdão da pena decidido pelo poder político, que liberta o preso sem anular a condenação. A Venezuela tem uma grande comunidade de origem portuguesa, por isso as libertações são acompanhadas de perto pela diplomacia portuguesa.",
-   "sources": [
-    {
-     "name": "Lusa",
-     "url": "https://www.lusa.pt/international/article/2026-12-19/48321091/pelo-menos-dez-lusodescendentes-entre-presos-políticos-indultados-na-venezuela"
-    }
-   ]
-  },
-  {
-   "id": "n-20261220-oceanario-vasco",
+   "id": "n-20261221-queixas-redes-sociais",
    "tema": "sociedade",
    "edicao": "manhã",
-   "title": "Oceanário troca a mascote Vasco por personagens feitas com ajuda de IA e enfrenta petições",
-   "summary": "O mergulhador criado em 2005 deu lugar aos Super Oceanários, e uma petição já passa as 2400 assinaturas.",
-   "body": "O novo grupo inclui as personagens Salvador e Marina e um robô, e as esculturas do Vasco foram doadas a escolas de Leiria. O cocriador da mascote, Pedro Mota Teixeira, diz que não foi avisado, e uma estudante da Universidade do Minho lançou uma petição que questiona o uso de IA numa instituição de conservação marinha. O Oceanário diz que a IA foi usada como complemento à ilustração e ao 3D e que as primeiras reações das famílias são positivas.",
-   "context": "O uso de IA generativa em ilustração é contestado por artistas, que temem perder trabalho, e por quem lembra o consumo de energia e água dos centros de dados. O Oceanário reconhece que todos os conteúdos têm pegada ecológica.",
+   "title": "Utilizadores ganham 74% das queixas analisadas contra as redes sociais",
+   "summary": "Um centro de recurso europeu recebeu cerca de 43 mil queixas num ano, o triplo do anterior, sobretudo contra o Facebook e o Instagram.",
+   "body": "O Appeals Centre Europe, criado ao abrigo da Lei dos Serviços Digitais da UE, reviu cerca de 5000 casos e deu razão ao utilizador em 74%, contra 59% no ano anterior. Quase metade dos pedidos era para reverter suspensões de conta e mais de um terço para remover conteúdos; entre abril e setembro, o tema principal foram burlas com IA, muitas com deepfakes. A Google foi a menos cooperante: de mais de 850 elementos pedidos, enviou dois.",
+   "context": "A Lei dos Serviços Digitais obriga as grandes plataformas a dar aos utilizadores formas de contestar decisões de moderação, incluindo organismos independentes fora dos tribunais. As decisões destes organismos não são vinculativas, mas pressionam as plataformas a justificar o que fazem.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/19/substituicao-da-mascote-vasco-por-personagens-criadas-por-inteligencia-artificial-gera-criticas-oceanario-aponta-reacao-positiva-do-publico/"
+     "url": "https://observador.pt/2026/12/20/queixas-contra-redes-sociais-triplicaram-em-2026-organizacao-independente-da-razao-a-74-dos-pedidos-apresentados-pelos-utilizadores/"
     }
    ]
   },
   {
-   "id": "n-20261220-berlim",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Polícia de Berlim detém jovem suspeito de planear atentado num mercado de Natal",
-   "summary": "O homem, de 23 anos, tem ligações ao extremismo islâmico e já estava sob vigilância desde o verão.",
-   "body": "Foi detido entre sexta-feira e sábado por violar as condições da liberdade condicional, depois de ter visitado vários mercados de Natal que estava proibido de frequentar, segundo a Lusa no Observador. Um juiz decretou a detenção preventiva até 25 de dezembro, o máximo de sete dias que a lei de Berlim permite neste regime. Segundo o jornal Die Zeit, citado pela Lusa, é sírio e simpatizante do Estado Islâmico.",
-   "context": "A detenção coincide com os 10 anos do ataque com um camião ao mercado de Natal de Breitscheidplatz, em Berlim, e com os dois anos do atropelamento em Magdeburgo, que fez seis mortos. A Alemanha está em alerta máximo e o chanceler Friedrich Merz garante que o Governo está a fazer tudo para manter os mercados seguros.",
+   "id": "n-20261221-afeganistao-bancos",
+   "tema": "mundo",
+   "edicao": "manhã",
+   "title": "Talibãs acabam com os limites aos levantamentos nos bancos afegãos ao fim de cinco anos",
+   "summary": "As restrições vinham da corrida aos bancos que se seguiu ao regresso dos talibãs ao poder, em 2021.",
+   "body": "O anúncio foi feito no domingo por um porta-voz adjunto, que disse também que seis bancos receberam licenças de banca totalmente islâmica. Até agora, quem tinha poupanças depositadas antes de 2021 só as podia levantar aos poucos.",
+   "context": "Os EUA congelaram cerca de 7 mil milhões de dólares das reservas do banco central afegão e os bancos do país ficaram fora do sistema internacional de transferências SWIFT. Na banca islâmica não se cobram juros, e os lucros vêm de partilha de risco ou de margens sobre bens.",
    "sources": [
     {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/20/policia-de-berlim-detem-suspeito-de-planear-atentado-contra-mercado-de-natal/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261220-teerao",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Explosão de um carro perto de Teerão mata um especialista técnico e o motorista",
-   "summary": "Agências iranianas falam num alvo deliberado, mas não há confirmação oficial de que tenha sido um assassinato.",
-   "body": "O carro explodiu no domingo em Safadasht, a cerca de 65 quilómetros a oeste de Teerão, e o fogo passou para outro veículo, segundo a Al Jazeera. A agência Tasnim diz que a vítima era um especialista sénior de uma empresa tecnológica e a Fars que dirigia uma empresa privada de trabalho técnico especializado, sem que nenhuma o identifique. A justiça iraniana abriu uma investigação e ninguém foi oficialmente apontado como responsável.",
-   "context": "O Irão está em guerra com os EUA e Israel desde o fim de fevereiro, e Teerão tem culpado Israel por uma série de assassinatos de cientistas e técnicos iranianos durante o conflito. Entre 2010 e 2020 vários cientistas iranianos já tinham sido mortos em ataques semelhantes.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/20/talibas-levantam-restricoes-a-levantamentos-em-bancos-afegaos-apos-cinco-anos/"
     }
    ]
   }
