@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "updated_at": "2026-12-21T06:11:50+00:00",
+ "updated_at": "2026-12-21T19:09:01+00:00",
  "items": [
   {
    "id": "n-20261221-cuba-raul-castro",
@@ -93,6 +93,51 @@
     {
      "name": "Observador",
      "url": "https://observador.pt/2026/12/20/talibas-levantam-restricoes-a-levantamentos-em-bancos-afegaos-apos-cinco-anos/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-bdp",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Banco de Portugal melhora previsões e já conta com excedente orçamental em 2026",
+   "summary": "A economia deve crescer 2,4% este ano e 1,9% em 2027, mas o banco avisa que a despesa pública está a subir depressa.",
+   "body": "No boletim de dezembro, o Banco de Portugal subiu em 0,1 pontos as previsões de crescimento e aponta para um excedente de 0,1% do PIB em 2026, contra o défice de 0,2% que previa em junho, segundo o Observador. Para 2027 prevê um défice de 0,1% e inflação de 2,6%, acima dos 2,4% estimados antes. O banco alerta que o forte aumento da despesa e as medidas permanentes aprovadas são um risco se a economia abrandar, numa altura em que o país terá mais gastos com defesa e envelhecimento.",
+   "context": "Estas previsões contam com o Orçamento de 2027, que inclui medidas impostas pela oposição e que o Presidente ainda tem de promulgar, vetar ou enviar para o Tribunal Constitucional até ao Natal. O Ministério das Finanças estimou em novembro que essas medidas levariam a um défice de 0,2% em 2027.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/21/banco-de-portugal-melhora-previsoes-para-o-crescimento-e-contas-do-estado-mas-alerta-para-aumento-da-despesa-publica/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-mers",
+   "tema": "saúde",
+   "edicao": "tarde",
+   "title": "China comunica à OMS três casos de MERS em Urumqi, sem origem conhecida",
+   "summary": "Uma das doentes, de 79 anos, morreu; nenhum dos três teve contacto com camelos nem viajou.",
+   "body": "Os casos foram confirmados em laboratório na capital da região de Xinjiang e todos os doentes tinham mais de 50 anos e doenças prévias; os outros dois, de 54 e 83 anos, foram internados, segundo a Al Jazeera. A OMS diz que a fonte de infeção continua por apurar, porque não há ligação entre os três nem contacto com camelos ou com outros doentes. Não foram encontrados casos secundários nem novos casos desde então.",
+   "context": "A MERS é causada por um coronavírus identificado em 2012 na Arábia Saudita, transmite-se sobretudo dos dromedários para as pessoas e entre humanos espalha-se sobretudo em hospitais. A China só tinha registado um caso, importado, em 2015, ligado a um surto hospitalar na Coreia do Sul.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who"
+    }
+   ]
+  },
+  {
+   "id": "n-20261221-pj",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "PJ abre averiguação interna à detenção do repórter da CMTV e admite medidas disciplinares",
+   "summary": "O diretor Carlos Cabreiro afasta, para já, a suspensão do inspetor envolvido.",
+   "body": "A Polícia Judiciária está a rever os procedimentos usados na detenção do repórter de imagem João Beirão, a 18 de dezembro em Cascais, segundo o Observador. Em paralelo, o caso segue num inquérito por alegada desobediência: a detenção e as apreensões foram validadas, mas o repórter ainda não foi ouvido. A ministra da Justiça, Rita Alarcão Júdice, disse que a liberdade de imprensa é fundamental mas não absoluta e que está disponível para explicar o caso no Parlamento.",
+   "context": "O repórter foi detido quando filmava a investigação a um assalto à mão armada, o que levou o Sindicato dos Jornalistas e vários partidos a criticar a atuação policial. O Bloco de Esquerda pediu a audição da ministra e do diretor da PJ, e a ERC também está a averiguar.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/21/policia-judiciaria-avalia-internamente-detencao-de-jornalista-e-nao-descarta-medidas-disciplinares/"
     }
    ]
   }
