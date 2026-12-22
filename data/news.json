@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-22T06:13:32+00:00",
+ "updated_at": "2026-12-22T19:10:02+00:00",
  "items": [
   {
    "id": "n-20261222-chips-senado",
@@ -93,6 +93,40 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    }
+   ]
+  },
+  {
+   "id": "n-20261222-cgd",
+   "tema": "economia",
+   "edicao": "tarde",
+   "title": "Caixa repõe o site depois do ciberataque, mas a aplicação ainda está a voltar aos poucos",
+   "summary": "Cerca de 2,6 milhões de clientes ficaram sem acesso aos canais digitais, e o Governo reuniu o conselho de cibersegurança.",
+   "body": "O site já funciona e a aplicação e o homebanking estão a ser repostos de forma gradual, sem data firme para a normalidade total, segundo o ECO; a maioria das operações nos balcões está disponível e os cartões continuam a funcionar. O banco garante que o património dos clientes não foi afetado e que não há indícios de dados comprometidos, mas não se sabe quem atacou nem com que objetivo. O ministro António Leitão Amaro, que preside ao Conselho Superior de Segurança do Ciberespaço, falou de um momento muito perigoso no ciberespaço.",
+   "context": "O Centro Nacional de Cibersegurança foi notificado a 20 de dezembro e trabalha com a CGD e o CERT.PT, e previa a reposição dos serviços até quarta-feira. A Caixa e o CNCS alertam para tentativas de fraude: o banco nunca pede códigos, palavras-passe ou dados de cartões por SMS, email ou telefone.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/22/ciberataque-a-caixa-geral-de-depositos-o-que-ja-se-sabe-e-o-que-ainda-falta-saber/"
+    },
+    {
+     "name": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/ciberataque-a-cgd-caixa-retoma-progressivamente-a-disponibilizacao-dos-seus-servicos_n1787160"
+    }
+   ]
+  },
+  {
+   "id": "n-20261222-libano",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Macron propõe nova força multinacional no Líbano para quando saírem os capacetes azuis",
+   "summary": "No fim de uma visita de dois dias, o Presidente francês esteve com Joseph Aoun e avisou para o risco de um vazio de segurança no sul.",
+   "body": "Macron disse que França está a discutir com outros países uma força para apoiar o exército libanês depois da retirada da UNIFIL, e que só enviará tropas se o enquadramento for claro, segundo a Al Jazeera. Pediu também a Israel que retire gradualmente as tropas que mantém no sul do Líbano e ao Hezbollah que entregue as armas ao Estado. O Hezbollah rejeita qualquer força multinacional e diz que a trataria como ocupante, e Israel tem reservas quanto a tropas francesas.",
+   "context": "A UNIFIL está no sul do Líbano desde 1978, com cerca de 7500 militares, 600 deles franceses, e o Conselho de Segurança decidiu a sua retirada gradual em 2027, depois de os EUA e Israel se oporem a prolongar a missão. O Líbano vive um braço de ferro entre o governo e o Hezbollah, que recusa desarmar-se.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon"
     }
    ]
   }
