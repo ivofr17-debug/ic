@@ -1,31 +1,31 @@
 {
- "updated": "18 dez",
+ "updated": "22 dez",
  "items": [
   {
-   "id": "c-oseltamivir-uci",
-   "journal": "The Lancet",
-   "date": "17 dez 2026",
-   "title": "Tamiflu não ajudou doentes com gripe em cuidados intensivos e pode até ter aumentado a mortalidade",
-   "pergunta": "O oseltamivir (Tamiflu), um antiviral que impede o vírus da gripe de sair das células infetadas, melhora a sobrevivência de doentes com gripe internados em cuidados intensivos?",
-   "desenho": "Ensaio aleatorizado aberto, dentro da plataforma internacional REMAP-CAP, que testa vários tratamentos ao mesmo tempo e usa estatística bayesiana (calcula a probabilidade de um tratamento ser melhor ou pior à medida que os dados chegam). Comparou 5 dias de oseltamivir, 10 dias ou nenhum antiviral; o recrutamento parou quando o fármaco atingiu o limiar pré-definido de inferioridade.",
-   "participantes": "442 doentes críticos com 12 ou mais anos e gripe confirmada, recrutados entre 2020 e março de 2026 em hospitais de mais de 20 países (162 com 5 dias, 156 com 10 dias e 124 sem antiviral).",
-   "resultado": "Mortalidade aos 90 dias: 13,7% sem antiviral, 19,8% com 5 dias e 19,4% com 10 dias. Odds ratio ajustado de 2,13 (intervalo credível 95% 1,03–4,52) e 2,17 (1,05–4,64), com probabilidade de dano de cerca de 98% para ambas as durações. Números do resumo da versão preliminar; a equipa indica que os valores finais foram atualizados.",
-   "limitacao": "Ensaio aberto e relativamente pequeno, e os resultados só se aplicam a doentes críticos em cuidados intensivos, não à gripe em casa nem a doentes internados fora da UCI.",
-   "importa": "O oseltamivir é dado por rotina a doentes graves com base em estudos em doentes menos graves, e este é o primeiro ensaio aleatorizado a pôr essa prática em causa em plena época de gripe.",
-   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02249-X/fulltext"
+   "id": "c-gelados-anestesia",
+   "journal": "BMJ",
+   "date": "15 dez 2026",
+   "title": "Um gelado de laranja depois da anestesia não acelera a recuperação, mas pode reduzir os antieméticos",
+   "pergunta": "Oferecer um gelado de gelo (picolé) aos doentes no recobro, a sala onde se acorda da anestesia, encurta o tempo até terem alta dessa sala?",
+   "desenho": "Ensaio aleatorizado por clusters (em vez de sortear doentes, sortearam-se dias: em 55 dias havia gelado, em 53 não), com avaliação cega, numa unidade de recobro de 25 camas de um hospital universitário alemão. Publicado na edição de Natal do BMJ.",
+   "participantes": "3220 doentes com 2 ou mais anos, operados entre julho de 2025 e janeiro de 2026.",
+   "resultado": "Sem diferença no tempo até à decisão de alta do recobro: mediana de 92 contra 90 minutos (diferença média ajustada de 1,4 minutos). Nos dias com gelado usaram-se um pouco menos antieméticos (medicamentos contra náuseas e vómitos), mas o efeito sobre as náuseas foi incerto; dor, analgésicos e delírio foram semelhantes.",
+   "limitacao": "Um só centro e um só sabor; os autores não sabem se o menor uso de antieméticos se deve ao frio na boca ou apenas ao conforto de um mimo.",
+   "importa": "Mesmo uma pergunta com humor pode ser testada com rigor, e o ensaio mostra como se distingue o resultado principal de um sinal secundário que precisa de confirmação.",
+   "url": "https://bmjgroup.com/ice-lollies-after-anaesthesia-not-linked-to-faster-recovery-time/"
   },
   {
-   "id": "c-bcg-bexiga",
-   "journal": "JAMA",
-   "date": "14 dez 2026",
-   "title": "Estirpe japonesa de BCG é tão eficaz como a habitual no cancro da bexiga, e a vacina prévia na pele não ajuda",
-   "pergunta": "No cancro da bexiga superficial de alto grau, a estirpe Tokyo da BCG (uma bactéria viva atenuada instilada na bexiga para estimular o sistema imunitário) é pelo menos tão boa como a estirpe TICE, usada nos EUA? E dar antes uma dose de BCG na pele («priming») melhora a resposta?",
-   "desenho": "Ensaio de fase 3 aleatorizado e aberto, em 70 centros dos EUA, de não inferioridade (testa se um tratamento não é pior do que outro além de uma margem definida). Três grupos: BCG Tokyo na bexiga com ou sem priming intradérmico, ou BCG TICE na bexiga.",
-   "participantes": "984 doentes elegíveis, nunca tratados com BCG, com cancro da bexiga não músculo-invasivo de alto grau e teste da tuberculina (PPD) negativo, recrutados entre 2017 e 2020.",
-   "resultado": "Com seguimento mediano de 4,6 anos, recorrência de alto grau ou morte em 32% com Tokyo, 33% com Tokyo + priming e 39% com TICE. Tokyo foi não inferior (HR 0,82; IC 95,8% 0,63–1,08) e o priming não trouxe benefício (HR 1,00; 0,76–1,33). Efeitos adversos graves (grau 3–4) mais frequentes com Tokyo: 10,8% contra 6,4%.",
-   "limitacao": "Ensaio aberto, feito só nos EUA, e a estirpe Tokyo teve mais efeitos adversos graves.",
-   "importa": "Ter uma segunda estirpe de BCG com eficácia demonstrada dá mais opções para tratar o cancro da bexiga, e o ensaio mostra que acrescentar uma vacina prévia na pele não vale a pena.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2858037"
+   "id": "c-urgencias-natal",
+   "journal": "Emergency Medicine Journal",
+   "date": "15 dez 2026",
+   "title": "No dia de Natal, as idas às urgências em Inglaterra caem cerca de 25% sem aumento de mortes",
+   "pergunta": "Quantas idas às urgências são discricionárias, ou seja, poderiam ser evitadas ou adiadas? O dia de Natal serve de experiência natural para o medir.",
+   "desenho": "Estudo observacional com dados nacionais do NHS sobre urgências e mortalidade por data, entre outubro de 2024 e fevereiro de 2025, com ajuste para a sazonalidade e as características dos doentes.",
+   "participantes": "8 723 240 idas de adultos às urgências em Inglaterra.",
+   "resultado": "No dia de Natal houve cerca de 25% menos idas às urgências do que num dia sem feriado (35 618 nesse dia), sem descida nas chegadas de ambulância. As maiores quedas foram nos casos não urgentes (45%) e em quem chegou pelo próprio pé (38%). Não houve aumento de mortes nos dias seguintes.",
+   "limitacao": "É observacional e cobre um só Natal, por isso não prova causa e não distingue visitas evitadas de visitas adiadas ou resolvidas noutros serviços.",
+   "importa": "Sugere que parte da procura das urgências poderia ser resolvida noutros serviços durante todo o ano, um tema central também nas urgências portuguesas.",
+   "url": "https://bmjgroup.com/emergency-department-attendances-in-england-plunge-by-25-on-christmas-day/"
   }
  ]
 }
