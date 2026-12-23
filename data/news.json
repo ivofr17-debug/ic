@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "updated_at": "2026-12-23T06:13:14+00:00",
+ "updated_at": "2026-12-23T19:09:11+00:00",
  "items": [
   {
    "id": "n-20261223-onu-pollard",
@@ -89,6 +89,36 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+    }
+   ]
+  },
+  {
+   "id": "n-20261223-oe",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Seguro promulga o Orçamento de 2027, mas pede ao Constitucional que avalie o IVA zero e mais duas normas",
+   "summary": "O Orçamento entra em vigor a 1 de janeiro e o país evita os duodécimos.",
+   "body": "O Presidente promulgou o Orçamento e vai pedir a fiscalização sucessiva de três normas impostas pela oposição: o IVA zero nos bens alimentares essenciais, a isenção de mais-valias na venda de segundas casas e a obrigação de a RTP transmitir touradas, segundo o ECO. Na nota da Presidência, Seguro diz que esta é a decisão que melhor serve o país. A solução evita reabrir as negociações entre o Governo e a oposição, sem deixar de pôr essas normas sob escrutínio constitucional.",
+   "context": "Na fiscalização sucessiva o Tribunal Constitucional analisa normas que já estão em vigor, ao contrário da preventiva, que teria travado a promulgação; o prazo para esta última terminava hoje. O Governo considera o IVA zero inconstitucional e já tinha dito que não o aplicaria; este é o terceiro Orçamento do executivo de Luís Montenegro.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/23/seguro-promulga-orcamento-para-2027-mas-leva-normas-ao-constitucional/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261223-ebola",
+   "tema": "saúde",
+   "edicao": "tarde",
+   "title": "Quénia declarado livre de Ébola, mas a epidemia continua a crescer no Congo",
+   "summary": "Passaram 42 dias sem novos casos no Quénia, que teve nove infeções e duas mortes desde outubro.",
+   "body": "O primeiro caso no Quénia, confirmado a 6 de outubro, foi um cidadão queniano que regressou da República Democrática do Congo pelo Uganda, e todos os outros casos estavam ligados a ele, segundo a Al Jazeera. O país vai manter vigilância reforçada durante mais 90 dias em fronteiras, unidades de saúde e comunidades. Na RD Congo, onde o surto foi declarado em maio, há já 13 759 casos confirmados e 6917 mortos, e a OMS avisa que a situação pode piorar com os combates em curso.",
+   "context": "O surto atual é causado pela espécie Bundibugyo do vírus e é o segundo maior de sempre. Um país é declarado livre de Ébola ao fim de 42 dias, o dobro do período máximo de incubação de 21 dias, sem novos casos; o Uganda e a Nigéria já tinham sido declarados livres.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
     }
    ]
   }
