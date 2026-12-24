@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "updated_at": "2026-12-24T06:12:15+00:00",
+ "updated_at": "2026-12-24T19:09:08+00:00",
  "items": [
   {
    "id": "n-20261224-gaza-forca",
@@ -93,6 +93,36 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
+    }
+   ]
+  },
+  {
+   "id": "n-20261224-tregua",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Trégua de Natal na Ucrânia está de pé, mas os dois lados acusam-se de violações",
+   "summary": "Putin diz que o cessar-fogo está a ser respeitado no geral; Zelensky fala de ataques com drones e artilharia, sem ofensivas de grande escala.",
+   "body": "O cessar-fogo começou à meia-noite de Moscovo, às 21h de quarta-feira em Lisboa, e dura até ao fim do dia de Natal, segundo a Lusa no Observador. Zelensky acusou a Rússia de ataques com drones, artilharia e armas ligeiras que fizeram mortos e feridos, enquanto Moscovo diz ter contado 346 violações ucranianas desde a meia-noite. Numa entrevista à televisão estatal, Putin defendeu que um futuro acordo de paz tem de ser aceitável para os dois países e juridicamente sólido.",
+   "context": "Esta é a primeira de três tréguas curtas acertadas entre Trump e Putin; seguem-se 48 horas no Ano Novo e dois dias no Natal ortodoxo, a 6 e 7 de janeiro. A Ucrânia e os parceiros europeus querem que a pausa se prolongue sem interrupções.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/24/putin-diz-que-tregua-de-natal-esta-a-ser-respeitada-por-ambos-os-paises/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261224-fidelidade",
+   "tema": "tecnologia",
+   "edicao": "tarde",
+   "title": "Fidelidade diz não ver sinais de roubo de dados depois de grupo de ransomware reivindicar ataque",
+   "summary": "O grupo diz ter dados de saúde, faturas e mandatos bancários de clientes e ameaça divulgá-los a 29 de dezembro.",
+   "body": "A seguradora recebeu uma mensagem de um grupo criminoso que diz ter informação de um número reduzido de clientes, mas até agora não encontrou indícios de acesso indevido nem de divulgação, segundo o Observador. O grupo afirma ter participações de saúde com atos médicos, faturas com nomes, moradas e NIF, mandatos bancários e matrículas, sem ter mostrado amostras. A Fidelidade abriu uma investigação com especialistas e reforçou o controlo e a segurança dos acessos.",
+   "context": "O caso surge dias depois do ciberataque que deixou a Caixa Geral de Depósitos sem site e aplicação, mas não há indicação de que estejam ligados. No ransomware, os atacantes costumam roubar ou bloquear dados e exigir um resgate, ameaçando publicá-los se não forem pagos.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/24/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico/"
     }
    ]
   }
