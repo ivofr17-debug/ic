@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "updated_at": "2026-12-25T06:13:11+00:00",
+ "updated_at": "2026-12-25T19:09:14+00:00",
  "items": [
   {
    "id": "n-20261225-ormuz-minas",
@@ -89,6 +89,36 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
+    }
+   ]
+  },
+  {
+   "id": "n-20261225-finlandia",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Finlândia abate o que diz ser quase certamente um míssil de cruzeiro russo armado",
+   "summary": "O míssil entrou pela fronteira russa na quarta-feira e foi derrubado sobre uma floresta no centro do país, sem feridos.",
+   "body": "O Presidente Alexander Stubb identificou o objeto como um Kh-101, míssil lançado por bombardeiros estratégicos que a Rússia usa contra cidades ucranianas, e disse que nada indica que a Finlândia fosse o alvo, segundo a Al Jazeera. O chefe da força aérea diz ter sido o primeiro combate com um alvo hostil em território finlandês desde a Segunda Guerra Mundial, e o embaixador russo foi convocado. O secretário-geral da NATO, Mark Rutte, atribuiu o incidente à guerra da Rússia na Ucrânia, e o Kremlin diz que espera pela investigação antes de comentar.",
+   "context": "A Finlândia tem 1340 quilómetros de fronteira com a Rússia e entrou na NATO em 2023. Se se confirmar, é a primeira interceção de um míssil de cruzeiro russo nos países nórdicos e bálticos desde a invasão da Ucrânia, depois de, no mês passado, mísseis russos terem caído na Polónia.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+    }
+   ]
+  },
+  {
+   "id": "n-20261225-estradas",
+   "tema": "nacional",
+   "edicao": "tarde",
+   "title": "Primeira semana da operação de Natal nas estradas termina com nove mortos",
+   "summary": "Entre 18 e 24 de dezembro houve quase 2900 acidentes e 50 feridos graves, e 457 condutores foram detidos por excesso de álcool.",
+   "body": "Todos os mortos foram em zonas da GNR, dois deles na véspera de Natal, em despistes em Arrifana, no distrito de Aveiro, e em Trigaches, em Beja, segundo a Lusa no Observador. GNR e PSP fiscalizaram quase 62 mil condutores e registaram mais de 12 mil infrações, sobretudo excesso de velocidade, falta de inspeção e de seguro. Houve ainda 215 detenções por condução sem carta.",
+   "context": "As operações de Natal e Ano Novo reforçam a fiscalização nas estradas durante as festas, quando aumentam as deslocações e o consumo de álcool. A operação continua até ao início de janeiro, abrangendo a passagem de ano.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/25/nove-mortos-e-50-feridos-graves-nas-estradas-nos-primeiros-sete-dias-da-operacao/"
     }
    ]
   }
