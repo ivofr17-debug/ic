@@ -1,128 +1,94 @@
 {
- "date": "2026-12-24",
- "updated_at": "2026-12-24T19:09:08+00:00",
+ "date": "2026-12-25",
+ "updated_at": "2026-12-25T06:13:11+00:00",
  "items": [
   {
-   "id": "n-20261224-gaza-forca",
+   "id": "n-20261225-ormuz-minas",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Força internacional deverá chegar a Gaza entre janeiro e fevereiro, diz responsável do Conselho da Paz",
-   "summary": "Josh Gruenbaum, conselheiro do Conselho da Paz apoiado pelos EUA, disse que Marrocos, Kosovo e Albânia já aceitaram enviar tropas para a força de estabilização.",
-   "body": "Em entrevista à Al Jazeera, Josh Gruenbaum, conselheiro do Conselho da Paz e antigo responsável da Casa Branca, afirmou que a Força Internacional de Estabilização deverá começar a chegar a Gaza em meados de janeiro, ficando instalada ao longo de fevereiro. Há acordos com Marrocos, Kosovo e Albânia e outros países estão em fase final de negociação. Um novo acordo com o Egito prevê formar uma polícia civil para Gaza.\n\nA força vai trabalhar com o Comité Nacional para a Administração de Gaza, um órgão técnico nomeado pelo Conselho para assumir a gestão do território. Gruenbaum sublinhou que a reconstrução depende do desarmamento do Hamas e disse que o plano é compatível com o prazo de 90 dias fixado pelo Governo israelita para esse desarmamento.\n\nO Hamas, pela voz do porta-voz Hazem Qasem, acusou o Conselho de ter adotado a posição de Israel e de ignorar as mortes diárias em Gaza. Segundo a Al Jazeera, pelo menos 1700 palestinianos foram mortos desde o início do cessar-fogo.",
-   "context": "O Conselho da Paz nasceu do plano de 20 pontos acordado no cessar-fogo entre Israel e o Hamas, em outubro de 2025. Países da região já prometeram mais de 10 mil milhões de dólares para a reconstrução, que o Conselho prevê levar três a cinco anos.",
+   "title": "Irão diz que 14 navios bateram em minas perto de Ormuz; EUA acusam Teerão de mentir",
+   "summary": "O exército iraniano fala em mais dois petroleiros atingidos a leste do estreito, enquanto o secretário do Tesouro norte-americano rejeita as informações.",
+   "body": "Segundo o exército do Irão, mais dois petroleiros embateram em minas marítimas e incendiaram-se a leste do Estreito de Ormuz, o que elevaria para 14 o número de incidentes em dois dias. O secretário do Tesouro dos EUA, Scott Bessent, classificou as informações como falsas e acusou a Guarda Revolucionária iraniana de mentir.\n\nNa véspera, o Ministério dos Negócios Estrangeiros da Índia informou que um petroleiro com 13 tripulantes indianos foi atacado perto de Shinas, em Omã: três ficaram feridos e dois estão desaparecidos.",
+   "context": "O Estreito de Ormuz liga o Golfo Pérsico ao mar aberto e é uma das principais rotas mundiais de petróleo, por isso cada incidente pesa nos mercados de energia. Como as versões de Teerão e de Washington se contradizem, o número real de navios atingidos ainda não está confirmado de forma independente.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
     }
    ]
   },
   {
-   "id": "n-20261224-oe-reacoes",
+   "id": "n-20261225-greves",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Orçamento de 2027 promulgado: partidos divididos sobre o envio de três normas ao Constitucional",
-   "summary": "Seguro promulgou o Orçamento, que entra em vigor a 1 de janeiro, mas pediu ao Tribunal Constitucional que avalie o IVA zero, a isenção de mais-valias e as touradas na RTP.",
-   "body": "O Presidente da República, António José Seguro, promulgou na quarta-feira o Orçamento do Estado para 2027, evitando que o país comece o ano em regime de duodécimos. Ao mesmo tempo, vai pedir ao Tribunal Constitucional uma fiscalização sucessiva de três normas: o IVA zero em alimentos essenciais, a isenção de mais-valias na venda de segundas habitações e a obrigação de a RTP transmitir touradas. Este tipo de fiscalização não trava a entrada em vigor do Orçamento.\n\nO PSD saudou a decisão e lembrou que nenhuma das três normas constava da proposta original do Governo. O PS também apoiou a decisão e defendeu que as dúvidas devem ser resolvidas pelo Tribunal. O Chega criticou o envio, dizendo que aumenta a incerteza; a IL considerou-o sensato mas apontou que a incerteza se mantém. O PCP e o PAN concordaram com o pedido de fiscalização, embora o PAN discorde de incluir a norma das mais-valias.\n\nSeguro pediu máxima rapidez ao Tribunal, que não tem prazo fixo para decidir. Segundo um constitucionalista ouvido pela RTP, não se espera uma decisão antes do novo ano.",
-   "context": "Na fiscalização sucessiva, prevista no artigo 281.º da Constituição, o Tribunal analisa normas que já estão em vigor e pode declará-las inconstitucionais com força obrigatória geral. As três normas foram acrescentadas pela oposição durante a discussão do Orçamento, aprovado na votação final de 24 de novembro com o apoio do PS.",
+   "title": "Pré-avisos de greve sobem 40% e há greves na aviação marcadas para a passagem de ano",
+   "summary": "Até outubro foram entregues 918 pré-avisos, contra 660 no mesmo período de 2025, e há perto de 20 paralisações convocadas até ao início de 2027.",
+   "body": "Os dados da Direção-Geral do Emprego e das Relações de Trabalho mostram 918 pré-avisos de greve entre janeiro e outubro, cerca de 40% mais do que nos mesmos meses do ano passado. Os serviços mínimos decretados também aumentaram, de 124 para 152. As negociações salariais de fim de ano explicam a maior parte dos pré-avisos.\n\nPara as próximas semanas estão marcadas cerca de 20 greves. Na aviação, os tripulantes de cabine da easyJet param de 30 de dezembro a 3 de janeiro e há uma greve de 48 horas no handling da Ryanair a partir de 27 de dezembro. Há também pré-avisos de maquinistas da CP, da MTS e do Metro do Porto, de trabalhadores do Metro de Lisboa para 31 de dezembro, do comércio, dos call centers, da recolha de lixo e de inspetores da Polícia Judiciária.",
+   "context": "Um pré-aviso é a comunicação obrigatória que os sindicatos têm de fazer antes de uma greve; nem todos acabam em paralisação, porque muitos são desconvocados após acordo. Os serviços mínimos são fixados quando a greve afeta necessidades sociais impreteríveis, como transportes ou saúde.",
    "sources": [
     {
-     "name": "RTP",
-     "url": "https://www.rtp.pt/noticias/economia/seguro-promulga-orcamento-2027-partidos-reagiram-a-decisao-do-presidente_e1787478"
-    },
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/23/seguro-promulga-orcamento-para-2027-mas-leva-normas-ao-constitucional/"
+     "name": "ECO / Lusa",
+     "url": "https://eco.sapo.pt/2026/12/24/pre-avisos-de-greve-sobem-40-ate-outubro-e-ha-perto-de-20-paralisacoes-convocadas/"
     }
    ]
   },
   {
-   "id": "n-20261224-iraque-petroleo",
+   "id": "n-20261225-eua-china",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "Iraque suspende exportações de petróleo depois de ataques com drones a petroleiros em Bassorá",
-   "summary": "Três petroleiros foram atingidos perto do porto de Bassorá e o país, segundo maior produtor da OPEP, não conseguiu exportar crude na quarta-feira.",
-   "body": "Drones atacaram na quarta-feira três petroleiros perto do porto de Bassorá, no sul do Iraque, segundo um responsável de segurança iraquiano. Com a escalada dos ataques, o país não conseguiu exportar petróleo nesse dia. É a mais recente de uma série de investidas contra navios na zona desde meados de dezembro.\n\nUma comissão criada pelo primeiro-ministro Ali al-Zaidi concluiu que os ataques não partiram de território iraquiano. Al-Zaidi enviou responsáveis ao Irão para investigar as causas e criou outra comissão, liderada pelo conselheiro de segurança nacional, com 24 horas para apresentar conclusões. Bagdade fala numa violação da soberania e numa ameaça à segurança económica.\n\nO petróleo representa cerca de 90% das receitas do Estado iraquiano e a maior parte das exportações passa por Bassorá.",
-   "context": "Os ataques acontecem num contexto de guerra com o Irão, que tem afetado o tráfego de petroleiros no Golfo e no Estreito de Ormuz. O Iraque é o segundo maior produtor da OPEP e assinou recentemente acordos preliminares com a Chevron e a ExxonMobil.",
+   "title": "EUA e China prolongam a trégua comercial por mais seis meses, até julho",
+   "summary": "A trégua, que expirava a 10 de janeiro, passa a valer até 10 de julho de 2027; Pequim confirmou e fala em maior estabilidade.",
+   "body": "O secretário do Tesouro, Scott Bessent, e o representante comercial dos EUA, Jamieson Greer, anunciaram na quarta-feira que a trégua comercial com a China fica prolongada até 10 de julho de 2027. No dia seguinte, o Ministério do Comércio chinês confirmou o acordo e disse que os pormenores da aplicação serão anunciados mais tarde.\n\nA trégua original levou Washington a baixar as tarifas acumuladas sobre produtos chineses de 145% para 30%, e Pequim a reduzir as suas de 125% para 10%. Os dois líderes tinham saído da cimeira do G20 na Florida, na semana passada, sem acordo sobre o prolongamento.",
+   "context": "Trump e Xi acordaram uma trégua de um ano em outubro de 2025, depois de uma pausa de 90 dias negociada em Genebra. Ficam por resolver várias disputas, como a exportação de chips avançados de inteligência artificial.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
     }
    ]
   },
   {
-   "id": "n-20261224-viver-sozinho",
-   "tema": "sociedade",
+   "id": "n-20261225-monoxido-carbono",
+   "tema": "saúde",
    "edicao": "manhã",
-   "title": "Um em cada quatro lares portugueses tem só uma pessoa, e três em cada quatro não têm crianças",
-   "summary": "Dados da Pordata mostram que as casas com uma só pessoa passaram de 18% para 26% entre 2010 e 2025, e que mais de metade de quem vive só tem 65 anos ou mais.",
-   "body": "Em 2025 havia em Portugal 1,18 milhões de agregados com uma única pessoa, 26% do total, contra 18% em 2010. Ainda assim, o país está entre os que menos vivem sozinhos na União Europeia, onde a média é de 37%, com a Lituânia no topo e a Eslováquia no fim.\n\nMais de metade das pessoas que vivem sozinhas (55%, cerca de 645 mil) tem 65 anos ou mais. O perfil muda com a idade: entre os 25 e os 49 anos, quase metade tem curso superior; acima dos 65, 79% têm no máximo o ensino básico.\n\nOs lares sem crianças subiram de 67% para 74,9% do total. A dimensão média das famílias desceu de 2,7 para 2,4 pessoas.",
-   "context": "A Pordata é a base de dados estatísticos da Fundação Francisco Manuel dos Santos, que reúne informação oficial portuguesa e europeia. Para quem estuda medicina, o aumento de idosos a viver sozinhos é um dado relevante, porque o isolamento pesa no acompanhamento de doenças crónicas e na recuperação depois de um internamento.",
+   "title": "INEM recebeu 827 chamadas por suspeita de intoxicação por monóxido de carbono este ano",
+   "summary": "Os casos envolveram 840 adultos e 80 crianças; lareiras, braseiras, esquentadores e aquecedores a gás em espaços mal ventilados são as principais fontes.",
+   "body": "Entre 1 de janeiro e 13 de dezembro, o INEM registou 827 ocorrências em que a triagem do 112 mencionou monóxido de carbono, 211 delas classificadas como emergentes. Lisboa (192), Porto (139) e Setúbal (98) foram os distritos com mais casos. O Centro de Informação Antivenenos acompanhou 42 casos, contra 32 em 2025 e 18 em 2024.\n\nA 10 de dezembro, quatro pessoas da mesma família foram encontradas mortas em casa na Moita, provavelmente por inalação deste gás. O INEM pede cautela na leitura dos números, porque a causa muitas vezes só é identificada depois da primeira chamada.",
+   "context": "O monóxido de carbono não tem cheiro nem cor e liga-se à hemoglobina com muito mais afinidade do que o oxigénio, formando carboxi-hemoglobina e impedindo o transporte de oxigénio aos tecidos. Por isso os primeiros sintomas são vagos, como dor de cabeça, náuseas, tonturas e sonolência, e podem evoluir para perda de consciência.",
    "sources": [
     {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/23/portugal-tem-mais-pessoas-a-viver-sozinhas-e-menos-casas-com-criancas/"
+     "name": "Observador / Lusa",
+     "url": "https://observador.pt/2026/12/24/inem-regista-827-ocorrencias-de-intoxicacoes-por-monoxido-de-carbono-este-ano/"
     }
    ]
   },
   {
-   "id": "n-20261224-chile-mina",
-   "tema": "ambiente",
-   "edicao": "manhã",
-   "title": "Chile manda fechar grande mina de cobre por contaminação de rios que abastecem Santiago",
-   "summary": "O regulador mineiro ordenou o encerramento da mina Los Bronces, da Anglo American, depois de descargas ácidas terem chegado a um afluente do rio Mapocho.",
-   "body": "O regulador mineiro chileno ordenou na quarta-feira o encerramento da mina de cobre Los Bronces, a nordeste de Santiago, até que a Anglo American garanta condições de operação segura. Dias antes, o regulador ambiental já tinha suspendido a atividade por dez dias.\n\nSegundo o Ministério Público, líquidos ácidos carregados de metais e águas residuais da mina escorreram pelo menos entre 25 de novembro e 19 de dezembro para o ribeiro San Francisco, afluente do Mapocho. A fuga começou com uma falha elétrica que parou as bombas, e a empresa terá demorado quatro dias a comunicá-la. Os dois rios ajudam a abastecer de água potável Santiago, onde vivem mais de 7 milhões de pessoas.\n\nUma queixa-crime visa dois gestores da mina, e os responsáveis podem enfrentar multas e até pena de prisão. A extensão total dos danos ainda não é conhecida.",
-   "context": "O Chile é o maior produtor mundial de cobre, um metal essencial para cabos elétricos, baterias e energias renováveis. Los Bronces produziu mais de 164 mil toneladas em 2025.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
-    }
-   ]
-  },
-  {
-   "id": "n-20261224-eurovisao-espanha",
-   "tema": "cultura",
-   "edicao": "manhã",
-   "title": "Espanha volta a ficar fora da Eurovisão em protesto contra a participação de Israel",
-   "summary": "A RTVE anunciou que Espanha não participará na edição de 2027, na Bulgária, juntando-se à Irlanda e aos Países Baixos.",
-   "body": "A televisão pública espanhola, RTVE, anunciou na quarta-feira que Espanha não vai participar na Eurovisão de 2027, marcada para maio na Bulgária. É o segundo ano seguido de ausência. O presidente da RTVE, José Pablo López, justificou a decisão com a presença de Israel no concurso, por causa da guerra em Gaza.\n\nA Irlanda anunciou em setembro que também fica de fora pelo segundo ano, e os Países Baixos seguiram-na semanas depois, revertendo uma decisão anterior de participar. A Islândia e a Eslovénia, que boicotaram a edição de 2026, ainda não esclareceram se voltam em 2027.",
-   "context": "A Eurovisão é organizada pela União Europeia de Radiodifusão, que junta as televisões públicas e decidiu manter Israel na edição de 2026. Cada televisão decide por si se participa, por isso os boicotes são anunciados país a país.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year"
-    }
-   ]
-  },
-  {
-   "id": "n-20261224-tregua",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Trégua de Natal na Ucrânia está de pé, mas os dois lados acusam-se de violações",
-   "summary": "Putin diz que o cessar-fogo está a ser respeitado no geral; Zelensky fala de ataques com drones e artilharia, sem ofensivas de grande escala.",
-   "body": "O cessar-fogo começou à meia-noite de Moscovo, às 21h de quarta-feira em Lisboa, e dura até ao fim do dia de Natal, segundo a Lusa no Observador. Zelensky acusou a Rússia de ataques com drones, artilharia e armas ligeiras que fizeram mortos e feridos, enquanto Moscovo diz ter contado 346 violações ucranianas desde a meia-noite. Numa entrevista à televisão estatal, Putin defendeu que um futuro acordo de paz tem de ser aceitável para os dois países e juridicamente sólido.",
-   "context": "Esta é a primeira de três tréguas curtas acertadas entre Trump e Putin; seguem-se 48 horas no Ano Novo e dois dias no Natal ortodoxo, a 6 e 7 de janeiro. A Ucrânia e os parceiros europeus querem que a pausa se prolongue sem interrupções.",
-   "sources": [
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/24/putin-diz-que-tregua-de-natal-esta-a-ser-respeitada-por-ambos-os-paises/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261224-fidelidade",
+   "id": "n-20261225-meta-oculos",
    "tema": "tecnologia",
-   "edicao": "tarde",
-   "title": "Fidelidade diz não ver sinais de roubo de dados depois de grupo de ransomware reivindicar ataque",
-   "summary": "O grupo diz ter dados de saúde, faturas e mandatos bancários de clientes e ameaça divulgá-los a 29 de dezembro.",
-   "body": "A seguradora recebeu uma mensagem de um grupo criminoso que diz ter informação de um número reduzido de clientes, mas até agora não encontrou indícios de acesso indevido nem de divulgação, segundo o Observador. O grupo afirma ter participações de saúde com atos médicos, faturas com nomes, moradas e NIF, mandatos bancários e matrículas, sem ter mostrado amostras. A Fidelidade abriu uma investigação com especialistas e reforçou o controlo e a segurança dos acessos.",
-   "context": "O caso surge dias depois do ciberataque que deixou a Caixa Geral de Depósitos sem site e aplicação, mas não há indicação de que estejam ligados. No ransomware, os atacantes costumam roubar ou bloquear dados e exigir um resgate, ameaçando publicá-los se não forem pagos.",
+   "edicao": "manhã",
+   "title": "Tribunal holandês manda a Meta parar de vender óculos inteligentes com câmara",
+   "summary": "O tribunal de Amesterdão considerou que os óculos parecem normais e avisam mal quando estão a gravar; a Meta vai recorrer.",
+   "body": "Numa decisão provisória, o tribunal distrital de Amesterdão ordenou à Meta que deixe de vender de imediato nos Países Baixos os seus óculos com câmara. A ação foi movida pela associação de consumidores Consumentenbond e pelos grupos de direitos digitais Offlimits e The Firewall. O tribunal entendeu que as luzes que indicam a gravação são insuficientes e que as pessoas podem ser filmadas sem saber.\n\nA empresa fica também proibida de usar gravações de pessoas nos Países Baixos para treinar modelos de inteligência artificial. A partir de 18 de janeiro, cada dia de incumprimento custa 100 mil euros, até ao máximo de 10 milhões. A Meta diz que a decisão assenta numa avaliação errada dos seus produtos e vai recorrer.",
+   "context": "A Meta vende estes óculos em parceria com a Ray-Ban e a Oakley. A decisão aplica-se só aos Países Baixos, mas pode abrir caminho a uma aplicação mais apertada das regras de privacidade noutros países europeus.",
    "sources": [
     {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/24/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    }
+   ]
+  },
+  {
+   "id": "n-20261225-iss-avaria",
+   "tema": "ciência",
+   "edicao": "manhã",
+   "title": "Astronautas saem da Estação Espacial na véspera de Natal para trocar uma bomba de arrefecimento",
+   "summary": "Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadiana, fizeram mais de cinco horas de trabalho no exterior, a primeira de pelo menos três saídas.",
+   "body": "Uma bomba de amoníaco do circuito B, um dos dois sistemas externos que arrefecem a Estação Espacial Internacional, desligou-se inesperadamente a 21 de dezembro. Na quinta-feira, Anil Menon e Joshua Kutryk passaram mais de cinco horas no exterior a desligar quatro conectores de fluido instalados há mais de duas décadas, um deles tão preso que exigiu ferramentas extra.\n\nA substituição deverá levar pelo menos três saídas ao longo de vários dias; a bomba de reserva tem o tamanho de um frigorífico grande. O circuito A funciona normalmente e os sete tripulantes não correm perigo imediato.",
+   "context": "A estação gera muito calor com os equipamentos a bordo, e o amoníaco circula no exterior para o libertar para o espaço. Ter dois circuitos dá redundância: se um falha, o outro mantém a estação habitável enquanto se faz a reparação.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment"
     }
    ]
   }

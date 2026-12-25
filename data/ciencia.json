@@ -1,31 +1,31 @@
 {
- "updated": "22 dez",
+ "updated": "25 dez",
  "items": [
   {
-   "id": "c-gelados-anestesia",
-   "journal": "BMJ",
-   "date": "15 dez 2026",
-   "title": "Um gelado de laranja depois da anestesia não acelera a recuperação, mas pode reduzir os antieméticos",
-   "pergunta": "Oferecer um gelado de gelo (picolé) aos doentes no recobro, a sala onde se acorda da anestesia, encurta o tempo até terem alta dessa sala?",
-   "desenho": "Ensaio aleatorizado por clusters (em vez de sortear doentes, sortearam-se dias: em 55 dias havia gelado, em 53 não), com avaliação cega, numa unidade de recobro de 25 camas de um hospital universitário alemão. Publicado na edição de Natal do BMJ.",
-   "participantes": "3220 doentes com 2 ou mais anos, operados entre julho de 2025 e janeiro de 2026.",
-   "resultado": "Sem diferença no tempo até à decisão de alta do recobro: mediana de 92 contra 90 minutos (diferença média ajustada de 1,4 minutos). Nos dias com gelado usaram-se um pouco menos antieméticos (medicamentos contra náuseas e vómitos), mas o efeito sobre as náuseas foi incerto; dor, analgésicos e delírio foram semelhantes.",
-   "limitacao": "Um só centro e um só sabor; os autores não sabem se o menor uso de antieméticos se deve ao frio na boca ou apenas ao conforto de um mimo.",
-   "importa": "Mesmo uma pergunta com humor pode ser testada com rigor, e o ensaio mostra como se distingue o resultado principal de um sinal secundário que precisa de confirmação.",
-   "url": "https://bmjgroup.com/ice-lollies-after-anaesthesia-not-linked-to-faster-recovery-time/"
+   "id": "c-ischemia-13-anos",
+   "journal": "JAMA",
+   "date": "22 dez 2026",
+   "title": "Na doença coronária estável, cateterismo por rotina não aumenta a sobrevivência ao fim de 11 anos",
+   "pergunta": "Em doentes com doença coronária crónica e isquemia moderada a grave, uma estratégia invasiva inicial (cateterismo e revascularização) vive mais anos do que começar só com medicação?",
+   "desenho": "Seguimento prolongado do ensaio aleatorizado ISCHEMIA (ISCHEMIA-EXTEND), em 320 centros de 37 países, com análise por intenção de tratar (cada doente é analisado no grupo para que foi sorteado, mesmo que tenha mudado de tratamento). Seguimento mediano de 9 anos, até 13,4.",
+   "participantes": "5179 doentes, idade mediana de 64 anos, 23% mulheres, 42% com diabetes, fração de ejeção do ventrículo esquerdo de pelo menos 35%.",
+   "resultado": "Aos 11 anos, a mortalidade total foi de 25,8% no grupo invasivo e de 26,9% no conservador (diferença de −1,0 pontos; IC 95% −4,2 a 2,1; HR 0,97). A mortalidade cardiovascular foi de 15,8% contra 17,1% (HR 0,88; IC 0,75–1,02), sem diferença significativa. A diferença no tempo médio de vida foi de 14 dias.",
+   "limitacao": "Excluiu doentes com doença do tronco comum, angina não controlada ou síndrome coronária aguda recente, por isso não se aplica a esses casos; e só 23% eram mulheres.",
+   "importa": "Reforça que, nestes doentes, a decisão de fazer cateterismo pode ser partilhada com o doente, porque a medicação otimizada sozinha não encurta a vida.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856396"
   },
   {
-   "id": "c-urgencias-natal",
-   "journal": "Emergency Medicine Journal",
-   "date": "15 dez 2026",
-   "title": "No dia de Natal, as idas às urgências em Inglaterra caem cerca de 25% sem aumento de mortes",
-   "pergunta": "Quantas idas às urgências são discricionárias, ou seja, poderiam ser evitadas ou adiadas? O dia de Natal serve de experiência natural para o medir.",
-   "desenho": "Estudo observacional com dados nacionais do NHS sobre urgências e mortalidade por data, entre outubro de 2024 e fevereiro de 2025, com ajuste para a sazonalidade e as características dos doentes.",
-   "participantes": "8 723 240 idas de adultos às urgências em Inglaterra.",
-   "resultado": "No dia de Natal houve cerca de 25% menos idas às urgências do que num dia sem feriado (35 618 nesse dia), sem descida nas chegadas de ambulância. As maiores quedas foram nos casos não urgentes (45%) e em quem chegou pelo próprio pé (38%). Não houve aumento de mortes nos dias seguintes.",
-   "limitacao": "É observacional e cobre um só Natal, por isso não prova causa e não distingue visitas evitadas de visitas adiadas ou resolvidas noutros serviços.",
-   "importa": "Sugere que parte da procura das urgências poderia ser resolvida noutros serviços durante todo o ano, um tema central também nas urgências portuguesas.",
-   "url": "https://bmjgroup.com/emergency-department-attendances-in-england-plunge-by-25-on-christmas-day/"
+   "id": "c-pelican-hemodinamica",
+   "journal": "JAMA",
+   "date": "22 dez 2026",
+   "title": "Ajustar a terapêutica ao débito cardíaco de cada doente não reduz complicações após grande cirurgia abdominal",
+   "pergunta": "Em doentes de alto risco submetidos a cirurgia abdominal major programada, guiar fluidos e fármacos pelo índice cardíaco de repouso de cada um (o débito cardíaco corrigido para a superfície corporal) reduz complicações graves na primeira semana?",
+   "desenho": "Ensaio clínico aleatorizado multicêntrico, com ocultação simples (só uma das partes envolvidas desconhecia o grupo atribuído), em 12 hospitais universitários da Áustria, Chéquia, Dinamarca, Alemanha e Espanha, entre 2023 e 2025.",
+   "participantes": "1095 doentes analisados, idade mediana de 67 anos, 49,4% mulheres.",
+   "resultado": "O resultado composto (lesão renal aguda, lesão miocárdica aguda, infeção grave, paragem cardíaca não fatal ou morte até ao 7.º dia) ocorreu em 44,3% no grupo individualizado e em 46,9% no grupo com terapêutica habitual (RR 0,94; IC 0,83–1,08; p=0,38). Nenhum dos componentes diferiu entre grupos.",
+   "limitacao": "A ocultação era apenas simples, o que pode influenciar decisões e registos, e o estudo só incluiu cirurgia abdominal programada em centros universitários europeus, o que limita a generalização.",
+   "importa": "Mostra que uma monitorização hemodinâmica mais personalizada, que exige equipamento e tempo, não trouxe benefício clínico face à prática habitual.",
+   "url": "https://jamanetwork.com/journals/jama/fullarticle/2855713"
   }
  ]
 }
