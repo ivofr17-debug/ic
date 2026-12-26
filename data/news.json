@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "updated_at": "2026-12-26T06:12:29+00:00",
+ "updated_at": "2026-12-26T19:09:09+00:00",
  "items": [
   {
    "id": "n-20261226-cuba-navio",
@@ -89,6 +89,40 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
+    }
+   ]
+  },
+  {
+   "id": "n-20261226-ucrania",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Fim da trégua de Natal traz novos ataques russos e Zelensky avisa para ofensiva maior antes do Ano Novo",
+   "summary": "Uma hora depois de acabar o cessar-fogo, Kiev foi alvo de mísseis balísticos, e no sábado houve pelo menos quatro mortos na Ucrânia.",
+   "body": "O ataque a Kiev atingiu uma infraestrutura e deixou partes da cidade sem luz e água, segundo a Al Jazeera. Zelensky diz que, segundo os serviços secretos militares, a Rússia está a juntar mísseis para os últimos dias do ano e pede uma grande desescalada, segundo a Lusa no Observador. Kiev acusa Moscovo de mais de 7 mil violações durante as 48 horas de trégua, e a Rússia acusa a Ucrânia de mais de 3 mil.",
+   "context": "Estão previstas mais duas tréguas de 48 horas, no Ano Novo e no Natal ortodoxo, a partir das noites de 30 de dezembro e 5 de janeiro. A Ucrânia pediu para prolongar a pausa até 8 de janeiro, mas o Kremlin recusou, e as negociações mediadas pelos EUA continuam sem grandes avanços.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/26/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+    }
+   ]
+  },
+  {
+   "id": "n-20261226-brasil",
+   "tema": "mundo",
+   "edicao": "tarde",
+   "title": "Incêndio num lar de idosos no Brasil faz pelo menos 14 mortos no dia de Natal",
+   "summary": "O fogo começou ao início da noite de sexta-feira num lar em Porto Belo, em Santa Catarina, e oito idosos foram salvos.",
+   "body": "Os bombeiros precisaram de cerca de seis horas e de pelo menos nove viaturas para apagar o incêndio, segundo a Lusa no Observador, citando a Folha de S.Paulo. Um vizinho que entrou no edifício em chamas para ajudar ficou com queimaduras e está internado. A causa ainda está a ser investigada e o governador de Santa Catarina decretou luto oficial.",
+   "context": "Os idosos com mobilidade reduzida são das pessoas mais vulneráveis em incêndios, porque precisam de ajuda para sair e são mais sensíveis à inalação de fumo, a principal causa de morte nestes casos. Os lares estão sujeitos a regras próprias de segurança contra incêndios, cujo cumprimento deverá ser analisado na investigação.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/26/incendio-em-lar-de-idosos-no-brasil-no-dia-de-natal-faz-14-mortos/"
     }
    ]
   }
