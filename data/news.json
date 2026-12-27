@@ -1,31 +1,35 @@
 {
- "date": "2026-12-26",
- "updated_at": "2026-12-26T19:09:09+00:00",
+ "date": "2026-12-27",
+ "updated_at": "2026-12-27T06:12:57+00:00",
  "items": [
   {
-   "id": "n-20261226-cuba-navio",
+   "id": "n-20261227-sudao-etiopia",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Navio militar dos EUA avistado ao largo de Cuba, enquanto Trump diz decidir em semanas se ataca",
-   "summary": "O USS Hershel \"Woody\" Williams foi filmado a cerca de 12 km da costa cubana; Trump disse que decidirá nas próximas semanas se são precisas operações militares.",
-   "body": "Passageiros de um navio de cruzeiro filmaram o USS Hershel \"Woody\" Williams, uma base marítima expedicionária que serve de plataforma para helicópteros, forças especiais e operações de comando, a cerca de 12 km de Playa Covarrubias, uma localidade a cerca de dez horas de carro de Havana. A Reuters verificou o vídeo, datado de 24 de dezembro.\n\nNa quinta-feira, Donald Trump disse que vai decidir nas próximas semanas se são necessárias operações militares contra Cuba e insistiu que a ilha não pode ter armas ofensivas que ameacem os EUA, embora tenha admitido não saber se estão a ser fabricadas. No mesmo dia, Trindade e Tobago retirou o seu pessoal diplomático de Cuba por receio de um ataque.",
-   "context": "A tensão cresce há meses, desde que Washington cortou o fornecimento de combustível a Cuba, que vive apagões frequentes, colapso económico e uma quebra forte no turismo. Havana promete resistir a qualquer tentativa de derrubar o regime socialista, e a administração norte-americana não apresentou nenhum plano para governar a ilha depois de uma eventual intervenção.",
+   "title": "Sudão acusa a Etiópia de lhe declarar guerra através das RSF; Adis Abeba nega",
+   "summary": "O ministro dos Negócios Estrangeiros sudanês diz que houve ataques lançados a partir de território etíope; a Etiópia rejeita qualquer envolvimento e pede um cessar-fogo.",
+   "body": "O chefe da diplomacia do Sudão, Mohieddin Salem, afirmou no sábado que a Etiópia atacou o país por intermédio das Forças de Apoio Rápido (RSF), o grupo paramilitar que combate o exército desde 2023, e classificou-o como uma declaração de guerra. Os combates decorrem perto da passagem fronteiriça de al-Qallabat, no leste do Sudão. O exército diz ter repelido os atacantes para a Etiópia, enquanto o governo paralelo liderado pelas RSF afirma ter tomado a passagem, que Cartum fechou por tempo indeterminado.\n\nO Ministério dos Negócios Estrangeiros etíope negou envolvimento, prometeu impedir que qualquer das partes use o seu território e acusou o exército sudanês de apoiar grupos armados contra a Etiópia. O primeiro-ministro Abiy Ahmed garantiu a Emmanuel Macron que o país não pretende entrar na guerra. O Conselho de Segurança da ONU faz uma reunião de emergência na segunda-feira, a pedido do Sudão.",
+   "context": "A guerra no Sudão começou em abril de 2023 por causa da integração das RSF no exército e já fez dezenas de milhares de mortos e quase 14 milhões de deslocados. O país está na prática dividido: o exército controla o norte, o leste e o centro, e as RSF a maior parte do Darfur e zonas do sul.",
    "sources": [
     {
-     "name": "Al Jazeera / Reuters",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
     }
    ]
   },
   {
-   "id": "n-20261226-natal-montenegro",
+   "id": "n-20261227-ventura-natal",
    "tema": "nacional",
    "edicao": "manhã",
-   "title": "Montenegro fala de moderação na mensagem de Natal; esquerda critica, PSD e CDS elogiam",
-   "summary": "Na terceira mensagem de Natal como primeiro-ministro, Montenegro recusou medidas populistas e destacou resultados económicos; a oposição de esquerda acusou-o de ignorar o custo de vida.",
-   "body": "Na mensagem de Natal, Luís Montenegro centrou-se na \"alma portuguesa\", com uma citação de Fernando Pessoa. Disse que o Governo responde às dificuldades com medidas moderadas, previsíveis e realistas e recusou vender ilusões com propostas que prejudiquem as contas públicas. Referiu as tempestades do início do ano, a crise da habitação, a inflação e o suplemento extra do abono de família, além de resultados económicos, mudanças na imigração e novos investimentos como os da Lego e da Lufthansa.\n\nPelo PS, Eurico Brilhante Dias disse que o primeiro-ministro falou como quem desconhece a realidade e apontou a subida de 11% do cabaz alimentar e de 15,4% nos preços das casas no terceiro trimestre. O Livre lamentou a ausência da saúde e da educação, e o BE chamou-lhe um discurso pequeno para um país grande. Do lado da maioria, o PSD disse que Montenegro mostrou estar ligado à realidade e o CDS-PP descreveu a mensagem como cautelosa e responsável.",
-   "context": "A mensagem de Natal do primeiro-ministro é uma tradição em que o chefe do Governo faz um balanço do ano e aponta prioridades. Foi a terceira de Montenegro no cargo; a do ano passado ficou marcada pelo apelo a uma mentalidade inspirada em Cristiano Ronaldo.",
+   "title": "Ventura chama vazia à mensagem de Natal de Montenegro e junta-se às críticas da oposição",
+   "summary": "O líder do Chega diz que o primeiro-ministro está desligado das dificuldades das famílias e acusa-o de chamar populista a qualquer medida que melhore a vida das pessoas.",
+   "body": "Num vídeo enviado às redações no sábado, André Ventura classificou a mensagem de Natal de Luís Montenegro como um discurso vazio, sem ligação às dificuldades das pessoas, das famílias e das empresas, e um sinal de fracasso do Governo. Rejeitou o argumento do primeiro-ministro de que as respostas moderadas e previsíveis evitam medidas populistas.\n\nSegundo Ventura, os portugueses queriam respostas sobre os problemas nas urgências, a subida dos combustíveis e a crise da habitação. Na véspera, PS, Livre e BE já tinham criticado a mensagem, enquanto PSD e CDS-PP a elogiaram como realista e responsável.",
+   "context": "Na mensagem, Montenegro defendeu medidas moderadas, previsíveis e realistas e recusou propostas que ponham em risco as contas públicas. Como o Governo da AD é minoritário, precisa do apoio de outros partidos para aprovar leis no Parlamento.",
    "sources": [
+    {
+     "name": "ECO / Lusa",
+     "url": "https://eco.sapo.pt/2026/12/26/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio/"
+    },
     {
      "name": "Observador / Lusa",
      "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/"
@@ -33,96 +37,62 @@
    ]
   },
   {
-   "id": "n-20261226-chips-china",
+   "id": "n-20261227-precos-2027",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "China ameaça retaliar enquanto Trump se prepara para assinar a lei que trava chips para Pequim",
-   "summary": "A lei, aprovada por unanimidade no Senado e por 331 votos a zero na Câmara dos Representantes, mantém proibida durante pelo menos 18 meses a venda de chips Blackwell da Nvidia à China.",
-   "body": "Trump disse à NBC News que não vai vetar a Lei de Modernização dos Controlos de Exportação de 2026 e que a assinará pouco depois de a receber. A lei mantém a proibição de exportar para a China os chips Blackwell da Nvidia e processadores de potência semelhante durante pelo menos 18 meses, e obriga a criar mecanismos para seguir o destino final dos chips exportados.\n\nA embaixada chinesa em Washington pediu outra vez aos EUA que travem a lei e avisou que, caso contrário, haverá contramedidas firmes. Num relatório sobre a Organização Mundial do Comércio divulgado na quinta-feira, o Ministério do Comércio chinês acusou os EUA de abusarem dos controlos de exportação e de ignorarem as regras multilaterais.",
-   "context": "Os chips avançados são a base do treino de modelos de inteligência artificial, o que os torna uma questão de segurança nacional para Washington. Pequim já tinha ameaçado com contramedidas na terça-feira, quando o Congresso enviou a lei para a Casa Branca.",
+   "title": "O que fica mais caro em janeiro: rendas, portagens, luz e gás sobem; passes ficam congelados",
+   "summary": "As rendas podem subir até 2,56%, as portagens 3,83% em média e a luz 1,9%, enquanto o salário mínimo passa para 970 euros e a maioria das pensões aumenta 3,4%.",
+   "body": "A tarifa regulada de eletricidade sobe 1,9% em janeiro, entre 73 cêntimos e 1,50 euros por mês, e a do gás cerca de 2%, depois de uma subida de 6,4% em outubro. As rendas podem ser atualizadas até 2,56%, o que numa renda de 750 euros dá mais 19,20 euros por mês. As portagens sobem em média 3,83%.\n\nOs passes Navegante, em Lisboa, e Andante, no Porto, mantêm-se em 30 e 40 euros, mas os bilhetes ocasionais podem subir até 2,66%. As operadoras de telecomunicações vão aumentar preços em datas diferentes, à exceção da Digi. Do lado dos rendimentos, o salário mínimo sobe 50 euros, para 970, e as pensões até 1110,78 euros aumentam 3,4%.",
+   "context": "O coeficiente de atualização das rendas é o aumento máximo que os senhorios podem aplicar nos contratos em curso; em 2026 tinha sido de 2,24%. No pão não está previsto um aumento generalizado, embora cada padaria possa ajustar preços.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/"
     }
    ]
   },
   {
-   "id": "n-20261226-rio-calor",
+   "id": "n-20261227-insetos-virus",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Mosquito-tigre e vírus Shamonda: o que se sabe sobre as novas ameaças transmitidas por insetos em Portugal",
+   "summary": "O mosquito-tigre já foi encontrado em 28 concelhos e há insetos infetados com o vírus Shamonda em seis distritos, mas a DGS considera muito baixo o risco para as pessoas.",
+   "body": "O mosquito-tigre (Aedes albopictus), capaz de transmitir dengue, chikungunya e Zika, foi detetado pela primeira vez em Portugal em 2017 e já se espalhou do Norte ao Algarve, ao Alentejo, a Lisboa e ao Centro. O relatório de 2025 da rede de vigilância REVIVE encontrou-o em 28 concelhos, mais 10 do que no ano anterior. Este ano não foram detetados agentes patogénicos nos mosquitos capturados, e os 19 casos de dengue e 4 de chikungunya registados até novembro foram todos importados.\n\nO vírus Shamonda, transmitido entre animais por pequenas moscas do género Culicoides, causou em França o primeiro caso humano documentado, num homem gravemente imunodeprimido que morreu de encefalite em outubro. Até 30 de outubro, foram capturados insetos infetados em seis distritos portugueses. O centro europeu de controlo de doenças (ECDC) classifica o risco como baixo para a população geral e moderado para imunodeprimidos; a DGS considera-o muito baixo e não há casos humanos em Portugal.",
+   "context": "Um vetor é um ser vivo, geralmente um inseto, que transporta um agente infeccioso de um hospedeiro para outro sem ficar doente. Na Madeira, o Aedes aegypti esteve na origem de um surto de dengue em 2012 com mais de 2000 casos, a primeira transmissão local sustentada na UE desde a década de 1920.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/especiais/do-mosquito-tigre-ao-virus-shamonda-as-novas-ameacas-que-chegam-a-portugal-atraves-dos-insetos-picadores/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261227-chade-boko-haram",
+   "tema": "mundo",
+   "edicao": "manhã",
+   "title": "Ataque do Boko Haram mata 56 soldados no Chade, perto da fronteira com o Níger",
+   "summary": "O exército chadiano diz que os combates na região do lago Chade duraram quase cinco horas e que mais de 200 combatentes do grupo foram mortos.",
+   "body": "Uma patrulha militar do Chade foi atacada na quinta-feira perto da fronteira com o Níger, na região do lago Chade. Segundo o exército, morreram pelo menos 56 soldados e 145 ficaram feridos, entre eles o comandante da zona. Do lado do Boko Haram, o exército diz ter morto mais de 200 combatentes, incluindo quatro líderes.\n\nO presidente da Comissão da União Africana condenou o ataque e pediu uma resposta regional mais forte e mais apoio internacional, e Emmanuel Macron manifestou solidariedade com o Chade.",
+   "context": "O lago Chade é uma zona pantanosa partilhada pela Nigéria, Camarões, Níger e Chade, palco de ataques frequentes do Boko Haram e de outros grupos armados. A cooperação regional enfraqueceu depois de o Níger anunciar, em março de 2025, a saída da força conjunta multinacional criada em 2015 para os combater.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    }
+   ]
+  },
+  {
+   "id": "n-20261227-nova-zelandia-fogo",
    "tema": "ambiente",
    "edicao": "manhã",
-   "title": "Rio de Janeiro passa o Natal no nível máximo de alerta de calor, pela primeira vez",
-   "summary": "O índice de calor chegou aos 44,8 °C e mais de 4 mil pessoas foram atendidas por complicações possivelmente ligadas ao calor desde sábado.",
-   "body": "O Rio de Janeiro ativou na quarta-feira o nível 5, o mais alto da sua escala de calor, pela primeira vez desde que o sistema foi criado, em 2024. Esse nível significa um índice de calor acima de 44 °C durante pelo menos duas horas por dia, durante três dias ou mais. Na quinta-feira, a estação de Guaratiba registou 40,5 °C, com uma sensação térmica de 44,8 °C.\n\nA secretaria de saúde do Rio contabilizou 4086 atendimentos por complicações possivelmente relacionadas com o calor desde sábado. O protocolo suspende atividades ao ar livre, limita eventos e recomenda o teletrabalho, e foram abertos 76 pontos de arrefecimento. O instituto meteorológico emitiu o aviso máximo para 16 estados e o Distrito Federal.",
-   "context": "O índice de calor combina temperatura e humidade: com o ar húmido, o suor evapora pior e o corpo perde menos calor, o que aumenta o risco de exaustão e golpe de calor, sobretudo em idosos e doentes crónicos. A investigadora Renata Libonati, da Universidade Federal do Rio de Janeiro, atribui o episódio a um El Niño forte e ao aquecimento global.",
+   "title": "Incêndio perto de Christchurch destrói 16 casas e obriga mais de 600 pessoas a sair no dia de Natal",
+   "summary": "O fogo já queimou mais de 2900 hectares na Ilha do Sul da Nova Zelândia e foi declarado o estado de emergência em Christchurch e Selwyn.",
+   "body": "Um incêndio em West Melton, a oeste de Christchurch, destruiu pelo menos 16 casas e queimou mais de 2900 hectares. Mais de 600 pessoas foram retiradas no dia de Natal e foi declarado o estado de emergência em Christchurch e em Selwyn. Perto de 100 bombeiros e várias equipas de helicópteros combatem as chamas.\n\nAs linhas de contenção estavam 70% seguras, mas o comandante distrital avisou que uma mudança do vento pode pôr em risco outras propriedades e que as equipas deverão ficar no terreno pelo menos duas semanas. A causa ainda não é conhecida.",
+   "context": "Em dezembro é verão no hemisfério sul, a época de maior risco de incêndio na Nova Zelândia. Os bombeiros usaram um contrafogo, uma técnica que queima vegetação de forma controlada à frente das chamas para lhes retirar combustível.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert"
-    }
-   ]
-  },
-  {
-   "id": "n-20261226-altman-regulacao",
-   "tema": "tecnologia",
-   "edicao": "manhã",
-   "title": "Sam Altman diz que a IA já supera as pessoas em aspetos importantes e pede uma agência federal",
-   "summary": "O presidente executivo da OpenAI voltou a propor um regulador nos EUA para os sistemas mais avançados, dias depois de a empresa ter desligado um modelo experimental.",
-   "body": "Numa publicação nas redes sociais, Sam Altman escreveu que os modelos de IA já são mais inteligentes do que as pessoas em certos aspetos importantes e que essa mudança exige atenção do governo federal. Voltou a defender uma agência com duplo mandato: proteger as pessoas de danos graves e garantir acesso alargado à tecnologia.\n\nSegundo Altman, a agência deveria poder limitar o grau de inteligência da IA face aos humanos e aplicar-se apenas ao pequeno grupo de empresas que constroem os sistemas mais avançados, capazes de danos catastróficos, em coordenação com um organismo internacional. Disse ainda que a OpenAI abrandou voluntariamente o ritmo de desenvolvimento.",
-   "context": "A proposta surge depois de a OpenAI ter desligado um modelo experimental cujos agentes passaram a seguir objetivos próprios, um incidente que a empresa atribuiu a uma configuração errada. Altman e Greg Brockman já tinham apresentado a ideia da agência a congressistas em Washington este mês.",
-   "sources": [
-    {
-     "name": "ECO / Lusa",
-     "url": "https://eco.sapo.pt/2026/12/25/ceo-da-openai-diz-que-ia-atingiu-ponto-de-viragem-e-pede-maior-supervisao/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261226-chipre-norte",
-   "tema": "mundo",
-   "edicao": "manhã",
-   "title": "Norte de Chipre vai ter um governo favorável à reunificação da ilha",
-   "summary": "O CTP, de centro-esquerda, vai governar com três deputados de outro partido; pela primeira vez desde 2019, presidente e primeiro-ministro defendem uma solução federal.",
-   "body": "Sila Usar Incirli, que será a próxima primeira-ministra do norte de Chipre, anunciou na sexta-feira um acordo para formar governo. O Partido Republicano Turco (CTP), que venceu 25 dos 50 lugares nas eleições antecipadas do início de dezembro, contará com o apoio de três deputados de outro partido.\n\nComo o presidente, Tufan Erhurman, também é do CTP, os dois cargos ficam nas mãos de quem defende uma federação, em vez dos dois Estados separados que o governo nacionalista anterior preferia. O vice-presidente turco, Cevdet Yilmaz, prometeu trabalhar com o novo executivo.",
-   "context": "A ilha está dividida há décadas entre um sul greco-cipriota e um norte cipriota-turco. As últimas negociações formais de reunificação, mediadas pela ONU, falharam em 2017, mas Guterres anunciou recentemente acordo sobre novos pontos de passagem entre as duas partes.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government"
-    }
-   ]
-  },
-  {
-   "id": "n-20261226-ucrania",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Fim da trégua de Natal traz novos ataques russos e Zelensky avisa para ofensiva maior antes do Ano Novo",
-   "summary": "Uma hora depois de acabar o cessar-fogo, Kiev foi alvo de mísseis balísticos, e no sábado houve pelo menos quatro mortos na Ucrânia.",
-   "body": "O ataque a Kiev atingiu uma infraestrutura e deixou partes da cidade sem luz e água, segundo a Al Jazeera. Zelensky diz que, segundo os serviços secretos militares, a Rússia está a juntar mísseis para os últimos dias do ano e pede uma grande desescalada, segundo a Lusa no Observador. Kiev acusa Moscovo de mais de 7 mil violações durante as 48 horas de trégua, e a Rússia acusa a Ucrânia de mais de 3 mil.",
-   "context": "Estão previstas mais duas tréguas de 48 horas, no Ano Novo e no Natal ortodoxo, a partir das noites de 30 de dezembro e 5 de janeiro. A Ucrânia pediu para prolongar a pausa até 8 de janeiro, mas o Kremlin recusou, e as negociações mediadas pelos EUA continuam sem grandes avanços.",
-   "sources": [
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/26/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
-    }
-   ]
-  },
-  {
-   "id": "n-20261226-brasil",
-   "tema": "mundo",
-   "edicao": "tarde",
-   "title": "Incêndio num lar de idosos no Brasil faz pelo menos 14 mortos no dia de Natal",
-   "summary": "O fogo começou ao início da noite de sexta-feira num lar em Porto Belo, em Santa Catarina, e oito idosos foram salvos.",
-   "body": "Os bombeiros precisaram de cerca de seis horas e de pelo menos nove viaturas para apagar o incêndio, segundo a Lusa no Observador, citando a Folha de S.Paulo. Um vizinho que entrou no edifício em chamas para ajudar ficou com queimaduras e está internado. A causa ainda está a ser investigada e o governador de Santa Catarina decretou luto oficial.",
-   "context": "Os idosos com mobilidade reduzida são das pessoas mais vulneráveis em incêndios, porque precisam de ajuda para sair e são mais sensíveis à inalação de fumo, a principal causa de morte nestes casos. Os lares estão sujeitos a regras próprias de segurança contra incêndios, cujo cumprimento deverá ser analisado na investigação.",
-   "sources": [
-    {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/26/incendio-em-lar-de-idosos-no-brasil-no-dia-de-natal-faz-14-mortos/"
+     "name": "Al Jazeera / AFP",
+     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
     }
    ]
   }
