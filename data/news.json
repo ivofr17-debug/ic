@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "updated_at": "2026-12-27T06:12:57+00:00",
+ "updated_at": "2026-12-27T19:11:52+00:00",
  "items": [
   {
    "id": "n-20261227-sudao-etiopia",
@@ -93,6 +93,40 @@
     {
      "name": "Al Jazeera / AFP",
      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
+    }
+   ]
+  },
+  {
+   "id": "n-20261227-libano",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Israel mata o chefe de Estado-Maior do Hezbollah e bombardeia o vale de Bekaa",
+   "summary": "Joseph Aoun fala numa escalada perigosa, enquanto o Hezbollah suspende o bloqueio à estrada do aeroporto de Beirute para o funeral.",
+   "body": "Mohammad Ali Sharaf, conhecido como Abu Issa, morreu num ataque aéreo a sul de Beirute na noite de sábado, com mais duas pessoas, e Israel diz que era o motor da reconstrução militar do Hezbollah, segundo a Al Jazeera. No domingo, Israel fez uma vaga de bombardeamentos no Bekaa, incluindo um edifício em Nabi Chit destruído depois de uma ordem de evacuação, a primeira em meses. O Hezbollah diz que anunciará mais tarde o que vai fazer, e o Presidente libanês considerou os ataques uma violação flagrante da soberania do país.",
+   "context": "Desde 1 de dezembro, apoiantes do Hezbollah protestam contra o governo, que entregou à justiça um caso de meia tonelada de explosivos apreendidos, e bloquearam a estrada do aeroporto, o que levou ao cancelamento de dezenas de voos. O governo libanês exige que o Hezbollah entregue as armas, e a força da ONU no sul do país está a terminar a missão.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+    }
+   ]
+  },
+  {
+   "id": "n-20261227-servia",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Sérvia escolhe Presidente com o partido de Vučić a boicotar e pouca afluência às urnas",
+   "summary": "O favorito é Radomir Saicic, professor de Química da lista dos estudantes que venceu as legislativas de outubro.",
+   "body": "Três horas depois de abrirem as urnas tinham votado cerca de 5% dos eleitores, quase 15 pontos menos do que nas legislativas, segundo a Lusa no Observador. Saicic, deputado da Lista dos Estudantes, tinha 75% na última sondagem e enfrenta o ministro do Interior cessante, Ivica Dačić, e o empresário pró-russo Bogoljub Karić, sancionado pela UE. O Partido Progressista Sérvio, de Aleksandar Vučić, não apresentou candidato e pediu aos apoiantes que ficassem em casa; as urnas fecharam às 19h de Lisboa.",
+   "context": "As eleições foram antecipadas depois de Vučić se demitir para concorrer a primeiro-ministro nas legislativas de 25 de outubro, que a Lista dos Estudantes ganhou com maioria absoluta, pondo fim a 14 anos de domínio do seu partido. O cargo de Presidente é sobretudo protocolar, e a votação decorre semanas depois das explosões mortais na fábrica de explosivos de Baric.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/27/presidenciais-servias-decorrem-com-menor-participacao-do-que-eleicoes-anteriores/"
     }
    ]
   }
