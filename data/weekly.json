@@ -1,415 +1,438 @@
 {
- "week_of": "2026-12-21",
- "poems": [
-  {
-   "title": "Ao longe os barcos de flores",
-   "author": "Camilo Pessanha",
-   "source": "Clepsydra, 1920",
-   "text": "Só, incessante, um som de flauta chora,\nViuva, gracil, na escuridão tranquilla,\n—Perdida voz que de entre as mais se exila,\n—Festões de som dissimulando a hora.\n\nNa orgia, ao longe, que em clarões scintilla\nE os labios, branca, do carmim desflora…\nSó, incessante, um som de flauta chora,\nViuva, gracil, na escuridão tranquilla.\n\nE a orchestra? E os beijos? Tudo a noite, fora,\nCauta, detem. Só modulada trila\nA flauta flebil… Quem ha-de remil-a?\nQuem sabe a dôr que sem razão deplora?\n\nSó, incessante, um som de flauta chora…"
-  },
-  {
-   "title": "Tormento do Ideal",
-   "author": "Antero de Quental",
-   "source": "Os Sonetos Completos, 1886 (1.ª série, 1860–1862)",
-   "text": "Conheci a Belleza que não morre\nE fiquei triste. Como quem da serra\nMais alta que haja, olhando aos pés a terra\nE o mar, vê tudo, a maior nau ou torre,\n\nMinguar, fundir-se, sob a luz que jorre:\nAssim eu vi o mundo e o que elle encerra\nPerder a côr, bem como a nuvem que erra\nAo pôr do sol e sobre o mar discorre.\n\nPedindo à fórma, em vão, a idea pura,\nTropéço, em sombras, na materia dura,\nE encontro a imperfeição de quanto existe.\n\nRecebi o baptismo dos poetas,\nE assentado entre as fórmas incompletas\nPara sempre fiquei pallido e triste."
-  },
-  {
-   "title": "Vaidade",
-   "author": "Florbela Espanca",
-   "source": "Livro de Mágoas, 1919",
-   "text": "Sonho que sou a Poetisa eleita,\nAquela que diz tudo e tudo sabe,\nQue tem a inspiração pura e perfeita,\nQue reúne num verso a imensidade!\n\nSonho que um verso meu tem claridade\nPara encher todo o mundo! E que deleita\nMesmo aqueles que morrem de saudade!\nMesmo os de alma profunda e insatisfeita!\n\nSonho que sou Alguem cá neste mundo...\nAquela de saber vasto e profundo,\nAos pés de quem a terra anda curvada!\n\nE quando mais no ceu eu vou sonhando,\nE quando mais no alto ando voando,\nAcordo do meu sonho...\nE não sou nada!..."
-  },
-  {
-   "title": "Magro, de olhos azuis, carão moreno",
-   "author": "Manuel Maria Barbosa du Bocage",
-   "source": "Autorretrato, soneto, séc. XVIII",
-   "text": "Magro, de olhos azuis, carão moreno,\nBem servido de pés, meão na altura,\nTriste de facha, o mesmo de figura,\nNariz alto no meio, e não pequeno:\n\nIncapaz de assistir num só terreno,\nMais propenso ao furor do que à ternura;\nBebendo em níveas mãos por taça escura\nDe zelos infernais letal veneno:\n\nDevoto incensador de mil deidades\n(Digo, de moças mil) num só momento,\nE somente no altar amando os frades:\n\nEis Bocage, em quem luz algum talento;\nSaíram dele mesmo estas verdades\nNum dia em que se achou mais pachorrento."
-  }
- ],
- "obras": [
-  {
-   "id": "o-avercamp",
-   "kind": "Pintura",
-   "title": "Paisagem de Inverno com Patinadores",
-   "author": "Hendrick Avercamp",
-   "year": "c. 1608",
-   "teaser": "Centenas de pessoas num rio gelado: uns patinam, outros jogam, outros trabalham. E, num canto, corvos e um cão comem um cavalo que morreu de frio.",
-   "context": [
-    "Vista de cima, a cena mostra uma aldeia holandesa inteira em cima do gelo: trenós, barcos de vela sobre o gelo, jogadores de kolf (um antepassado do golfe), um pescador com um arpão para enguias, uma armadilha para pássaros copiada de Bruegel. É óleo sobre madeira de carvalho, com cerca de 77 × 132 cm, no Rijksmuseum de Amesterdão.",
-    "Avercamp nasceu surdo e mudo e era conhecido como «o Mudo» de Kampen. Especializou-se em paisagens de inverno cheias de gente. As sombras dos patinadores são só traços horizontais finíssimos, e ao longe há um moinho quase invisível, talvez um símbolo de que tudo passa.",
-    "Na semana passada viste os Caçadores na Neve de Bruegel; este quadro é herdeiro direto dele, cerca de 40 anos depois, e até lhe copia a armadilha para pássaros. Abre a imagem em grande no site do museu e procura os pormenores: há uma história em cada canto."
-   ],
-   "image": null,
-   "link": {
-    "label": "Ver no Rijksmuseum",
-    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-1718"
-   }
-  },
-  {
-   "id": "o-rontgen",
-   "kind": "História",
-   "title": "«Vi a minha morte»",
-   "author": "Würzburg, Alemanha, 22 de dezembro de 1895",
-   "year": "1895",
-   "teaser": "Três dias antes do Natal de 1895, um professor de física pediu à mulher que pousasse a mão sobre uma chapa fotográfica. Quando ela viu os próprios ossos e o anel a flutuar, disse: «Vi a minha morte».",
-   "context": [
-    "Em novembro de 1895, Wilhelm Röntgen, professor em Würzburg, trabalhava com um tubo de raios catódicos coberto de cartão preto quando reparou que um ecrã de platinocianeto de bário ali perto brilhava. Fechou-se no laboratório durante seis semanas. A 22 de dezembro fez a primeira radiografia de uma pessoa: a mão da mulher, Anna Bertha.",
-    "Chamou-lhes raios X, porque não sabia o que eram. Publicou os resultados no fim de dezembro e, em poucas semanas, a notícia correu o mundo. Em 1901 recebeu o primeiro Prémio Nobel da Física da história.",
-    "Foi a primeira vez que se viu o interior de um corpo vivo sem o abrir. Toda a imagiologia que vais estudar — TAC, angiografia, radiologia de intervenção — começa naquela mão com um anel."
-   ],
-   "image": null,
-   "link": null
-  },
-  {
-   "id": "o-christmas-carol",
-   "kind": "Livro",
-   "title": "Um Conto de Natal",
-   "author": "Charles Dickens",
-   "year": "1843",
-   "teaser": "Um velho avarento recebe, na noite de Natal, a visita de três fantasmas. Dickens escreveu-o em seis semanas, pagou a edição do próprio bolso — e esgotou antes da consoada.",
-   "context": [
-    "Ebenezer Scrooge, usurário de Londres, é visitado pelo fantasma do sócio morto e depois pelos espíritos do Natal passado, presente e futuro. Pelo caminho conhece a família pobre do seu empregado, Bob Cratchit, e o filho doente, Tiny Tim.",
-    "Dickens precisava de dinheiro depois do fracasso de Martin Chuzzlewit. Escreveu o livro em cerca de seis semanas e pagou toda a edição, de luxo, com gravuras coloridas à mão. A primeira tiragem, de 6000 exemplares a cinco xelins, saiu a 19 de dezembro de 1843 e esgotou até à véspera de Natal. Mesmo assim, o lucro ficou longe do esperado.",
-    "Lê-se numa tarde e é a história que inventou boa parte do Natal como o imaginamos hoje. Repara em Tiny Tim, o filho doente de Cratchit: Dickens usa-o para mostrar o que a pobreza fazia à saúde das crianças da Londres industrial."
-   ],
-   "image": null,
-   "link": null
-  },
-  {
-   "id": "o-sequeira-magos",
-   "kind": "Pintura",
-   "title": "Adoração dos Magos",
-   "author": "Domingos Sequeira",
-   "year": "1828",
-   "teaser": "Em 2016, milhares de portugueses juntaram dinheiro para comprar um quadro para o Estado. É este: um presépio em que a luz parece sair do Menino.",
-   "context": [
-    "Os Reis Magos ajoelham-se diante do Menino, no meio de uma multidão que se perde na sombra; a luz espalha-se a partir do centro, quase como um nevoeiro dourado. É um óleo sobre tela de 100 × 140 cm, pintado em Roma em 1828, já no fim da vida do pintor.",
-    "Domingos Sequeira (1768–1837) foi o grande pintor português da passagem do século XVIII para o XIX e viveu os últimos anos em Itália. O quadro estava em mãos privadas; em 2015–2016, o Museu Nacional de Arte Antiga lançou uma campanha pública inédita para o comprar, com meta de 600 mil euros, que foi superada.",
-    "Está no Museu de Arte Antiga, às Janelas Verdes: é um passeio de Natal possível em Lisboa. E é um bom exemplo de como uma coleção pública também pode ser feita pelos cidadãos."
-   ],
-   "image": null,
-   "link": {
-    "label": "Ver no Google Arts & Culture",
-    "url": "https://artsandculture.google.com/asset/the-adoration-of-the-magi/CAHFHpsmUDHdZQ"
-   }
-  },
-  {
-   "id": "o-tregua-natal",
-   "kind": "História",
-   "title": "A trégua de Natal de 1914",
-   "author": "Frente Ocidental, Bélgica e França, 1914",
-   "year": "1914",
-   "teaser": "Na consoada de 1914, os soldados britânicos ouviram os alemães a cantar nas trincheiras em frente e viram pequenos pinheiros iluminados. Na manhã seguinte, inimigos apertavam as mãos na terra de ninguém.",
-   "context": [
-    "Em vários pontos da frente, sobretudo onde estavam britânicos e alemães, os soldados saíram das trincheiras no dia de Natal. Trocaram prendas e cigarros, tiraram fotografias, jogaram futebol improvisado — e aproveitaram para enterrar os mortos que estavam entre as linhas e reparar as trincheiras.",
-    "Não foi geral: noutros sectores continuou a haver combates e mortos no próprio dia de Natal. Muitos oficiais não gostaram e, nos anos seguintes, os dois comandos fizeram tudo para que não se repetisse. Com o gás e a guerra cada vez mais dura, nunca voltou a acontecer nesta escala.",
-    "Mostra como a vontade de parar a violência pode nascer de baixo, entre pessoas comuns. Vale a pena ouvir os testemunhos gravados de veteranos que o Imperial War Museum disponibiliza."
-   ],
-   "image": null,
-   "link": {
-    "label": "Ler no Imperial War Museum",
-    "url": "https://www.iwm.org.uk/history/first-world-war/western-front/the-christmas-truce-of-1914"
-   }
-  },
-  {
-   "id": "o-imperador-doencas",
-   "kind": "Livro",
-   "title": "O Imperador de Todas as Doenças",
-   "author": "Siddhartha Mukherjee",
-   "year": "2010",
-   "teaser": "Uma biografia do cancro, contada como se a doença fosse uma personagem. Começa num papiro egípcio e acaba nos laboratórios de hoje.",
-   "context": [
-    "Mukherjee, oncologista, conta a história do cancro e das pessoas que o combateram: a rainha persa Atossa e o seu tumor da mama, o cirurgião William Halsted e a mastectomia radical, Sidney Farber e as primeiras remissões de leucemia infantil com antifolatos, e Mary Lasker, que transformou a luta contra o cancro numa causa política.",
-    "Saiu em 2010 e ganhou o Prémio Pulitzer de não-ficção em 2011. Foi escrito a partir das perguntas de uma doente que queria saber contra o que estava a lutar. Em 2025 saiu uma edição atualizada com uma parte nova sobre os últimos quinze anos.",
-    "É talvez a melhor forma de chegar à oncologia já com a história na cabeça: percebes porque se fazem os tratamentos que se fazem, e quantos erros custaram até lá chegar."
-   ],
-   "image": null,
-   "link": null
-  },
-  {
-   "id": "o-bomba-ar",
-   "kind": "Pintura",
-   "title": "Experiência com um Pássaro numa Bomba de Ar",
-   "author": "Joseph Wright of Derby",
-   "year": "1768",
-   "teaser": "Um conferencista tira o ar de um balão de vidro onde está uma catatua viva. Uma menina não consegue olhar; os outros esperam para ver se o pássaro morre.",
-   "context": [
-    "À luz de uma única vela, um conferencista demonstra o vácuo: se continuar a bombear, a catatua sufoca; se deixar entrar ar, vive. Um homem cronometra a experiência pelo relógio de bolso, a irmã mais velha tapa os olhos à mais nova, um casal de namorados só tem olhos um para o outro e um velho contempla um crânio humano dentro de um frasco. A lua espreita pela janela.",
-    "Wright of Derby pintou nos anos 1760 uma série de cenas à luz das velas; esta, com 1,83 × 2,44 m, é a maior e a mais ambiciosa. Está na National Gallery de Londres. Mostra o novo gosto do século XVIII por ver ciência ao vivo, e funciona ao mesmo tempo como uma vanitas sobre o tempo e a morte.",
-    "É, no fundo, um retrato de uma experiência com animais e de quem a olha: uns por curiosidade, outros com horror, outros indiferentes. Um bom quadro para pensar na ética da investigação — e em onde estarias tu naquela sala."
-   ],
-   "image": null,
-   "link": {
-    "label": "Ver na National Gallery",
-    "url": "https://www.nationalgallery.org.uk/paintings/joseph-wright-of-derby-an-experiment-on-a-bird-in-the-air-pump"
-   }
-  }
- ],
- "aprende": [
-  {
-   "id": "a-mar-salgado",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "O mar é salgado porque os rios lhe levam sal há milhões de anos",
-   "body": "A chuva é ligeiramente ácida e vai dissolvendo minerais das rochas. Os rios levam esses sais até ao mar. A água do mar evapora-se e volta a cair como chuva doce, mas o sal fica lá — e acumula-se.",
-   "example_label": "Exemplo",
-   "example": "Um litro de água do mar tem cerca de 35 g de sais dissolvidos, a maior parte cloreto de sódio. No mar Morto, onde a evaporação é enorme e não há saída, há quase dez vezes mais: por isso se flutua sem esforço.",
-   "note": "Os rios também levam sal, mas tão pouco que não se sente o sabor: a diferença está em o mar ser o fim da linha, onde o sal se vai juntando."
-  },
-  {
-   "id": "a-dedos-enrugados",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "Os dedos enrugam na água por ordem dos nervos, não por absorverem água",
-   "body": "Durante muito tempo pensou-se que a pele inchava com a água. Afinal, as rugas aparecem porque o sistema nervoso simpático contrai os vasos sanguíneos da ponta dos dedos, o volume por baixo da pele diminui e a pele dobra-se.",
-   "example_label": "Exemplo",
-   "example": "Se o nervo de um dedo estiver lesionado, esse dedo não enruga dentro de água. Há médicos que usam este «teste da imersão» como sinal simples de função nervosa.",
-   "note": "Uma das hipóteses para a utilidade das rugas é darem melhor aderência a objetos molhados, como os sulcos de um pneu."
-  },
-  {
-   "id": "a-mudanca-hora",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "A mudança da hora é decidida em Bruxelas, não em Lisboa",
-   "body": "Na União Europeia, todos os países mudam a hora no mesmo dia: adiantam uma hora no último domingo de março e atrasam-na no último domingo de outubro. Portugal escolhe o fuso em que está, mas não as datas da mudança.",
-   "example_label": "Exemplo",
-   "example": "No último domingo de outubro, às 2h da manhã voltam a ser 1h: dormes mais uma hora. Em março perdes essa hora.",
-   "note": "Em 2019 o Parlamento Europeu votou para acabar com a mudança da hora, mas os países nunca chegaram a acordo, por isso tudo continua igual."
-  },
-  {
-   "id": "a-natal-25",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
-   "body": "Os Evangelhos não dizem a data do nascimento de Jesus. A celebração a 25 de dezembro aparece em Roma no século IV, e uma das explicações mais citadas é que coincidia com festas romanas ligadas ao solstício de inverno e ao Sol. Outra hipótese liga a data a cálculos feitos a partir da data atribuída à morte de Jesus.",
-   "example_label": "Exemplo",
-   "example": "As igrejas ortodoxas que seguem o calendário juliano celebram o Natal a 7 de janeiro: é o mesmo 25 de dezembro, contado num calendário que está 13 dias atrasado.",
-   "note": "Durante séculos, a festa religiosa mais importante do ano não foi o Natal, mas a Páscoa."
-  },
-  {
-   "id": "a-rasto-avioes",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "O rasto branco dos aviões é uma nuvem feita pelo próprio avião",
-   "body": "Os motores libertam vapor de água quente. A 10 km de altitude o ar está a cerca de −50 °C, e esse vapor congela quase de imediato em minúsculos cristais de gelo, à volta das partículas do escape. É, literalmente, uma nuvem fininha.",
-   "example_label": "Exemplo",
-   "example": "Num dia seco, o rasto desaparece em segundos. Num dia húmido em altitude, fica no céu durante horas e espalha-se — é muitas vezes sinal de que o tempo vai mudar.",
-   "note": "É o mesmo fenómeno do bafo que vês quando expiras num dia frio."
-  },
-  {
-   "id": "a-fogo-artificio",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "As cores do fogo de artifício vêm de metais diferentes",
-   "body": "Quando certos metais aquecem, os seus eletrões saltam para níveis de energia mais altos e, ao voltar, libertam luz com uma cor específica de cada elemento. O fogo de artifício usa sais desses metais misturados com pólvora.",
-   "example_label": "Exemplo",
-   "example": "Estrôncio dá vermelho, sódio dá amarelo-laranja, bário dá verde e cobre dá azul. O azul é o mais difícil de conseguir forte e limpo.",
-   "note": "É o mesmo princípio do teste de chama das aulas de química e da luz amarela dos antigos candeeiros de rua de sódio."
-  },
-  {
-   "id": "a-ano-bissexto",
-   "serie": "",
-   "part": 1,
-   "total": 1,
-   "minutes": 2,
-   "title": "Nem todos os anos divisíveis por 4 são bissextos",
-   "body": "Um ano solar dura cerca de 365,2422 dias, um pouco menos do que 365 dias e um quarto. Por isso, no calendário gregoriano, criado em 1582, os anos terminados em 00 só são bissextos se forem divisíveis por 400. Sem essa correção, o calendário escorregava um dia a cada cerca de 128 anos em relação às estações.",
-   "example_label": "Exemplo",
-   "example": "2000 foi bissexto (divisível por 400); 1900 não foi e 2100 também não vai ser. O próximo bissexto é 2028.",
-   "note": "Quando o calendário gregoriano entrou em vigor, em outubro de 1582, Portugal e outros países saltaram diretamente de 4 para 15 de outubro."
-  }
- ],
- "radar": {
-  "updated": "domingo, 20 dez",
-  "urgent": [
-   {
-    "id": "r-vbc",
-    "kind": "Estágio de verão",
-    "title": "Vienna BioCenter Summer School 2027",
-    "status": "Fecha a 11 jan",
-    "detail": "Nove semanas de investigação paga em Viena (cerca de 820 € líquidos por mês, alojamento e viagem pagos). Pede pelo menos dois anos de curso completos e é para ciências da vida: medicina não é referida, por isso confirma antes de te candidatares.",
-    "url": "https://training.vbc.ac.at/summer-school/"
-   }
-  ],
-  "items": [
-   {
-    "id": "r-amgen-cambridge",
-    "kind": "Estágio de verão",
-    "title": "Amgen Scholars Europe — Universidade de Cambridge",
-    "status": "Fecha a 1 fev",
-    "detail": "Programa de investigação pago de 5 jul a 4 set de 2027, com o simpósio europeu incluído. Para estudantes de licenciatura numa universidade europeia; a página de elegibilidade aceitava estudantes de medicina antes de terminarem o 4.º ano.",
-    "url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/eligibility"
-   },
-   {
-    "id": "r-amgen-europa",
-    "kind": "Estágio de verão",
-    "title": "Amgen Scholars Europe — ETH Zurique, Instituto Pasteur, Karolinska, LMU Munique",
-    "status": "Fecha a 1 fev",
-    "detail": "Os mesmos estágios de verão pagos noutras quatro instituições (de finais de junho/julho a início de setembro de 2027), para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma no site de cada instituição.",
-    "url": "https://amgenscholars.com/europe-programme"
-   },
-   {
-    "id": "r-gimm",
-    "kind": "Estágio",
-    "title": "Estágios no GIMM — Gulbenkian Institute for Molecular Medicine",
-    "status": "Candidaturas abertas todo o ano",
-    "detail": "Estágios de investigação em Lisboa para estudantes de licenciatura e mestrado: primeiro arranjas um laboratório com vaga, depois candidatas-te. O acordo com a faculdade pode levar até 6 meses — para o verão, convém começar já.",
-    "url": "https://gimm.pt/?p=217"
-   },
-   {
-    "id": "r-embl",
-    "kind": "Estágio",
-    "title": "Estágios de licenciatura no EMBL",
-    "status": "Candidaturas abertas todo o ano",
-    "detail": "Escreves diretamente ao líder do grupo com CV, motivação e datas. Bolsa e alojamento dependem do laboratório.",
-    "url": "https://www.embl.org/about/info/undergraduates/how-to-apply/"
-   },
-   {
-    "id": "r-aims",
-    "kind": "Congresso",
-    "title": "AIMS Meeting 2027 — Lisboa",
-    "status": "8–11 abr 2027 · inscrições por anunciar",
-    "detail": "Congresso internacional de estudantes de medicina em Lisboa, com competição científica para participantes. Os prazos de resumos ainda não foram publicados.",
-    "url": "https://www.aimsmeeting.org/"
-   },
-   {
-    "id": "r-gulbenkian-nt",
-    "kind": "Bolsa",
-    "title": "Bolsas Gulbenkian Novos Talentos",
-    "status": "Edição 2027 por anunciar (em 2026: 1–30 set)",
-    "detail": "Até 4500 € por ano para alunos do 2.º ao 4.º ano com média mínima de 16,5. As áreas são ciências básicas, humanidades e ciências sociais — medicina não aparece na lista, por isso confirma com a Gulbenkian.",
-    "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2025/05/Regulamento-Bolsa-Gulbenkian-Novos-Talentos-2026.pdf"
-   },
-   {
-    "id": "r-imed",
-    "kind": "Congresso",
-    "title": "iMed Conference — Lisboa",
-    "status": "Edição 2027 por anunciar",
-    "detail": "Congresso da associação de estudantes da NOVA Medical School, com competições científicas. A última edição anunciada na página da faculdade foi em outubro.",
-    "url": "https://www.nms.unl.pt/en-us/faculty/news-and-events/events/detalhe/eventid/17998"
-   }
-  ]
- },
- "historico": {
-  "poemas": [
-   "Ser Poeta — Florbela Espanca",
-   "Para ser grande, sê inteiro — Ricardo Reis (Fernando Pessoa)",
-   "Amor é um fogo que arde sem se ver — Luís de Camões",
-   "\"Hope\" is the thing with feathers — Emily Dickinson",
-   "Na mão de Deus — Antero de Quental",
-   "Inscripção — Camilo Pessanha",
-   "Fim — Mário de Sá-Carneiro",
-   "Autopsicografia — Fernando Pessoa",
-   "Soneto 18 — William Shakespeare",
-   "O Palácio da Ventura — Antero de Quental",
-   "Correspondances — Charles Baudelaire",
-   "Alma minha gentil, que te partiste — Luís de Camões",
-   "Bright star — John Keats",
-   "Ozymandias — Percy Bysshe Shelley",
-   "Sete anos de pastor Jacob servia — Luís de Camões",
-   "Remember — Christina Rossetti",
-   "De Tarde — Cesário Verde",
-   "When You Are Old — W. B. Yeats",
-   "Fanatismo — Florbela Espanca",
-   "Já Bocage não sou!… — Manuel Maria Barbosa du Bocage",
-   "Mar Português — Fernando Pessoa",
-   "Ao longe os barcos de flores — Camilo Pessanha",
-   "I'm nobody! Who are you? — Emily Dickinson",
-   "Chanson d'automne — Paul Verlaine",
-   "Tormento do Ideal — Antero de Quental",
-   "Vaidade — Florbela Espanca",
-   "Magro, de olhos azuis, carão moreno — Manuel Maria Barbosa du Bocage",
-   "Ein Gleiches (Wandrers Nachtlied) — Johann Wolfgang von Goethe"
+  "week_of": "2026-12-28",
+  "poems": [
+    {
+      "title": "Ao longe os barcos de flores",
+      "author": "Camilo Pessanha",
+      "source": "Clepsydra, 1920",
+      "text": "Só, incessante, um som de flauta chora,\nViuva, gracil, na escuridão tranquilla,\n—Perdida voz que de entre as mais se exila,\n—Festões de som dissimulando a hora.\n\nNa orgia, ao longe, que em clarões scintilla\nE os labios, branca, do carmim desflora…\nSó, incessante, um som de flauta chora,\nViuva, gracil, na escuridão tranquilla.\n\nE a orchestra? E os beijos? Tudo a noite, fora,\nCauta, detem. Só modulada trila\nA flauta flebil… Quem ha-de remil-a?\nQuem sabe a dôr que sem razão deplora?\n\nSó, incessante, um som de flauta chora…"
+    },
+    {
+      "title": "Tormento do Ideal",
+      "author": "Antero de Quental",
+      "source": "Os Sonetos Completos, 1886 (1.ª série, 1860–1862)",
+      "text": "Conheci a Belleza que não morre\nE fiquei triste. Como quem da serra\nMais alta que haja, olhando aos pés a terra\nE o mar, vê tudo, a maior nau ou torre,\n\nMinguar, fundir-se, sob a luz que jorre:\nAssim eu vi o mundo e o que elle encerra\nPerder a côr, bem como a nuvem que erra\nAo pôr do sol e sobre o mar discorre.\n\nPedindo à fórma, em vão, a idea pura,\nTropéço, em sombras, na materia dura,\nE encontro a imperfeição de quanto existe.\n\nRecebi o baptismo dos poetas,\nE assentado entre as fórmas incompletas\nPara sempre fiquei pallido e triste."
+    },
+    {
+      "title": "Vaidade",
+      "author": "Florbela Espanca",
+      "source": "Livro de Mágoas, 1919",
+      "text": "Sonho que sou a Poetisa eleita,\nAquela que diz tudo e tudo sabe,\nQue tem a inspiração pura e perfeita,\nQue reúne num verso a imensidade!\n\nSonho que um verso meu tem claridade\nPara encher todo o mundo! E que deleita\nMesmo aqueles que morrem de saudade!\nMesmo os de alma profunda e insatisfeita!\n\nSonho que sou Alguem cá neste mundo...\nAquela de saber vasto e profundo,\nAos pés de quem a terra anda curvada!\n\nE quando mais no ceu eu vou sonhando,\nE quando mais no alto ando voando,\nAcordo do meu sonho...\nE não sou nada!..."
+    },
+    {
+      "title": "Magro, de olhos azuis, carão moreno",
+      "author": "Manuel Maria Barbosa du Bocage",
+      "source": "Autorretrato, soneto, séc. XVIII",
+      "text": "Magro, de olhos azuis, carão moreno,\nBem servido de pés, meão na altura,\nTriste de facha, o mesmo de figura,\nNariz alto no meio, e não pequeno:\n\nIncapaz de assistir num só terreno,\nMais propenso ao furor do que à ternura;\nBebendo em níveas mãos por taça escura\nDe zelos infernais letal veneno:\n\nDevoto incensador de mil deidades\n(Digo, de moças mil) num só momento,\nE somente no altar amando os frades:\n\nEis Bocage, em quem luz algum talento;\nSaíram dele mesmo estas verdades\nNum dia em que se achou mais pachorrento."
+    }
   ],
   "obras": [
-   "A Morte de Ivan Ilitch",
-   "A Lição de Anatomia do Dr. Nicolaes Tulp",
-   "O mapa de John Snow e a bomba de Broad Street",
-   "O Homem Que Confundiu a Mulher com um Chapéu",
-   "O Médico (The Doctor)",
-   "Egas Moniz e um Nobel polémico",
-   "Ensaio sobre a Cegueira",
-   "Frankenstein",
-   "A Criança Doente",
-   "Semmelweis e as mãos lavadas",
-   "A Montanha Mágica",
-   "O Fado",
-   "O bolor que mudou a medicina",
-   "Being Mortal (Ser Mortal)",
-   "A Vida Imortal de Henrietta Lacks",
-   "A Clínica Gross",
-   "«Meus senhores, isto não é uma fraude»",
-   "Contos da Montanha",
-   "Autorretrato com o Dr. Arrieta",
-   "A vacina que atravessou o oceano em braços de crianças",
-   "Meditações",
-   "Caçadores na Neve",
-   "O médico que tinha vergonha de encostar o ouvido",
-   "A Peste",
-   "A Clínica Agnew",
-   "A noite em que acabou o óleo a ferver",
-   "Quando o Respirar se Torna Ar",
-   "O Grupo do Leão",
-   "Paisagem de Inverno com Patinadores",
-   "«Vi a minha morte»",
-   "Um Conto de Natal",
-   "Adoração dos Magos",
-   "A trégua de Natal de 1914",
-   "O Imperador de Todas as Doenças",
-   "Experiência com um Pássaro numa Bomba de Ar"
+    {
+      "id": "o-simonet-autopsia",
+      "kind": "Pintura",
+      "title": "¡Y tenía corazón! (Anatomia do coração)",
+      "author": "Enrique Simonet",
+      "year": "1890",
+      "teaser": "Um médico idoso segura nas mãos o coração de uma jovem morta, deitada nua na mesa de autópsia. O título responde a quem a julgou: «e tinha coração!».",
+      "context": [
+        "É uma tela enorme, com cerca de 291 × 177 cm, pintada em Roma, onde Simonet estava como bolseiro, e apresentada em junho de 1890 na Real Academia de San Fernando, em Madrid. Pertence ao Museo del Prado, que a tem depositada no Museo de Málaga.",
+        "A cena é fria e quase clínica: luz de janela, instrumentos, o corpo pálido. Mas o título transforma-a numa pergunta moral sobre a mulher que ali está, provavelmente pobre e sem ninguém que a reclamasse.",
+        "Compara com a Lição de Anatomia de Rembrandt, que já viste: lá a dissecação é um espetáculo público de saber; aqui é um momento a sós entre o médico e uma pessoa."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ver no Prado",
+        "url": "https://www.museodelprado.es/en/the-collection/art-work/an-autopsy/d2351d88-907d-4525-85fc-aac39e7703d7"
+      }
+    },
+    {
+      "id": "o-barnard-coracao",
+      "kind": "História",
+      "title": "O primeiro coração transplantado",
+      "author": "Groote Schuur Hospital, Cidade do Cabo",
+      "year": "3 dez 1967",
+      "teaser": "Uma jovem atropelada, um merceeiro de 53 anos a morrer do coração e um cirurgião que decidiu tentar o que ninguém tinha feito.",
+      "context": [
+        "Na noite de 2 para 3 de dezembro de 1967, Denise Darvall, de 25 anos, foi atropelada na Cidade do Cabo com a mãe, que morreu no local. Denise ficou com lesões cerebrais irreversíveis. O pai, Edward, pensou quatro minutos e autorizou a doação.",
+        "Christiaan Barnard transplantou-lhe o coração para Louis Washkansky, de 53 anos. A operação correu bem, mas os medicamentos para evitar a rejeição baixavam-lhe as defesas: morreu de pneumonia 18 dias depois.",
+        "Os rins de Denise foram para um rapaz de 10 anos que não era branco, uma doação que em plena África do Sul do apartheid foi polémica. O caso também obrigou a medicina a discutir o que é estar morto quando o coração ainda bate."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ler na History",
+        "url": "https://www.history.com/this-day-in-history/December-3/first-human-heart-transplant"
+      }
+    },
+    {
+      "id": "o-os-maias",
+      "kind": "Livro",
+      "title": "Os Maias",
+      "author": "Eça de Queirós",
+      "year": "1888",
+      "teaser": "Um jovem médico rico volta a Lisboa cheio de planos, abre consultório e laboratório, e acaba a fazer quase nada. Pelo meio, apaixona-se pela mulher errada.",
+      "context": [
+        "O subtítulo é «Episódios da Vida Romântica». Carlos da Maia forma-se em medicina em Coimbra e instala-se no Ramalhete, a casa da família, na Lisboa dos anos 1870. Tem talento e dinheiro; falta-lhe vontade.",
+        "Com o amigo João da Ega, Carlos passeia por jantares, corridas e salões, e Eça aproveita para retratar sem piedade a elite do país. A paixão por Maria Eduarda leva a uma revelação que não te vamos estragar se ainda não leste.",
+        "Lido por quem estuda medicina, é também um retrato do médico que se perde: a vocação que não resiste ao conforto."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ler na Infopédia",
+        "url": "https://www.infopedia.pt/$os-maias"
+      }
+    },
+    {
+      "id": "o-vermeer-astronomo",
+      "kind": "Pintura",
+      "title": "O Astrónomo",
+      "author": "Johannes Vermeer",
+      "year": "1668",
+      "teaser": "Um homem junto à janela estende a mão para um globo celeste. Tudo à volta é real: o globo, o livro aberto e até o quadro na parede existiram.",
+      "context": [
+        "Pequeno (cerca de 51 × 45 cm), está no Louvre. O globo é de Jodocus Hondius e o livro aberto na mesa é identificado como uma edição de 1621 de um tratado de Adriaan Metius sobre astronomia e navegação. Na parede, uma pintura de Moisés salvo das águas.",
+        "Tem um par, O Geógrafo, com o que parece ser o mesmo modelo. Há quem sugira que seja Antonie van Leeuwenhoek, o pai da microscopia, que era de Delft como Vermeer; é uma hipótese, não um facto.",
+        "Na Segunda Guerra o quadro foi roubado à família Rothschild pelos nazis e destinado ao museu que Hitler queria em Linz; voltou depois da guerra."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ler na Wikipédia",
+        "url": "https://en.wikipedia.org/wiki/The_Astronomer_(Vermeer)"
+      }
+    },
+    {
+      "id": "o-leonard-thompson",
+      "kind": "História",
+      "title": "O rapaz que recebeu a primeira insulina",
+      "author": "Toronto General Hospital",
+      "year": "11 jan 1922",
+      "teaser": "Leonard Thompson tinha 13 anos e estava a morrer de diabetes. A primeira injeção quase não serviu; a segunda mudou a medicina.",
+      "context": [
+        "Antes de 1922, a diabetes tipo 1 era uma sentença: a única coisa que prolongava a vida era uma dieta de fome. Em Toronto, a equipa de Banting, Best, Macleod e Collip extraía insulina de pâncreas de animais.",
+        "A 11 de janeiro de 1922, Leonard levou a primeira injeção. O extrato era impuro, deu-lhe uma reação alérgica e o efeito foi fraco. Collip purificou-o e, a partir de 23 de janeiro, Leonard recebeu injeções diárias: a glicose caiu e ele recuperou.",
+        "Viveu mais 13 anos com insulina e morreu aos 26, de pneumonia. Nesse ano novo de 1922 a diabetes deixou de ser uma morte certa para passar a ser uma doença crónica."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ver no Science Museum",
+        "url": "https://collection.sciencemuseumgroup.org.uk/people/cp167047/leonard-thompson"
+      }
+    },
+    {
+      "id": "o-origem-especies",
+      "kind": "Livro",
+      "title": "A Origem das Espécies",
+      "author": "Charles Darwin",
+      "year": "1859",
+      "teaser": "Darwin esperou mais de vinte anos para publicar a ideia. Quando o fez, a primeira tiragem esgotou nos livreiros num só dia.",
+      "context": [
+        "Saiu em novembro de 1859, em Londres. Os 1250 exemplares da primeira edição foram todos encomendados pelos livreiros logo no primeiro dia, e em janeiro de 1860 já havia uma segunda edição de 3000.",
+        "A ideia central é simples: os indivíduos variam, parte dessa variação herda-se, e os que sobrevivem e se reproduzem mais deixam mais descendentes. Ao longo de muitas gerações, isso basta para formar espécies novas.",
+        "Darwin quase não fala de humanos no livro; deixou isso para A Descendência do Homem, em 1871. Hoje a evolução é a base de quase tudo o que estudas, das resistências aos antibióticos ao cancro."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ler na Wikipédia",
+        "url": "https://www.wikipedia.org/wiki/Origin_of_Species"
+      }
+    },
+    {
+      "id": "o-holbein-embaixadores",
+      "kind": "Pintura",
+      "title": "Os Embaixadores",
+      "author": "Hans Holbein, o Jovem",
+      "year": "1533",
+      "teaser": "Dois franceses ricos posam rodeados de instrumentos científicos. Aos pés deles flutua uma mancha estranha que, vista de lado, é uma caveira.",
+      "context": [
+        "Óleo sobre carvalho, com cerca de 207 × 209 cm, na National Gallery de Londres, que o comprou em 1890. Retrata Jean de Dinteville, embaixador francês em Inglaterra, e o amigo Georges de Selve, bispo.",
+        "Na prateleira de cima, instrumentos para o céu; na de baixo, para a Terra: um globo, um livro de aritmética, um alaúde com uma corda partida e um livro de hinos luteranos, num tempo de Igreja dividida.",
+        "A caveira é uma anamorfose: só aparece direita quando te pões à direita do quadro e olhas de baixo, quase rente à tela. No canto superior esquerdo, meio escondido pela cortina, há um pequeno crucifixo. Tudo o que sabem e têm, diz o quadro, acaba."
+      ],
+      "image": null,
+      "link": {
+        "label": "Ver na National Gallery",
+        "url": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors"
+      }
+    }
   ],
   "aprende": [
-   "Porque é que subir de escalão no IRS não te faz ganhar menos",
-   "O IRS que te descontam no recibo não é o imposto final",
-   "Porque é que te pedem o NIF em cada fatura",
-   "Porque é que o céu é azul (e o pôr do sol é laranja)",
-   "Como nasce uma lei na Assembleia da República",
-   "O que pode o Presidente da República fazer a uma lei",
-   "Quem controla a inflação na zona euro — e como",
-   "Ao comparar empréstimos, olha para a TAEG, não para a TAN",
-   "No crédito à habitação com taxa variável, pagas Euribor + spread",
-   "Se o teu banco falir, o dinheiro está garantido até 100 000 €",
-   "Porque é que o gelo flutua (e porque isso importa)",
-   "Um telemóvel ou portátil comprado novo tem 3 anos de garantia",
-   "A regra dos 72: quanto tempo leva o dinheiro a duplicar",
-   "O que mede, afinal, o PIB",
-   "As estações do ano não acontecem porque a Terra se afasta do Sol",
-   "Porque é que se deita sal nas estradas geladas",
-   "O salário que te anunciam é bruto — o que recebes é menos",
-   "A empresa paga à Segurança Social mais do que tu",
-   "Em Portugal, o salário anual divide-se em 14 pagamentos",
-   "Nas legislativas não se vota no primeiro-ministro",
-   "Porque é que o BCE quer 2% de inflação, e não 0%",
-   "Nas compras online tens 14 dias para devolver, sem explicar porquê",
-   "Uma loja física não é obrigada a trocar uma prenda que não serve",
-   "O Livro de Reclamações também existe online",
-   "Quem decide o Orçamento do Estado é o Parlamento, não o Governo",
-   "O pão não fica duro por secar — fica duro porque o amido se reorganiza",
-   "Um ETF é um cesto de ações que compras de uma só vez",
-   "O dia mais curto não é o dia em que o Sol se põe mais cedo",
-   "O subsídio de Natal é obrigatório e tem prazo: 15 de dezembro",
-   "As faturas que pedes com NIF só contam no IRS se estiverem bem classificadas",
-   "Quem decide o salário mínimo é o Governo, por decreto-lei",
-   "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
-   "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
-   "As cores do fogo de artifício vêm de metais diferentes",
-   "Nem todos os anos divisíveis por 4 são bissextos",
-   "O mar é salgado porque os rios lhe levam sal há milhões de anos",
-   "Os dedos enrugam na água por ordem dos nervos, não por absorverem água",
-   "A mudança da hora é decidida em Bruxelas, não em Lisboa",
-   "O rasto branco dos aviões é uma nuvem feita pelo próprio avião"
-  ]
- }
+    {
+      "id": "a-periodo-experimental",
+      "serie": "O teu primeiro contrato",
+      "part": 1,
+      "total": 3,
+      "minutes": 2,
+      "title": "No período experimental, qualquer das partes pode sair sem justificar",
+      "body": "Nos primeiros tempos de um contrato, a lei deixa empresa e trabalhador experimentarem-se. Durante esse período, qualquer um pode acabar o contrato sem invocar justa causa e, em regra, sem aviso prévio (Código do Trabalho, art. 114.º).",
+      "example_label": "Exemplo",
+      "example": "Num contrato sem termo, o período experimental é de 90 dias para a maioria dos trabalhadores; 180 dias para quem procura o primeiro emprego, desempregados de longa duração e cargos técnicos ou de confiança; 240 para direção. Num contrato a termo, 30 dias (ou 15, se durar menos de 6 meses).",
+      "note": "Há uma exceção a favor de quem trabalha: se o período já passou dos 60 dias, a empresa tem de avisar com 7 dias de antecedência; se passou dos 120, com 15."
+    },
+    {
+      "id": "a-ferias-22-dias",
+      "serie": "O teu primeiro contrato",
+      "part": 2,
+      "total": 3,
+      "minutes": 2,
+      "title": "Tens direito a 22 dias úteis de férias por ano, e não podes trocá-los por dinheiro",
+      "body": "O direito a férias é anual e irrenunciável: são 22 dias úteis (Código do Trabalho, arts. 237.º a 239.º). Fins de semana e feriados não contam.",
+      "example_label": "Exemplo",
+      "example": "No ano em que entras, tens 2 dias úteis por cada mês completo de trabalho, até 20, e só os podes gozar ao fim de 6 meses. Se entrares em março, por exemplo, ganhas até 20 dias nesse ano.",
+      "note": "Só os dias acima de 20 podem ser trocados por dinheiro, e apenas se quiseres. Os primeiros 20 têm mesmo de ser gozados."
+    },
+    {
+      "id": "a-aviso-previo",
+      "serie": "O teu primeiro contrato",
+      "part": 3,
+      "total": 3,
+      "minutes": 2,
+      "title": "Para te despedires, tens de avisar com 30 ou 60 dias de antecedência",
+      "body": "Quem sai por iniciativa própria não precisa de justificar, mas tem de avisar por escrito (Código do Trabalho, art. 400.º). Num contrato sem termo, o aviso é de 30 dias se tiveres até 2 anos de casa, e de 60 dias se tiveres mais.",
+      "example_label": "Exemplo",
+      "example": "Num contrato a termo, são 30 dias se o contrato durar 6 meses ou mais, e 15 se durar menos. Se saíres sem cumprir o aviso, a empresa pode exigir-te uma indemnização igual à remuneração dos dias em falta.",
+      "note": "O contrato pode prever um aviso maior para cargos de responsabilidade. Lê-o antes de assinar."
+    },
+    {
+      "id": "a-face-lua",
+      "serie": "",
+      "part": 1,
+      "total": 1,
+      "minutes": 2,
+      "title": "Vemos sempre a mesma face da Lua porque ela gira tão depressa como dá a volta à Terra",
+      "body": "A Lua roda sobre si mesma, mas uma volta dela demora o mesmo que uma volta à Terra: cerca de 27 dias. Por isso tem sempre o mesmo lado virado para nós. Chama-se rotação síncrona.",
+      "example_label": "Exemplo",
+      "example": "Experimenta andar à volta de uma cadeira sempre de cara para ela: no fim, deste uma volta inteira sobre ti próprio, mas a cadeira nunca te viu as costas.",
+      "note": "Não foi sorte: a gravidade da Terra deformou ligeiramente a Lua e foi travando a rotação dela até as duas acertarem. A «face oculta» não é escura; apanha tanto sol como a outra, só não a vemos daqui."
+    },
+    {
+      "id": "a-1-janeiro",
+      "serie": "",
+      "part": 1,
+      "total": 1,
+      "minutes": 2,
+      "title": "O ano começa a 1 de janeiro por herança de Roma, não da astronomia",
+      "body": "Nada no céu marca o dia 1 de janeiro: não é solstício nem equinócio. A data vem de Roma, onde os novos cônsules passaram a tomar posse a 1 de janeiro, e o calendário de Júlio César manteve-a como início do ano.",
+      "example_label": "Exemplo",
+      "example": "Na Europa medieval, muitos lugares começavam o ano noutras datas, como o 25 de março ou o Natal. O 1 de janeiro só se tornou geral aos poucos, ao longo dos séculos seguintes.",
+      "note": "O nome janeiro vem de Jano, o deus romano das portas e dos começos, que tinha duas caras: uma a olhar para trás e outra para a frente."
+    },
+    {
+      "id": "a-herdeiros-legitimarios",
+      "serie": "",
+      "part": 1,
+      "total": 1,
+      "minutes": 3,
+      "title": "Em Portugal não podes deixar a herança toda a quem quiseres",
+      "body": "Uma parte da herança, a legítima, está reservada por lei ao cônjuge, aos filhos e, se não houver filhos, aos pais. Só sobre o resto, a quota disponível, podes decidir livremente em testamento.",
+      "example_label": "Como funciona",
+      "example": "Com cônjuge e filhos, a legítima é dois terços: só podes dispor de um terço. Se deixares só o cônjuge, a legítima é metade. Com um único filho, também metade; com dois ou mais, dois terços.",
+      "note": "Mesmo que o testamento diga outra coisa, os herdeiros legitimários podem exigir a parte deles."
+    },
+    {
+      "id": "a-rotas-avioes",
+      "serie": "",
+      "part": 1,
+      "total": 1,
+      "minutes": 2,
+      "title": "As rotas dos aviões parecem curvas no mapa porque o mapa é que está torto",
+      "body": "A Terra é uma esfera e o caminho mais curto entre dois pontos é um arco de círculo máximo. Num mapa plano, que tem de esticar a esfera, esse arco aparece curvado.",
+      "example_label": "Exemplo",
+      "example": "Um voo de Lisboa para Los Angeles sobe na direção da Gronelândia antes de descer sobre o Canadá. No mapa parece uma volta enorme; num globo, estica-se um fio entre as duas cidades e vê-se que é o caminho direto.",
+      "note": "Os ventos também contam: as companhias ajustam a rota todos os dias para apanhar ou fugir à corrente de jato."
+    }
+  ],
+  "radar": {
+    "updated": "domingo, 27 dez",
+    "urgent": [
+      {
+        "id": "r-vbc",
+        "kind": "Estágio de verão",
+        "title": "Vienna BioCenter Summer School 2027",
+        "status": "Fecha a 11 jan",
+        "detail": "Nove semanas de investigação paga em Viena (cerca de 820 € líquidos por mês, alojamento e viagem pagos). Pede pelo menos dois anos de curso completos e é para ciências da vida: medicina não é referida, por isso confirma antes de te candidatares.",
+        "url": "https://training.vbc.ac.at/summer-school/"
+      }
+    ],
+    "items": [
+      {
+        "id": "r-amgen-cambridge",
+        "kind": "Estágio de verão",
+        "title": "Amgen Scholars Europe — Universidade de Cambridge",
+        "status": "Fecha a 1 fev",
+        "detail": "Programa de investigação pago de 5 jul a 4 set de 2027, com o simpósio europeu incluído. Para estudantes de licenciatura numa universidade europeia; a página de elegibilidade aceitava estudantes de medicina antes de terminarem o 4.º ano.",
+        "url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/eligibility"
+      },
+      {
+        "id": "r-amgen-europa",
+        "kind": "Estágio de verão",
+        "title": "Amgen Scholars Europe — ETH Zurique, Instituto Pasteur, Karolinska, LMU Munique",
+        "status": "Fecha a 1 fev",
+        "detail": "Os mesmos estágios de verão pagos noutras quatro instituições (de finais de junho/julho a início de setembro de 2027), para estudantes inscritos numa universidade europeia. A elegibilidade de medicina varia: confirma no site de cada instituição.",
+        "url": "https://amgenscholars.com/europe-programme"
+      },
+      {
+        "id": "r-gimm",
+        "kind": "Estágio",
+        "title": "Estágios no GIMM — Gulbenkian Institute for Molecular Medicine",
+        "status": "Candidaturas abertas todo o ano",
+        "detail": "Estágios de investigação em Lisboa para estudantes de licenciatura e mestrado: primeiro arranjas um laboratório com vaga, depois candidatas-te. O acordo com a faculdade pode levar até 6 meses — para o verão, convém começar já.",
+        "url": "https://gimm.pt/?p=217"
+      },
+      {
+        "id": "r-embl",
+        "kind": "Estágio",
+        "title": "Estágios de licenciatura no EMBL",
+        "status": "Candidaturas abertas todo o ano",
+        "detail": "Escreves diretamente ao líder do grupo com CV, motivação e datas. Bolsa e alojamento dependem do laboratório.",
+        "url": "https://www.embl.org/about/info/undergraduates/how-to-apply/"
+      },
+      {
+        "id": "r-aims",
+        "kind": "Congresso",
+        "title": "AIMS Meeting 2027 — Lisboa",
+        "status": "8–11 abr 2027 · inscrições por anunciar",
+        "detail": "Congresso internacional de estudantes de medicina em Lisboa, com competição científica para participantes. Os prazos de resumos ainda não foram publicados.",
+        "url": "https://www.aimsmeeting.org/"
+      },
+      {
+        "id": "r-gulbenkian-nt",
+        "kind": "Bolsa",
+        "title": "Bolsas Gulbenkian Novos Talentos",
+        "status": "Edição 2027 por anunciar (em 2026: 1–30 set)",
+        "detail": "Até 4500 € por ano para alunos do 2.º ao 4.º ano com média mínima de 16,5. As áreas são ciências básicas, humanidades e ciências sociais — medicina não aparece na lista, por isso confirma com a Gulbenkian.",
+        "url": "https://cdn.gulbenkian.pt/wp-content/uploads/2025/05/Regulamento-Bolsa-Gulbenkian-Novos-Talentos-2026.pdf"
+      },
+      {
+        "id": "r-imed",
+        "kind": "Congresso",
+        "title": "iMed Conference — Lisboa",
+        "status": "Edição 2027 por anunciar",
+        "detail": "Congresso da associação de estudantes da NOVA Medical School, com competições científicas. A última edição anunciada na página da faculdade foi em outubro.",
+        "url": "https://www.nms.unl.pt/en-us/faculty/news-and-events/events/detalhe/eventid/17998"
+      }
+    ]
+  },
+  "historico": {
+    "poemas": [
+      "Ser Poeta — Florbela Espanca",
+      "Para ser grande, sê inteiro — Ricardo Reis (Fernando Pessoa)",
+      "Amor é um fogo que arde sem se ver — Luís de Camões",
+      "\"Hope\" is the thing with feathers — Emily Dickinson",
+      "Na mão de Deus — Antero de Quental",
+      "Inscripção — Camilo Pessanha",
+      "Fim — Mário de Sá-Carneiro",
+      "Autopsicografia — Fernando Pessoa",
+      "Soneto 18 — William Shakespeare",
+      "O Palácio da Ventura — Antero de Quental",
+      "Correspondances — Charles Baudelaire",
+      "Alma minha gentil, que te partiste — Luís de Camões",
+      "Bright star — John Keats",
+      "Ozymandias — Percy Bysshe Shelley",
+      "Sete anos de pastor Jacob servia — Luís de Camões",
+      "Remember — Christina Rossetti",
+      "De Tarde — Cesário Verde",
+      "When You Are Old — W. B. Yeats",
+      "Fanatismo — Florbela Espanca",
+      "Já Bocage não sou!… — Manuel Maria Barbosa du Bocage",
+      "Mar Português — Fernando Pessoa",
+      "Ao longe os barcos de flores — Camilo Pessanha",
+      "I'm nobody! Who are you? — Emily Dickinson",
+      "Chanson d'automne — Paul Verlaine",
+      "Tormento do Ideal — Antero de Quental",
+      "Vaidade — Florbela Espanca",
+      "Magro, de olhos azuis, carão moreno — Manuel Maria Barbosa du Bocage",
+      "Ein Gleiches (Wandrers Nachtlied) — Johann Wolfgang von Goethe"
+    ],
+    "obras": [
+      "A Morte de Ivan Ilitch",
+      "A Lição de Anatomia do Dr. Nicolaes Tulp",
+      "O mapa de John Snow e a bomba de Broad Street",
+      "O Homem Que Confundiu a Mulher com um Chapéu",
+      "O Médico (The Doctor)",
+      "Egas Moniz e um Nobel polémico",
+      "Ensaio sobre a Cegueira",
+      "Frankenstein",
+      "A Criança Doente",
+      "Semmelweis e as mãos lavadas",
+      "A Montanha Mágica",
+      "O Fado",
+      "O bolor que mudou a medicina",
+      "Being Mortal (Ser Mortal)",
+      "A Vida Imortal de Henrietta Lacks",
+      "A Clínica Gross",
+      "«Meus senhores, isto não é uma fraude»",
+      "Contos da Montanha",
+      "Autorretrato com o Dr. Arrieta",
+      "A vacina que atravessou o oceano em braços de crianças",
+      "Meditações",
+      "Caçadores na Neve",
+      "O médico que tinha vergonha de encostar o ouvido",
+      "A Peste",
+      "A Clínica Agnew",
+      "A noite em que acabou o óleo a ferver",
+      "Quando o Respirar se Torna Ar",
+      "O Grupo do Leão",
+      "Paisagem de Inverno com Patinadores",
+      "«Vi a minha morte»",
+      "Um Conto de Natal",
+      "Adoração dos Magos",
+      "A trégua de Natal de 1914",
+      "O Imperador de Todas as Doenças",
+      "Experiência com um Pássaro numa Bomba de Ar",
+      "¡Y tenía corazón! (Anatomia do coração)",
+      "O primeiro coração transplantado",
+      "Os Maias",
+      "O Astrónomo",
+      "O rapaz que recebeu a primeira insulina",
+      "A Origem das Espécies",
+      "Os Embaixadores"
+    ],
+    "aprende": [
+      "Porque é que subir de escalão no IRS não te faz ganhar menos",
+      "O IRS que te descontam no recibo não é o imposto final",
+      "Porque é que te pedem o NIF em cada fatura",
+      "Porque é que o céu é azul (e o pôr do sol é laranja)",
+      "Como nasce uma lei na Assembleia da República",
+      "O que pode o Presidente da República fazer a uma lei",
+      "Quem controla a inflação na zona euro — e como",
+      "Ao comparar empréstimos, olha para a TAEG, não para a TAN",
+      "No crédito à habitação com taxa variável, pagas Euribor + spread",
+      "Se o teu banco falir, o dinheiro está garantido até 100 000 €",
+      "Porque é que o gelo flutua (e porque isso importa)",
+      "Um telemóvel ou portátil comprado novo tem 3 anos de garantia",
+      "A regra dos 72: quanto tempo leva o dinheiro a duplicar",
+      "O que mede, afinal, o PIB",
+      "As estações do ano não acontecem porque a Terra se afasta do Sol",
+      "Porque é que se deita sal nas estradas geladas",
+      "O salário que te anunciam é bruto — o que recebes é menos",
+      "A empresa paga à Segurança Social mais do que tu",
+      "Em Portugal, o salário anual divide-se em 14 pagamentos",
+      "Nas legislativas não se vota no primeiro-ministro",
+      "Porque é que o BCE quer 2% de inflação, e não 0%",
+      "Nas compras online tens 14 dias para devolver, sem explicar porquê",
+      "Uma loja física não é obrigada a trocar uma prenda que não serve",
+      "O Livro de Reclamações também existe online",
+      "Quem decide o Orçamento do Estado é o Parlamento, não o Governo",
+      "O pão não fica duro por secar — fica duro porque o amido se reorganiza",
+      "Um ETF é um cesto de ações que compras de uma só vez",
+      "O dia mais curto não é o dia em que o Sol se põe mais cedo",
+      "O subsídio de Natal é obrigatório e tem prazo: 15 de dezembro",
+      "As faturas que pedes com NIF só contam no IRS se estiverem bem classificadas",
+      "Quem decide o salário mínimo é o Governo, por decreto-lei",
+      "Ninguém sabe em que dia nasceu Jesus — o 25 de dezembro foi uma escolha",
+      "O Tribunal Constitucional pode travar uma lei antes de ela entrar em vigor",
+      "As cores do fogo de artifício vêm de metais diferentes",
+      "Nem todos os anos divisíveis por 4 são bissextos",
+      "O mar é salgado porque os rios lhe levam sal há milhões de anos",
+      "Os dedos enrugam na água por ordem dos nervos, não por absorverem água",
+      "A mudança da hora é decidida em Bruxelas, não em Lisboa",
+      "O rasto branco dos aviões é uma nuvem feita pelo próprio avião",
+      "No período experimental, qualquer das partes pode sair sem justificar",
+      "Tens direito a 22 dias úteis de férias por ano, e não podes trocá-los por dinheiro",
+      "Para te despedires, tens de avisar com 30 ou 60 dias de antecedência",
+      "Vemos sempre a mesma face da Lua porque ela gira tão depressa como dá a volta à Terra",
+      "O ano começa a 1 de janeiro por herança de Roma, não da astronomia",
+      "Em Portugal não podes deixar a herança toda a quem quiseres",
+      "As rotas dos aviões parecem curvas no mapa porque o mapa é que está torto"
+    ]
+  }
 }
