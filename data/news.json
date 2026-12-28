@@ -1,132 +1,94 @@
 {
- "date": "2026-12-27",
- "updated_at": "2026-12-27T19:11:52+00:00",
+ "date": "2026-12-28",
+ "updated_at": "2026-12-28T06:13:05+00:00",
  "items": [
   {
-   "id": "n-20261227-sudao-etiopia",
+   "id": "n-20261228-cuba-caricom",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Sudão acusa a Etiópia de lhe declarar guerra através das RSF; Adis Abeba nega",
-   "summary": "O ministro dos Negócios Estrangeiros sudanês diz que houve ataques lançados a partir de território etíope; a Etiópia rejeita qualquer envolvimento e pede um cessar-fogo.",
-   "body": "O chefe da diplomacia do Sudão, Mohieddin Salem, afirmou no sábado que a Etiópia atacou o país por intermédio das Forças de Apoio Rápido (RSF), o grupo paramilitar que combate o exército desde 2023, e classificou-o como uma declaração de guerra. Os combates decorrem perto da passagem fronteiriça de al-Qallabat, no leste do Sudão. O exército diz ter repelido os atacantes para a Etiópia, enquanto o governo paralelo liderado pelas RSF afirma ter tomado a passagem, que Cartum fechou por tempo indeterminado.\n\nO Ministério dos Negócios Estrangeiros etíope negou envolvimento, prometeu impedir que qualquer das partes use o seu território e acusou o exército sudanês de apoiar grupos armados contra a Etiópia. O primeiro-ministro Abiy Ahmed garantiu a Emmanuel Macron que o país não pretende entrar na guerra. O Conselho de Segurança da ONU faz uma reunião de emergência na segunda-feira, a pedido do Sudão.",
-   "context": "A guerra no Sudão começou em abril de 2023 por causa da integração das RSF no exército e já fez dezenas de milhares de mortos e quase 14 milhões de deslocados. O país está na prática dividido: o exército controla o norte, o leste e o centro, e as RSF a maior parte do Darfur e zonas do sul.",
+   "title": "Países das Caraíbas oferecem-se para mediar entre Cuba e os EUA; Havana diz que não se rende",
+   "summary": "A maioria dos líderes da CARICOM avisou que uma ação militar pode desestabilizar a região, enquanto Trump diz decidir nas próximas semanas.",
+   "body": "A maioria dos líderes da Comunidade das Caraíbas (CARICOM), que junta 15 países, ofereceu-se no domingo para servir de intermediária entre Washington e Havana, se ambos aceitarem, para baixar a tensão e aliviar a crise humanitária em Cuba. A organização avisou que uma ação militar poderia afetar os cubanos e os cidadãos caribenhos que vivem ou estudam na ilha. A Guiana reservou a sua posição e Trindade e Tobago demarcou-se da declaração.\n\nTrump disse que decidirá nas próximas semanas se avança com uma ação militar e, questionado sobre uma mudança de regime, respondeu que logo se vê. O Presidente cubano, Miguel Díaz-Canel, afirmou no sábado que Cuba não se rende e que o país atualizou os seus planos de defesa. Os EUA têm feito exercícios navais perto de Guantánamo.",
+   "context": "A tensão subiu desde que Trump impôs, em janeiro, um bloqueio de combustível que provoca apagões frequentes e agravou a crise económica cubana. México, Brasil, África do Sul, Irão e China manifestaram apoio a Cuba e pediram aos EUA que não usem a força.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+     "name": "Al Jazeera / Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
     }
    ]
   },
   {
-   "id": "n-20261227-ventura-natal",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Ventura chama vazia à mensagem de Natal de Montenegro e junta-se às críticas da oposição",
-   "summary": "O líder do Chega diz que o primeiro-ministro está desligado das dificuldades das famílias e acusa-o de chamar populista a qualquer medida que melhore a vida das pessoas.",
-   "body": "Num vídeo enviado às redações no sábado, André Ventura classificou a mensagem de Natal de Luís Montenegro como um discurso vazio, sem ligação às dificuldades das pessoas, das famílias e das empresas, e um sinal de fracasso do Governo. Rejeitou o argumento do primeiro-ministro de que as respostas moderadas e previsíveis evitam medidas populistas.\n\nSegundo Ventura, os portugueses queriam respostas sobre os problemas nas urgências, a subida dos combustíveis e a crise da habitação. Na véspera, PS, Livre e BE já tinham criticado a mensagem, enquanto PSD e CDS-PP a elogiaram como realista e responsável.",
-   "context": "Na mensagem, Montenegro defendeu medidas moderadas, previsíveis e realistas e recusou propostas que ponham em risco as contas públicas. Como o Governo da AD é minoritário, precisa do apoio de outros partidos para aprovar leis no Parlamento.",
-   "sources": [
-    {
-     "name": "ECO / Lusa",
-     "url": "https://eco.sapo.pt/2026/12/26/ventura-acusa-primeiro-ministro-de-discurso-absolutamente-vazio/"
-    },
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/25/discurso-pequenino-e-desconhecedor-da-realidade-partidos-de-esquerda-criticam-mensagem-de-natal-de-montenegro/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261227-precos-2027",
+   "id": "n-20261228-trump-chips",
    "tema": "economia",
    "edicao": "manhã",
-   "title": "O que fica mais caro em janeiro: rendas, portagens, luz e gás sobem; passes ficam congelados",
-   "summary": "As rendas podem subir até 2,56%, as portagens 3,83% em média e a luz 1,9%, enquanto o salário mínimo passa para 970 euros e a maioria das pensões aumenta 3,4%.",
-   "body": "A tarifa regulada de eletricidade sobe 1,9% em janeiro, entre 73 cêntimos e 1,50 euros por mês, e a do gás cerca de 2%, depois de uma subida de 6,4% em outubro. As rendas podem ser atualizadas até 2,56%, o que numa renda de 750 euros dá mais 19,20 euros por mês. As portagens sobem em média 3,83%.\n\nOs passes Navegante, em Lisboa, e Andante, no Porto, mantêm-se em 30 e 40 euros, mas os bilhetes ocasionais podem subir até 2,66%. As operadoras de telecomunicações vão aumentar preços em datas diferentes, à exceção da Digi. Do lado dos rendimentos, o salário mínimo sobe 50 euros, para 970, e as pensões até 1110,78 euros aumentam 3,4%.",
-   "context": "O coeficiente de atualização das rendas é o aumento máximo que os senhorios podem aplicar nos contratos em curso; em 2026 tinha sido de 2,24%. No pão não está previsto um aumento generalizado, embora cada padaria possa ajustar preços.",
+   "title": "Trump recusa assinar a lei que trava chips para a China, mas deixa-a entrar em vigor",
+   "summary": "O Presidente chamou a lei hostil e insultuosa para Pequim e diz que uma grande compra chinesa de soja ficou sem efeito; a lei deverá vigorar no início de janeiro sem a sua assinatura.",
+   "body": "Numa publicação no domingo, Donald Trump anunciou que não vai assinar a Lei de Modernização dos Controlos de Exportação de 2026, aprovada por unanimidade no Senado e por 331 votos a zero na Câmara dos Representantes, mas que também não a vai travar. A lei deverá entrar em vigor automaticamente no início de janeiro. Trump disse que o texto prejudica gravemente a relação com a China e que uma grande compra agrícola chinesa, incluindo soja, ficou sem efeito.\n\nA 24 de dezembro, Trump tinha dito aos jornalistas que assinaria a lei, admitindo que ainda não a tinha lido. O diploma exige mecanismos de segurança nos chips para verificar se foram desviados ilegalmente e aumenta algumas multas por violação das regras de exportação de 300 mil para 1,2 milhões de dólares. Pequim voltou a pedir que a lei não seja aplicada e ameaçou retaliar.",
+   "context": "Como Trump optou por não a vetar, a lei avança sem a sua assinatura e o Congresso não precisa de voltar a votá-la. O diploma surge depois de meses de escrutínio à Nvidia, com relatos de chips desviados para a China através de Singapura.",
    "sources": [
     {
-     "name": "Observador",
-     "url": "https://observador.pt/especiais/da-conta-da-luz-ao-carrinho-de-compras-o-ano-novo-chega-com-aumentos-o-que-vai-mudar-nos-precos-em-2027/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
     }
    ]
   },
   {
-   "id": "n-20261227-insetos-virus",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "Mosquito-tigre e vírus Shamonda: o que se sabe sobre as novas ameaças transmitidas por insetos em Portugal",
-   "summary": "O mosquito-tigre já foi encontrado em 28 concelhos e há insetos infetados com o vírus Shamonda em seis distritos, mas a DGS considera muito baixo o risco para as pessoas.",
-   "body": "O mosquito-tigre (Aedes albopictus), capaz de transmitir dengue, chikungunya e Zika, foi detetado pela primeira vez em Portugal em 2017 e já se espalhou do Norte ao Algarve, ao Alentejo, a Lisboa e ao Centro. O relatório de 2025 da rede de vigilância REVIVE encontrou-o em 28 concelhos, mais 10 do que no ano anterior. Este ano não foram detetados agentes patogénicos nos mosquitos capturados, e os 19 casos de dengue e 4 de chikungunya registados até novembro foram todos importados.\n\nO vírus Shamonda, transmitido entre animais por pequenas moscas do género Culicoides, causou em França o primeiro caso humano documentado, num homem gravemente imunodeprimido que morreu de encefalite em outubro. Até 30 de outubro, foram capturados insetos infetados em seis distritos portugueses. O centro europeu de controlo de doenças (ECDC) classifica o risco como baixo para a população geral e moderado para imunodeprimidos; a DGS considera-o muito baixo e não há casos humanos em Portugal.",
-   "context": "Um vetor é um ser vivo, geralmente um inseto, que transporta um agente infeccioso de um hospedeiro para outro sem ficar doente. Na Madeira, o Aedes aegypti esteve na origem de um surto de dengue em 2012 com mais de 2000 casos, a primeira transmissão local sustentada na UE desde a década de 1920.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/especiais/do-mosquito-tigre-ao-virus-shamonda-as-novas-ameacas-que-chegam-a-portugal-atraves-dos-insetos-picadores/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261227-chade-boko-haram",
+   "id": "n-20261228-bangladesh-hasina",
    "tema": "mundo",
    "edicao": "manhã",
-   "title": "Ataque do Boko Haram mata 56 soldados no Chade, perto da fronteira com o Níger",
-   "summary": "O exército chadiano diz que os combates na região do lago Chade duraram quase cinco horas e que mais de 200 combatentes do grupo foram mortos.",
-   "body": "Uma patrulha militar do Chade foi atacada na quinta-feira perto da fronteira com o Níger, na região do lago Chade. Segundo o exército, morreram pelo menos 56 soldados e 145 ficaram feridos, entre eles o comandante da zona. Do lado do Boko Haram, o exército diz ter morto mais de 200 combatentes, incluindo quatro líderes.\n\nO presidente da Comissão da União Africana condenou o ataque e pediu uma resposta regional mais forte e mais apoio internacional, e Emmanuel Macron manifestou solidariedade com o Chade.",
-   "context": "O lago Chade é uma zona pantanosa partilhada pela Nigéria, Camarões, Níger e Chade, palco de ataques frequentes do Boko Haram e de outros grupos armados. A cooperação regional enfraqueceu depois de o Níger anunciar, em março de 2025, a saída da força conjunta multinacional criada em 2015 para os combater.",
+   "title": "Bangladesh em tensão com o regresso anunciado de Sheikh Hasina, que arrisca ser presa à chegada",
+   "summary": "Um polícia foi morto a tiro num distrito junto à Índia e pelo menos 26 pessoas morreram desde meados de novembro em violência ligada à antiga primeira-ministra.",
+   "body": "A Liga Awami, partido de Sheikh Hasina que está proibido, anunciou que a antiga primeira-ministra regressa esta segunda-feira do exílio na Índia, pela fronteira de Benapole. No domingo, um polícia foi morto a tiro e outro ferido no distrito de Jessore, e a polícia acusa apoiantes de Hasina de ataques com cocktails molotov e de fogo posto em várias cidades. Desde meados de novembro morreram pelo menos 26 pessoas e milhares de apoiantes da Liga Awami foram detidos.\n\nO procurador-chefe Aminul Islam avisou que Hasina será detida de imediato se voltar. O governo do primeiro-ministro Tarique Rahman, do BNP, promete punho de ferro contra quem violar a lei.",
+   "context": "Hasina fugiu para a Índia em 2024, depois de uma revolta liderada por estudantes. No ano passado, um tribunal do Bangladesh condenou-a à morte à revelia por crimes contra a humanidade na repressão dos protestos, acusação que ela nega.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+     "name": "Al Jazeera / AFP / Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
     }
    ]
   },
   {
-   "id": "n-20261227-nova-zelandia-fogo",
-   "tema": "ambiente",
+   "id": "n-20261228-servia-saicic",
+   "tema": "europa",
    "edicao": "manhã",
-   "title": "Incêndio perto de Christchurch destrói 16 casas e obriga mais de 600 pessoas a sair no dia de Natal",
-   "summary": "O fogo já queimou mais de 2900 hectares na Ilha do Sul da Nova Zelândia e foi declarado o estado de emergência em Christchurch e Selwyn.",
-   "body": "Um incêndio em West Melton, a oeste de Christchurch, destruiu pelo menos 16 casas e queimou mais de 2900 hectares. Mais de 600 pessoas foram retiradas no dia de Natal e foi declarado o estado de emergência em Christchurch e em Selwyn. Perto de 100 bombeiros e várias equipas de helicópteros combatem as chamas.\n\nAs linhas de contenção estavam 70% seguras, mas o comandante distrital avisou que uma mudança do vento pode pôr em risco outras propriedades e que as equipas deverão ficar no terreno pelo menos duas semanas. A causa ainda não é conhecida.",
-   "context": "Em dezembro é verão no hemisfério sul, a época de maior risco de incêndio na Nova Zelândia. Os bombeiros usaram um contrafogo, uma técnica que queima vegetação de forma controlada à frente das chamas para lhes retirar combustível.",
+   "title": "Professor de química apoiado pelos estudantes caminha para vencer as presidenciais na Sérvia",
+   "summary": "Radomir Saicic terá cerca de 84% dos votos segundo uma projeção, numa eleição boicotada pelo partido de Aleksandar Vučić e com pouca participação.",
+   "body": "Radomir Saicic, de 65 anos, professor de química apoiado pelo movimento estudantil, declarou vitória nas eleições presidenciais de domingo. A organização de observação Crta projeta que obtenha 83,7%, bem acima dos 50% necessários para evitar uma segunda volta. Às 16h, a participação rondava os 25%.\n\nO Partido Progressista Sérvio, de Aleksandar Vučić, boicotou a votação depois de uma pesada derrota nas legislativas de outubro. Os adversários de Saicic eram o ministro do Interior cessante, Ivica Dačić, e o empresário Bogoljub Karić, ambos antigos aliados de Vučić.",
+   "context": "Na Sérvia, o Presidente comanda as forças armadas e indica o primeiro-ministro, mas o poder executivo está sobretudo no governo, que em janeiro deverá passar a ser liderado pelo antigo governador do banco central Dejan Šoškić. Vučić demitiu-se da Presidência em setembro para tentar regressar ao cargo de primeiro-ministro.",
    "sources": [
     {
-     "name": "Al Jazeera / AFP",
-     "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate"
+     "name": "Al Jazeera / AFP / AP / Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
     }
    ]
   },
   {
-   "id": "n-20261227-libano",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Israel mata o chefe de Estado-Maior do Hezbollah e bombardeia o vale de Bekaa",
-   "summary": "Joseph Aoun fala numa escalada perigosa, enquanto o Hezbollah suspende o bloqueio à estrada do aeroporto de Beirute para o funeral.",
-   "body": "Mohammad Ali Sharaf, conhecido como Abu Issa, morreu com mais duas pessoas num ataque aéreo israelita a sul de Beirute na noite de sábado, e o Hezbollah confirmou a morte no domingo, segundo a Al Jazeera. No domingo, Israel bombardeou o vale de Bekaa e destruiu um edifício em Nabi Chit depois de uma ordem de evacuação, a primeira em meses, ferindo elementos da proteção civil. O Hezbollah diz que anunciará mais tarde o que vai fazer, e o Presidente libanês considerou os ataques uma escalada perigosa e uma violação da soberania do país.",
-   "context": "Desde 1 de dezembro, apoiantes do Hezbollah protestam na estrada do aeroporto de Beirute contra o envio de um caso de explosivos para o Conselho Judicial, e no domingo a MEA cancelou 36 voos. O protesto foi suspenso para permitir o funeral do comandante.",
+   "id": "n-20261228-cuba-alzheimer",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Cuba aprova um medicamento próprio para a doença de Alzheimer, com base num ensaio pequeno",
+   "summary": "O NeuralCIM, do Centro de Imunologia Molecular de Havana, recebeu registo definitivo para Alzheimer ligeiro a moderado, mas só está aprovado em Cuba.",
+   "body": "O regulador cubano do medicamento concedeu registo definitivo ao NeuralCIM, desenvolvido pelo Centro de Imunologia Molecular (CIM) de Havana, para doentes com Alzheimer ligeiro a moderado. A aprovação baseia-se num ensaio publicado com 170 doentes, em que as pontuações cognitivas melhoraram ao longo de 48 semanas no grupo tratado e pioraram no grupo placebo.\n\nO estudo foi financiado pelo próprio CIM e pelo Ministério da Saúde cubano, e os autores reconhecem que a amostra é pequena e que são precisos estudos mais longos. O CIM diz estar pronto para produzir o medicamento para Cuba e para pedidos do estrangeiro, mas não tem aprovação fora do país.",
+   "context": "Num ensaio controlado com placebo, um grupo recebe o fármaco e outro uma substância inativa, para separar o efeito real do medicamento de outros fatores. Com apenas 170 doentes e financiamento dos próprios criadores, o resultado precisa de ser confirmado em estudos maiores e independentes antes de se poder dizer que o fármaco funciona.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know"
+     "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
     }
    ]
   },
   {
-   "id": "n-20261227-servia",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Sérvia escolhe Presidente com o partido de Vučić a boicotar e pouca afluência às urnas",
-   "summary": "O favorito é Radomir Saicic, da Lista dos Estudantes, e o partido de Aleksandar Vučić não apresentou candidato.",
-   "body": "Às 10h tinham votado cerca de 5% dos eleitores, menos do que em eleições anteriores, segundo a Lusa no Observador. Saicic tinha 75% na última sondagem e enfrenta Ivica Dačić e o empresário Bogoljub Karić, sancionado pela UE desde 2022, enquanto o Partido Progressista Sérvio de Vučić apelou ao boicote. As urnas fecharam às 19h de Lisboa e é preciso mais de metade dos votos para ganhar à primeira volta.",
-   "context": "Estão inscritos cerca de 6,45 milhões de eleitores e a OSCE enviou cerca de 300 observadores. Os primeiros resultados eram esperados uma hora depois do fecho das urnas.",
+   "id": "n-20261228-camaroes-concerto",
+   "tema": "sociedade",
+   "edicao": "manhã",
+   "title": "Esmagamento à entrada de um concerto em Iaundé mata pelo menos 21 pessoas",
+   "summary": "Milhares de fãs tentaram entrar ao mesmo tempo por portões estreitos antes de um concerto do rapper francês Tiakola, no Estádio Militar da capital dos Camarões.",
+   "body": "Pelo menos 21 pessoas morreram e 31 ficaram feridas no sábado à noite à entrada do Estádio Militar Ngoa-Ekelle, em Iaundé, segundo a Presidência dos Camarões. Testemunhas contam que a verificação dos bilhetes um a um gerou impaciência e que quem estava atrás começou a empurrar para os portões; um trabalhador do evento disse que apareceu mais gente do que os 15 mil esperados.\n\nAs autoridades abriram um inquérito e o ministro da Administração Territorial, Paul Atanga Nji, confirmou que o esmagamento aconteceu à entrada do recinto.",
+   "context": "Num esmagamento de multidão, a pressão dos corpos impede as pessoas de expandir o tórax, e a maioria das mortes resulta de asfixia por compressão e não de quedas. Em 2022, pelo menos oito pessoas morreram num episódio semelhante noutro estádio de Iaundé, durante um jogo da Taça das Nações Africanas.",
    "sources": [
     {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/27/presidenciais-servias-decorrem-com-menor-participacao-do-que-eleicoes-anteriores/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
     }
    ]
   }
