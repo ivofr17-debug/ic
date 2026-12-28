@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "updated_at": "2026-12-28T06:13:05+00:00",
+ "updated_at": "2026-12-28T19:10:01+00:00",
  "items": [
   {
    "id": "n-20261228-cuba-caricom",
@@ -89,6 +89,44 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    }
+   ]
+  },
+  {
+   "id": "n-20261228-cuba-ataque",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "EUA bombardeiam o porto de Havana e Cuba corta relações diplomáticas com Washington",
+   "summary": "Trump diz ter destruído um estaleiro naval onde se faziam drones de ataque; Havana fala num ataque injustificado, com um ferido, e pede reuniões de urgência na ONU.",
+   "body": "Durante a noite, aviões F-35 lançaram 32 bombas contra uma instalação militar e um estaleiro no porto de Havana, a partir de fora do espaço aéreo cubano, segundo Trump e o secretário da Defesa citados pela Al Jazeera. Díaz-Canel disse que houve um ferido e danos em infraestruturas, negou que Cuba tenha armas ofensivas e garantiu que as forças armadas estão prontas para responder, enquanto o ministro dos Negócios Estrangeiros anunciou o corte de relações com os EUA. França, China, Rússia, México e Itália criticaram o ataque e o Reino Unido apelou ao respeito pelo direito internacional; Trump avisou que uma retaliação traria um ataque mais forte.",
+   "context": "O ataque surge horas depois de os países das Caraíbas se terem oferecido para mediar, e após meses de sanções e de um bloqueio ao combustível que agravou a falta de energia na ilha. Segundo a Al Jazeera, Cuba é o oitavo país atacado pelos EUA desde que Trump voltou à Casa Branca, em janeiro de 2025.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "name": "DN",
+     "url": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump"
+    }
+   ]
+  },
+  {
+   "id": "n-20261228-gouveia-melo",
+   "tema": "política nacional",
+   "edicao": "tarde",
+   "title": "Ministério Público arquiva o caso dos contratos da Marinha que tocava Gouveia e Melo",
+   "summary": "O almirante, que nunca foi arguido, diz que o seu nome foi usado por motivos políticos durante a campanha presidencial.",
+   "body": "O DIAP de Almada investigava 57 ajustes diretos feitos pela Marinha entre 2017 e 2020, quando Gouveia e Melo era seu comandante, sobretudo compras a uma empresa entretanto dissolvida, e o arquivamento foi confirmado pela Procuradoria-Geral da República, segundo o Observador. O almirante nunca foi constituído arguido nem ouvido no processo. Admite possíveis falhas administrativas, mas nega qualquer intenção e diz que o sistema teve medo de um candidato independente.",
+   "context": "O caso foi noticiado em dezembro de 2025, em plena campanha para as presidenciais, quando Gouveia e Melo já tinha perdido a liderança das sondagens, e depois disso caiu para quarto lugar. Em 2024, o Tribunal de Contas já tinha dispensado os responsáveis de responsabilidade financeira.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/28/ministerio-publico-arquiva-caso-dos-contratos-da-marinha-a-envolver-gouveia-e-melo-usaram-o-meu-nome-por-motivos-politicos-diz-almirante/"
     }
    ]
   }
