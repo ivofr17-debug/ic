@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T06:14:04+00:00",
+ "updated_at": "2026-12-29T19:09:45+00:00",
  "items": [
   {
    "id": "n-20261229-cuba-reacoes",
@@ -97,6 +97,44 @@
     {
      "name": "Al Jazeera / AFP",
      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-cuba-onu",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Na ONU, os EUA defendem o ataque a Cuba e o Reino Unido diz que não o pode apoiar",
+   "summary": "O embaixador Mike Waltz comparou Cuba aos huthis do Iémen numa reunião de urgência do Conselho de Segurança pedida pela Rússia e pela China.",
+   "body": "Waltz defendeu a ordem de Trump e afirmou que as alegadas armas ofensivas de Havana ameaçavam as rotas marítimas de energia dos EUA, segundo a Al Jazeera. Em Londres, o primeiro-ministro Andy Burnham escreveu que não viu provas que justifiquem a ação americana e que por isso não a pode apoiar, embora sem a condenar. Putin telefonou a Díaz-Canel para lhe manifestar solidariedade, e nos EUA mais de 120 juristas assinaram uma carta aberta de preocupação.",
+   "context": "O ataque de segunda-feira atingiu um estaleiro e uma instalação militar no porto de Havana e levou Cuba a cortar relações com Washington. Segundo a Al Jazeera, as condenações mais diretas vieram sobretudo de governos não ocidentais, como México, Brasil, China e Irão, além de França.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/liveblogs/chefe-da-diplomacia-chinesa-condena-uso-da-forca-pelos-eua-em-cuba/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-clima-prejuizos",
+   "tema": "ambiente",
+   "edicao": "tarde",
+   "title": "Os dez piores desastres climáticos de 2026 custaram cerca de 127 mil milhões de euros",
+   "summary": "Um relatório da Christian Aid inclui a tempestade Kristin, que em janeiro causou cerca de 4,2 mil milhões de euros de danos em Portugal e Espanha.",
+   "body": "A conta, feita com dados da corretora de seguros Aon, só inclui danos físicos diretos, por isso o custo real deverá ser maior, segundo a Lusa no Observador. As tempestades nos EUA lideram, com mais de 50 mil milhões de euros, seguidas das tempestades e cheias na Europa, com cerca de 25 mil milhões, e da seca europeia, que bateu um recorde em França. O relatório lembra ainda impactos difíceis de contabilizar, como mais de 50 mil mortes nas ondas de calor europeias.",
+   "context": "A Christian Aid publica esta lista todos os anos e usa-a para defender cortes rápidos nas emissões e que os maiores poluidores paguem a recuperação e a adaptação. A organização sublinha que quem menos contribuiu para a crise climática é muitas vezes quem mais sofre com ela.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/29/desastres-climaticos-causaram-prejuizos-de-127-mil-milhoes-de-euros-em-2026/"
     }
    ]
   }
