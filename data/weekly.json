@@ -2,6 +2,36 @@
   "week_of": "2026-12-28",
   "poems": [
     {
+      "title": "De Tarde",
+      "author": "Cesário Verde",
+      "source": "O Livro de Cesário Verde, 1887",
+      "text": "Naquele pic-nic de burguesas,\nHouve uma coisa simplesmente bela,\nE que, sem ter história nem grandezas,\nEm todo o caso dava uma aguarela.\n\nFoi quando tu, descendo do burrico,\nFoste colher, sem imposturas tolas,\nA um granzoal azul de grão-de-bico\nUm ramalhete rubro de papoulas.\n\nPouco depois, em cima duns penhascos,\nNós acampamos, inda o Sol se via;\nE houve talhadas de melão, damascos,\nE pão-de-ló molhado em malvasia.\n\nMas, todo púrpuro a sair da renda\nDos teus dois seios como duas rolas,\nEra o supremo encanto da merenda\nO ramalhete rubro das papoulas!"
+    },
+    {
+      "title": "Fanatismo",
+      "author": "Florbela Espanca",
+      "source": "Livro de Soror Saudade, 1923",
+      "text": "Minh'alma, de sonhar-te, anda perdida.\nMeus olhos andam cegos de te vêr!\nNão és sequer razão do meu viver,\nPois que tu és já toda a minha vida!\n\nNão vejo nada assim enlouquecida...\nPasso no mundo, meu Amôr, a lêr\nNo misterioso livro do teu sêr\nA mesma história tantas vezes lida!\n\n«Tudo no mundo é fragil, tudo passa...»\nQuando me dizem isto, toda a graça\nDuma bôca divina fala em mim!\n\nE, olhos postos em ti, digo de rastros:\n«Ah! Podem voar mundos, morrer astros,\nQue tu és como Deus: Principio e Fim!...»"
+    },
+    {
+      "title": "Sete anos de pastor Jacob servia",
+      "author": "Luís de Camões",
+      "source": "Rimas, 1595",
+      "text": "Sete anos de pastor Jacob servia\nLabão, pai de Raquel, serrana bela;\nmas não servia ao pai, servia a ela,\ne a ela só por prémio pretendia.\n\nOs dias, na esperança de um só dia,\npassava, contentando-se com vê-la;\nporém o pai, usando de cautela\nem lugar de Raquel lhe dava Lia.\n\nVendo o triste pastor que com enganos\nlhe fora assi negada a sua pastora,\ncomo se a não tivera merecida;\n\ncomeça de servir outros sete anos,\ndizendo: — Mais servira, se não fora\npara tão longo amor tão curta a vida."
+    },
+    {
+      "title": "Mar Português",
+      "author": "Fernando Pessoa",
+      "source": "Mensagem, 1934 (grafia original)",
+      "text": "Ó mar salgado, quanto do teu sal\nSão lágrimas de Portugal!\nPor te cruzarmos, quantas mães choraram,\nQuantos filhos em vão rezaram!\nQuantas noivas ficaram por casar\nPara que fosses nosso, ó mar!\n\nValeu a pena? Tudo vale a pena\nSe a alma não é pequena.\nQuem quere passar além do Bojador\nTem que passar além da dor.\nDeus ao mar o perigo e o abysmo deu,\nMas nelle é que espelhou o céu."
+    },
+    {
+      "title": "Já Bocage não sou!…",
+      "author": "Manuel Maria Barbosa du Bocage",
+      "source": "Sonetos, c. 1805",
+      "text": "Já Bocage não sou!... À cova escura\nMeu estro vai parar desfeito em vento...\nEu aos Céus ultrajei! O meu tormento\nLeve me torne sempre a terra dura:\n\nConheço agora já quão vã figura\nEm prosa e verso fez meu louco intento;\nMusa!... Tivera algum merecimento\nSe um raio da razão seguisse pura!\n\nEu me arrependo; a língua quase fria\nBrade em alto pregão à mocidade,\nQue atrás do som fantástico corria:\n\nOutro Aretino fui... A santidade\nManchei!... Oh! Se me creste, gente impia,\nRasga meus versos, crê na eternidade!"
+    },
+    {
       "title": "Ao longe os barcos de flores",
       "author": "Camilo Pessanha",
       "source": "Clepsydra, 1920",

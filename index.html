@@ -615,13 +615,35 @@
 
   // ---------- arranque ----------
   const getJSON = f => fetch("data/" + f, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-  Promise.all([getJSON("news.json"), getJSON("weekly.json"), getJSON("ciencia.json"), getJSON("cultura.json")])
-    .then(([n, w, c, k]) => {
-      NEWS = n; WEEK = w; SCI = c; CULT = k;
-      if (!n && !w) throw new Error("sem dados");
-      render(); initCaps();
-    })
-    .catch(() => { app.innerHTML = '<p style="padding:40px;color:#5B5E66">Não foi possível carregar a edição de hoje.</p>'; });
+  let loading = false, lastLoad = 0;
+
+  async function load() {
+    if (loading) return;
+    loading = true;
+    try {
+      const before = JSON.stringify([NEWS, WEEK, SCI, CULT]);
+      const [n, w, c, k] = await Promise.all(["news.json", "weekly.json", "ciencia.json", "cultura.json"].map(getJSON));
+      // se um pedido falhar, mantém o que já estava no ecrã
+      NEWS = n || NEWS; WEEK = w || WEEK; SCI = c || SCI; CULT = k || CULT;
+      if (n && w) lastLoad = Date.now();
+      if (!NEWS && !WEEK) { app.innerHTML = '<p style="padding:40px;color:#5B5E66">Não foi possível carregar a edição de hoje.</p>'; return; }
+      if (!ED || ED.date !== todayISO() || JSON.stringify([NEWS, WEEK, SCI, CULT]) !== before) render();
+    } finally { loading = false; }
+  }
+
+  // No iPhone, a app instalada volta do segundo plano sem recarregar a página: sem isto,
+  // o poema e as notícias ficavam os do último arranque.
+  function refresh() {
+    if (document.visibilityState !== "visible") return;
+    if (ED && ED.date !== todayISO()) { render(); lastLoad = 0; }
+    if (Date.now() - lastLoad > 60e3) load();
+  }
+  document.addEventListener("visibilitychange", refresh);
+  window.addEventListener("pageshow", e => { if (e.persisted) refresh(); });
+  window.addEventListener("online", refresh);
+  setInterval(() => { if (ED && ED.date !== todayISO()) refresh(); }, 60e3);
+
+  load().then(initCaps);
 
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();

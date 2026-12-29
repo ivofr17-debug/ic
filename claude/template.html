@@ -562,6 +562,11 @@
   if (DATA && (DATA.news || DATA.weekly)) {
     NEWS = DATA.news; WEEK = DATA.weekly; SCI = DATA.ciencia; CULT = DATA.cultura || null;
     render(); initCaps();
+    // a página pode ficar aberta de um dia para o outro: muda o poema, a obra e a lição sem reabrir
+    const newDay = () => { if (document.visibilityState === "visible" && ED.date !== todayISO()) render(); };
+    document.addEventListener("visibilitychange", newDay);
+    window.addEventListener("pageshow", newDay);
+    setInterval(newDay, 60e3);
   } else app.innerHTML = '<p style="padding:40px;color:#5B5E66">Não foi possível carregar a edição de hoje.</p>';
 })();
 </script>
