@@ -1,31 +1,31 @@
 {
- "updated": "25 dez",
+ "updated": "29 dez",
  "items": [
   {
-   "id": "c-ischemia-13-anos",
-   "journal": "JAMA",
-   "date": "22 dez 2026",
-   "title": "Na doença coronária estável, cateterismo por rotina não aumenta a sobrevivência ao fim de 11 anos",
-   "pergunta": "Em doentes com doença coronária crónica e isquemia moderada a grave, uma estratégia invasiva inicial (cateterismo e revascularização) vive mais anos do que começar só com medicação?",
-   "desenho": "Seguimento prolongado do ensaio aleatorizado ISCHEMIA (ISCHEMIA-EXTEND), em 320 centros de 37 países, com análise por intenção de tratar (cada doente é analisado no grupo para que foi sorteado, mesmo que tenha mudado de tratamento). Seguimento mediano de 9 anos, até 13,4.",
-   "participantes": "5179 doentes, idade mediana de 64 anos, 23% mulheres, 42% com diabetes, fração de ejeção do ventrículo esquerdo de pelo menos 35%.",
-   "resultado": "Aos 11 anos, a mortalidade total foi de 25,8% no grupo invasivo e de 26,9% no conservador (diferença de −1,0 pontos; IC 95% −4,2 a 2,1; HR 0,97). A mortalidade cardiovascular foi de 15,8% contra 17,1% (HR 0,88; IC 0,75–1,02), sem diferença significativa. A diferença no tempo médio de vida foi de 14 dias.",
-   "limitacao": "Excluiu doentes com doença do tronco comum, angina não controlada ou síndrome coronária aguda recente, por isso não se aplica a esses casos; e só 23% eram mulheres.",
-   "importa": "Reforça que, nestes doentes, a decisão de fazer cateterismo pode ser partilhada com o doente, porque a medicação otimizada sozinha não encurta a vida.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2856396"
+   "id": "c-tiras-fentanil",
+   "journal": "JAMA Network Open",
+   "date": "16 dez 2026",
+   "title": "Distribuir tiras de teste de fentanil não reduziu as overdoses não fatais",
+   "pergunta": "Em pessoas que consomem drogas não reguladas, dar formação e tiras que detetam fentanil nas substâncias reduz as overdoses não fatais?",
+   "desenho": "Ensaio clínico aleatorizado 1:1 em Rhode Island (EUA), com participantes recrutados em dois programas comunitários de troca de seringas e seguidos durante 15 meses. O grupo de intervenção teve cerca de 30 minutos de formação sobre fentanil com treino e entrega de tiras; o grupo de controlo teve uma sessão breve padrão de prevenção de overdose.",
+   "participantes": "520 adultos dos 18 aos 65 anos aleatorizados, 491 incluídos na análise.",
+   "resultado": "Pelo menos uma overdose não fatal ocorreu em 19,3% no grupo das tiras e em 13,4% no grupo de controlo (diferença de 5,9 pontos; IC 95% −0,6 a 12,4; HR ajustado 1,23; IC 0,75–2,03), sem diferença estatisticamente significativa.",
+   "limitacao": "Os intervalos de confiança são largos, por isso o estudo não exclui nem um pequeno benefício nem um pequeno prejuízo; foi feito numa só região onde o fentanil é muito comum.",
+   "importa": "Mostra que saber que uma droga tem fentanil não chega, por si só, para mudar o risco de overdose, o que reforça outras medidas de redução de riscos.",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858144"
   },
   {
-   "id": "c-pelican-hemodinamica",
-   "journal": "JAMA",
-   "date": "22 dez 2026",
-   "title": "Ajustar a terapêutica ao débito cardíaco de cada doente não reduz complicações após grande cirurgia abdominal",
-   "pergunta": "Em doentes de alto risco submetidos a cirurgia abdominal major programada, guiar fluidos e fármacos pelo índice cardíaco de repouso de cada um (o débito cardíaco corrigido para a superfície corporal) reduz complicações graves na primeira semana?",
-   "desenho": "Ensaio clínico aleatorizado multicêntrico, com ocultação simples (só uma das partes envolvidas desconhecia o grupo atribuído), em 12 hospitais universitários da Áustria, Chéquia, Dinamarca, Alemanha e Espanha, entre 2023 e 2025.",
-   "participantes": "1095 doentes analisados, idade mediana de 67 anos, 49,4% mulheres.",
-   "resultado": "O resultado composto (lesão renal aguda, lesão miocárdica aguda, infeção grave, paragem cardíaca não fatal ou morte até ao 7.º dia) ocorreu em 44,3% no grupo individualizado e em 46,9% no grupo com terapêutica habitual (RR 0,94; IC 0,83–1,08; p=0,38). Nenhum dos componentes diferiu entre grupos.",
-   "limitacao": "A ocultação era apenas simples, o que pode influenciar decisões e registos, e o estudo só incluiu cirurgia abdominal programada em centros universitários europeus, o que limita a generalização.",
-   "importa": "Mostra que uma monitorização hemodinâmica mais personalizada, que exige equipamento e tempo, não trouxe benefício clínico face à prática habitual.",
-   "url": "https://jamanetwork.com/journals/jama/fullarticle/2855713"
+   "id": "c-mtc-insonia",
+   "journal": "JAMA Network Open",
+   "date": "17 dez 2026",
+   "title": "Programa escalonado de medicina tradicional chinesa melhorou pouco a insónia, a depressão e a ansiedade ligeiras",
+   "pergunta": "Num programa por patamares de medicina tradicional chinesa nos cuidados primários, os sintomas ligeiros a moderados de insónia, depressão ou ansiedade melhoram face a uma lista de espera?",
+   "desenho": "Ensaio aleatorizado por clusters em escada (stepped-wedge): 18 distritos de Hong Kong passaram da lista de espera para o tratamento em momentos sorteados. O tratamento subia de fitoterapia padronizada para fitoterapia personalizada e, depois, para fitoterapia mais psicoterapia, consoante a resposta.",
+   "participantes": "788 adultos dos 18 aos 65 anos (idade média 45 anos, 76% mulheres) com sintomas ligeiros a moderados.",
+   "resultado": "Face à lista de espera, as escalas baixaram 1,30 pontos na insónia (ISI), 1,08 na depressão (PHQ-9) e 0,89 na ansiedade (GAD-7), todas com p<0,001.",
+   "limitacao": "Não houve ocultação nem placebo, por isso parte do efeito pode dever-se às expectativas, e as diferenças são pequenas face ao intervalo das escalas.",
+   "importa": "Um resultado estatisticamente significativo pode ter pouca relevância clínica, e comparar com uma lista de espera favorece sempre o tratamento.",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858207"
   }
  ]
 }

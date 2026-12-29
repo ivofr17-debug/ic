@@ -1,132 +1,102 @@
 {
- "date": "2026-12-28",
- "updated_at": "2026-12-28T19:10:01+00:00",
+ "date": "2026-12-29",
+ "updated_at": "2026-12-29T06:14:04+00:00",
  "items": [
   {
-   "id": "n-20261228-cuba-caricom",
+   "id": "n-20261229-cuba-reacoes",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Países das Caraíbas oferecem-se para mediar entre Cuba e os EUA; Havana diz que não se rende",
-   "summary": "A maioria dos líderes da CARICOM avisou que uma ação militar pode desestabilizar a região, enquanto Trump diz decidir nas próximas semanas.",
-   "body": "A maioria dos líderes da Comunidade das Caraíbas (CARICOM), que junta 15 países, ofereceu-se no domingo para servir de intermediária entre Washington e Havana, se ambos aceitarem, para baixar a tensão e aliviar a crise humanitária em Cuba. A organização avisou que uma ação militar poderia afetar os cubanos e os cidadãos caribenhos que vivem ou estudam na ilha. A Guiana reservou a sua posição e Trindade e Tobago demarcou-se da declaração.\n\nTrump disse que decidirá nas próximas semanas se avança com uma ação militar e, questionado sobre uma mudança de regime, respondeu que logo se vê. O Presidente cubano, Miguel Díaz-Canel, afirmou no sábado que Cuba não se rende e que o país atualizou os seus planos de defesa. Os EUA têm feito exercícios navais perto de Guantánamo.",
-   "context": "A tensão subiu desde que Trump impôs, em janeiro, um bloqueio de combustível que provoca apagões frequentes e agravou a crise económica cubana. México, Brasil, África do Sul, Irão e China manifestaram apoio a Cuba e pediram aos EUA que não usem a força.",
+   "title": "Ataque dos EUA a Cuba: Guterres condena, a UE pede contenção e Trump ameaça com mais",
+   "summary": "Washington diz ter destruído locais de drones e mísseis em Havana; Cuba cortou relações e promete não fazer concessões, enquanto a ONU fala em violação do direito internacional.",
+   "body": "Os EUA atacaram uma instalação militar e um estaleiro naval em Havana, dizendo ter destruído locais de drones e mísseis que consideravam uma ameaça. Numa conferência de imprensa em Mar-a-Lago, Donald Trump disse que Cuba estava a desenvolver drones, mísseis e sistemas não tripulados, mas admitiu que não havia uma intenção declarada de atacar os EUA, apenas indícios. Avisou que uma retaliação cubana teria uma resposta devastadora.\n\nO secretário-geral da ONU, António Guterres, condenou o ataque como uma violação do direito internacional. Ursula von der Leyen pediu contenção máxima e Kaja Kallas questionou a base legal da operação. México, Brasil, Rússia e China condenaram o ataque. O Presidente cubano, Miguel Díaz-Canel, disse que o país não fará concessões, e Havana cortou relações diplomáticas com Washington.",
+   "context": "O ataque surgiu um dia depois de os países das Caraíbas se oferecerem para mediar, e após meses de pressão norte-americana, incluindo um bloqueio de combustível que agravou a crise humanitária na ilha. O secretário de Estado, Marco Rubio, justificou a operação com a proximidade de Cuba, a cerca de 90 milhas da costa norte-americana.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+    },
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/28/trump-justificou-ofensiva-com-arsenal-cubano-de-drones-e-avisa-havana-para-nao-retaliar/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-prr-ps",
+   "tema": "nacional",
+   "edicao": "manhã",
+   "title": "PS acusa o Governo de falta de transparência no PRR e chama o ministro da Economia ao Parlamento",
+   "summary": "O relatório final da comissão de acompanhamento mostra que 10% dos investimentos estão por concluir e que não há informação final sobre outros 24%.",
+   "body": "O grupo parlamentar do PS acusa o Governo de não ter dado à Comissão Nacional de Acompanhamento do Plano de Recuperação e Resiliência (PRR) a informação de que precisava, sobretudo para o relatório final. Os socialistas vão pedir a audição do ministro da Economia, Manuel Castro Almeida, e do presidente da comissão, Pedro Dominguinhos. A comissão termina o mandato esta segunda-feira, e o PS queria que continuasse até março.\n\nSegundo o sétimo e último relatório de avaliação, dos 138 investimentos analisados, 31% estão operacionais, 35% em consolidação, 10% por concluir e 24% sem informação final. Dominguinhos defendeu uma reflexão profunda sobre as metas falhadas e admitiu que algumas obras continuem em 2027.",
+   "context": "O PRR é o plano português financiado pelo fundo europeu de recuperação criado depois da pandemia, conhecido como bazuca. Este relatório é a sétima e última avaliação externa feita pela comissão de acompanhamento.",
+   "sources": [
+    {
+     "name": "ECO / Lusa",
+     "url": "https://eco.sapo.pt/2026/12/28/ps-critica-falta-de-transparencia-com-prr-e-pede-audicao-do-ministro-da-economia/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-mercados-cuba",
+   "tema": "economia",
+   "edicao": "manhã",
+   "title": "Ataque a Cuba faz cair Wall Street e subir o dólar e as ações da defesa",
+   "summary": "O Nasdaq recuou 0,6% na abertura, as tecnológicas foram as mais penalizadas e o petróleo acalmou depois de uma subida breve.",
+   "body": "Na abertura de segunda-feira, o Nasdaq caiu 0,6%, o S&P 500 0,3% e o Dow Jones 0,2%, com as tecnológicas a perderem mais. As empresas de defesa contrariaram a tendência: a Lockheed Martin subiu 0,7%, a Northrop Grumman 0,4% e a RTX 0,2%.\n\nO dólar valorizou 0,3% e o ouro caiu 1,3%, para cerca de 3593 dólares a onça. O Brent estabilizou nos 90,88 dólares por barril depois de uma subida rápida.",
+   "context": "Em momentos de tensão geopolítica, os investidores costumam procurar ativos considerados seguros, como o dólar, e penalizar setores mais arriscados, como a tecnologia. Já as empresas de armamento tendem a beneficiar da expectativa de mais encomendas militares.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-medicos-legistas",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Médicos legistas vão entrar na carreira médica, depois de 17 anos de reivindicações",
+   "summary": "Um acordo entre o Governo e o Sindicato Independente dos Médicos integra os médicos do Instituto de Medicina Legal na carreira especial médica e alarga-lhes o regime de dedicação plena.",
+   "body": "O Ministério da Justiça anunciou na segunda-feira um acordo com o Sindicato Independente dos Médicos (SIM) que integra os médicos do Instituto Nacional de Medicina Legal e Ciências Forenses na carreira especial médica. Passam também a ter acesso, com adaptações, ao regime de dedicação plena do SNS, e serão fixados níveis normais de produção que servirão de referência para pagar o trabalho pericial extra.\n\nEsta carreira tinha ficado de fora das mudanças e incentivos aplicados às outras carreiras médicas. O Governo diz que o acordo pretende tornar estes lugares mais atrativos e facilitar o recrutamento. Foi também aberto um concurso para 23 técnicos auxiliares forenses.",
+   "context": "Os médicos legistas fazem autópsias, avaliam lesões em vítimas de violência e acidentes e dão pareceres aos tribunais, sendo peças-chave da justiça. As negociações para as carreiras técnicas forenses foram relançadas em junho e deverão terminar em 2027.",
+   "sources": [
+    {
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/28/medicos-legistas-vao-ser-integrados-na-carreira-medica-apos-17-anos-de-reivindicacoes/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261229-fca-agentes-ia",
+   "tema": "tecnologia",
+   "edicao": "manhã",
+   "title": "Regulador britânico avisa: não deem as credenciais do banco a agentes de IA",
+   "summary": "A FCA aconselha os consumidores a limitar o que os agentes de inteligência artificial podem fazer, numa altura em que um em cada oito adultos os deixaria investir sem aprovar cada operação.",
+   "body": "A autoridade de conduta financeira do Reino Unido (FCA) alertou os consumidores para não partilharem palavras-passe ou dados de acesso bancário com agentes de IA. O regulador recomenda verificar o que cada agente consegue fazer, definir limites claros e perceber que ações pode tomar sem voltar a pedir autorização.\n\nUm estudo da FCA concluiu que um em cada oito adultos deixaria um agente investir 100 libras por si sem aprovar cada transação, e que quase um terço dos jovens entre 18 e 24 anos já usou um agente pessoal, contra 16% dos adultos em geral. O HSBC proibiu os clientes de usarem agentes de IA para aceder às contas ou fazer pagamentos.",
+   "context": "Um agente de IA é um programa que não se limita a responder a perguntas: executa tarefas em nome do utilizador, como reservar, comprar ou mover dinheiro. No mês passado, a FCA já tinha avisado as tecnológicas de que podem ser alvo de ação regulatória se os seus agentes entrarem em serviços financeiros regulados, como o aconselhamento.",
    "sources": [
     {
      "name": "Al Jazeera / Reuters",
-     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions"
+     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
     }
    ]
   },
   {
-   "id": "n-20261228-trump-chips",
-   "tema": "economia",
+   "id": "n-20261229-australia-incendios",
+   "tema": "ambiente",
    "edicao": "manhã",
-   "title": "Trump recusa assinar a lei que trava chips para a China, mas deixa-a entrar em vigor",
-   "summary": "O Presidente chamou a lei hostil e insultuosa para Pequim e diz que uma grande compra chinesa de soja ficou sem efeito; a lei deverá vigorar no início de janeiro sem a sua assinatura.",
-   "body": "Numa publicação no domingo, Donald Trump anunciou que não vai assinar a Lei de Modernização dos Controlos de Exportação de 2026, aprovada por unanimidade no Senado e por 331 votos a zero na Câmara dos Representantes, mas que também não a vai travar. A lei deverá entrar em vigor automaticamente no início de janeiro. Trump disse que o texto prejudica gravemente a relação com a China e que uma grande compra agrícola chinesa, incluindo soja, ficou sem efeito.\n\nA 24 de dezembro, Trump tinha dito aos jornalistas que assinaria a lei, admitindo que ainda não a tinha lido. O diploma exige mecanismos de segurança nos chips para verificar se foram desviados ilegalmente e aumenta algumas multas por violação das regras de exportação de 300 mil para 1,2 milhões de dólares. Pequim voltou a pedir que a lei não seja aplicada e ameaçou retaliar.",
-   "context": "Como Trump optou por não a vetar, a lei avança sem a sua assinatura e o Congresso não precisa de voltar a votá-la. O diploma surge depois de meses de escrutínio à Nvidia, com relatos de chips desviados para a China através de Singapura.",
+   "title": "Sul da Austrália em alerta de risco catastrófico de incêndio, com proibição total de fogo",
+   "summary": "As autoridades de Victoria e da Austrália do Sul pediram aos moradores das zonas de maior risco que saiam de casa, por causa do calor intenso e do vento forte.",
+   "body": "Partes de Victoria e da Austrália do Sul estão sob aviso de risco catastrófico de incêndio, o nível mais alto, e Melbourne enfrenta perigo extremo. Na terça-feira foram decretadas proibições totais de fogo em partes dos dois estados, e os serviços de emergência pediram aos residentes das zonas mais expostas que abandonem as casas.\n\nNa Austrália do Sul, os moradores foram aconselhados a preparar um plano de sobrevivência para incêndios. O festival Beyond the Valley, a cerca de 90 minutos de Melbourne, cancelou os dois primeiros dias.",
+   "context": "No sistema australiano de avaliação do perigo de incêndio, o nível catastrófico significa que, se um fogo começar, é provável que não possa ser controlado e que ameace vidas; por isso a recomendação é sair antes. Na vizinha Nova Zelândia, um incêndio perto de Christchurch destruiu pelo menos 16 casas no dia de Natal.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-bangladesh-hasina",
-   "tema": "mundo",
-   "edicao": "manhã",
-   "title": "Bangladesh em tensão com o regresso anunciado de Sheikh Hasina, que arrisca ser presa à chegada",
-   "summary": "Um polícia foi morto a tiro num distrito junto à Índia e pelo menos 26 pessoas morreram desde meados de novembro em violência ligada à antiga primeira-ministra.",
-   "body": "A Liga Awami, partido de Sheikh Hasina que está proibido, anunciou que a antiga primeira-ministra regressa esta segunda-feira do exílio na Índia, pela fronteira de Benapole. No domingo, um polícia foi morto a tiro e outro ferido no distrito de Jessore, e a polícia acusa apoiantes de Hasina de ataques com cocktails molotov e de fogo posto em várias cidades. Desde meados de novembro morreram pelo menos 26 pessoas e milhares de apoiantes da Liga Awami foram detidos.\n\nO procurador-chefe Aminul Islam avisou que Hasina será detida de imediato se voltar. O governo do primeiro-ministro Tarique Rahman, do BNP, promete punho de ferro contra quem violar a lei.",
-   "context": "Hasina fugiu para a Índia em 2024, depois de uma revolta liderada por estudantes. No ano passado, um tribunal do Bangladesh condenou-a à morte à revelia por crimes contra a humanidade na repressão dos protestos, acusação que ela nega.",
-   "sources": [
-    {
-     "name": "Al Jazeera / AFP / Reuters",
-     "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-servia-saicic",
-   "tema": "europa",
-   "edicao": "manhã",
-   "title": "Professor de química apoiado pelos estudantes caminha para vencer as presidenciais na Sérvia",
-   "summary": "Radomir Saicic terá cerca de 84% dos votos segundo uma projeção, numa eleição boicotada pelo partido de Aleksandar Vučić e com pouca participação.",
-   "body": "Radomir Saicic, de 65 anos, professor de química apoiado pelo movimento estudantil, declarou vitória nas eleições presidenciais de domingo. A organização de observação Crta projeta que obtenha 83,7%, bem acima dos 50% necessários para evitar uma segunda volta. Às 16h, a participação rondava os 25%.\n\nO Partido Progressista Sérvio, de Aleksandar Vučić, boicotou a votação depois de uma pesada derrota nas legislativas de outubro. Os adversários de Saicic eram o ministro do Interior cessante, Ivica Dačić, e o empresário Bogoljub Karić, ambos antigos aliados de Vučić.",
-   "context": "Na Sérvia, o Presidente comanda as forças armadas e indica o primeiro-ministro, mas o poder executivo está sobretudo no governo, que em janeiro deverá passar a ser liderado pelo antigo governador do banco central Dejan Šoškić. Vučić demitiu-se da Presidência em setembro para tentar regressar ao cargo de primeiro-ministro.",
-   "sources": [
-    {
-     "name": "Al Jazeera / AFP / AP / Reuters",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-cuba-alzheimer",
-   "tema": "saúde",
-   "edicao": "manhã",
-   "title": "Cuba aprova um medicamento próprio para a doença de Alzheimer, com base num ensaio pequeno",
-   "summary": "O NeuralCIM, do Centro de Imunologia Molecular de Havana, recebeu registo definitivo para Alzheimer ligeiro a moderado, mas só está aprovado em Cuba.",
-   "body": "O regulador cubano do medicamento concedeu registo definitivo ao NeuralCIM, desenvolvido pelo Centro de Imunologia Molecular (CIM) de Havana, para doentes com Alzheimer ligeiro a moderado. A aprovação baseia-se num ensaio publicado com 170 doentes, em que as pontuações cognitivas melhoraram ao longo de 48 semanas no grupo tratado e pioraram no grupo placebo.\n\nO estudo foi financiado pelo próprio CIM e pelo Ministério da Saúde cubano, e os autores reconhecem que a amostra é pequena e que são precisos estudos mais longos. O CIM diz estar pronto para produzir o medicamento para Cuba e para pedidos do estrangeiro, mas não tem aprovação fora do país.",
-   "context": "Num ensaio controlado com placebo, um grupo recebe o fármaco e outro uma substância inativa, para separar o efeito real do medicamento de outros fatores. Com apenas 170 doentes e financiamento dos próprios criadores, o resultado precisa de ser confirmado em estudos maiores e independentes antes de se poder dizer que o fármaco funciona.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-camaroes-concerto",
-   "tema": "sociedade",
-   "edicao": "manhã",
-   "title": "Esmagamento à entrada de um concerto em Iaundé mata pelo menos 21 pessoas",
-   "summary": "Milhares de fãs tentaram entrar ao mesmo tempo por portões estreitos antes de um concerto do rapper francês Tiakola, no Estádio Militar da capital dos Camarões.",
-   "body": "Pelo menos 21 pessoas morreram e 31 ficaram feridas no sábado à noite à entrada do Estádio Militar Ngoa-Ekelle, em Iaundé, segundo a Presidência dos Camarões. Testemunhas contam que a verificação dos bilhetes um a um gerou impaciência e que quem estava atrás começou a empurrar para os portões; um trabalhador do evento disse que apareceu mais gente do que os 15 mil esperados.\n\nAs autoridades abriram um inquérito e o ministro da Administração Territorial, Paul Atanga Nji, confirmou que o esmagamento aconteceu à entrada do recinto.",
-   "context": "Num esmagamento de multidão, a pressão dos corpos impede as pessoas de expandir o tórax, e a maioria das mortes resulta de asfixia por compressão e não de quedas. Em 2022, pelo menos oito pessoas morreram num episódio semelhante noutro estádio de Iaundé, durante um jogo da Taça das Nações Africanas.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-cuba-ataque",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "EUA bombardeiam o porto de Havana e Cuba corta relações diplomáticas com Washington",
-   "summary": "Trump diz ter destruído um estaleiro naval onde se faziam drones de ataque; Havana fala num ataque injustificado, com um ferido, e pede reuniões de urgência na ONU.",
-   "body": "Durante a noite, aviões F-35 lançaram 32 bombas contra uma instalação militar e um estaleiro no porto de Havana, a partir de fora do espaço aéreo cubano, segundo Trump e o secretário da Defesa citados pela Al Jazeera. Díaz-Canel disse que houve um ferido e danos em infraestruturas, negou que Cuba tenha armas ofensivas e garantiu que as forças armadas estão prontas para responder, enquanto o ministro dos Negócios Estrangeiros anunciou o corte de relações com os EUA. França, China, Rússia, México e Itália criticaram o ataque e o Reino Unido apelou ao respeito pelo direito internacional; Trump avisou que uma retaliação traria um ataque mais forte.",
-   "context": "O ataque surge horas depois de os países das Caraíbas se terem oferecido para mediar, e após meses de sanções e de um bloqueio ao combustível que agravou a falta de energia na ilha. Segundo a Al Jazeera, Cuba é o oitavo país atacado pelos EUA desde que Trump voltou à Casa Branca, em janeiro de 2025.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
-    },
-    {
-     "name": "DN",
-     "url": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump"
-    }
-   ]
-  },
-  {
-   "id": "n-20261228-gouveia-melo",
-   "tema": "política nacional",
-   "edicao": "tarde",
-   "title": "Ministério Público arquiva o caso dos contratos da Marinha que tocava Gouveia e Melo",
-   "summary": "O almirante, que nunca foi arguido, diz que o seu nome foi usado por motivos políticos durante a campanha presidencial.",
-   "body": "O DIAP de Almada investigava 57 ajustes diretos feitos pela Marinha entre 2017 e 2020, quando Gouveia e Melo era seu comandante, sobretudo compras a uma empresa entretanto dissolvida, e o arquivamento foi confirmado pela Procuradoria-Geral da República, segundo o Observador. O almirante nunca foi constituído arguido nem ouvido no processo. Admite possíveis falhas administrativas, mas nega qualquer intenção e diz que o sistema teve medo de um candidato independente.",
-   "context": "O caso foi noticiado em dezembro de 2025, em plena campanha para as presidenciais, quando Gouveia e Melo já tinha perdido a liderança das sondagens, e depois disso caiu para quarto lugar. Em 2024, o Tribunal de Contas já tinha dispensado os responsáveis de responsabilidade financeira.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/28/ministerio-publico-arquiva-caso-dos-contratos-da-marinha-a-envolver-gouveia-e-melo-usaram-o-meu-nome-por-motivos-politicos-diz-almirante/"
+     "name": "Al Jazeera / AFP",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
     }
    ]
   }
