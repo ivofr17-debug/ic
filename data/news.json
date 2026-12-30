@@ -1,140 +1,102 @@
 {
- "date": "2026-12-29",
- "updated_at": "2026-12-29T19:09:45+00:00",
+ "date": "2026-12-30",
+ "updated_at": "2026-12-30T06:12:22+00:00",
  "items": [
   {
-   "id": "n-20261229-cuba-reacoes",
+   "id": "n-20261230-cuba-vizinhos",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Ataque dos EUA a Cuba: Guterres condena, a UE pede contenção e Trump ameaça com mais",
-   "summary": "Washington diz ter destruído locais de drones e mísseis em Havana; Cuba cortou relações e promete não fazer concessões, enquanto a ONU fala em violação do direito internacional.",
-   "body": "Os EUA atacaram uma instalação militar e um estaleiro naval em Havana, dizendo ter destruído locais de drones e mísseis que consideravam uma ameaça. Numa conferência de imprensa em Mar-a-Lago, Donald Trump disse que Cuba estava a desenvolver drones, mísseis e sistemas não tripulados, mas admitiu que não havia uma intenção declarada de atacar os EUA, apenas indícios. Avisou que uma retaliação cubana teria uma resposta devastadora.\n\nO secretário-geral da ONU, António Guterres, condenou o ataque como uma violação do direito internacional. Ursula von der Leyen pediu contenção máxima e Kaja Kallas questionou a base legal da operação. México, Brasil, Rússia e China condenaram o ataque. O Presidente cubano, Miguel Díaz-Canel, disse que o país não fará concessões, e Havana cortou relações diplomáticas com Washington.",
-   "context": "O ataque surgiu um dia depois de os países das Caraíbas se oferecerem para mediar, e após meses de pressão norte-americana, incluindo um bloqueio de combustível que agravou a crise humanitária na ilha. O secretário de Estado, Marco Rubio, justificou a operação com a proximidade de Cuba, a cerca de 90 milhas da costa norte-americana.",
+   "title": "Brasil, Canadá e México condenam juntos o ataque a Cuba; Trump diz querer uma Cuba livre",
+   "summary": "Os três países pedem contenção e respeito pela soberania cubana, enquanto Trump garante que Rubio tem tido conversas muito boas com dirigentes de Havana.",
+   "body": "Os chefes da diplomacia do Brasil, Mauro Vieira, do Canadá, Anita Anand, e do México, Roberto Velasco Álvarez, assinaram uma declaração conjunta em que condenam os ataques militares dos EUA a Cuba. Pedem respeito pela soberania e integridade territorial da ilha, contenção, o fim de novas ações militares e proteção dos civis e do acesso à ajuda humanitária. Anand disse que o Canadá está disponível para facilitar o diálogo, com apoio da ONU se for útil.\n\nDonald Trump afirmou que o secretário de Estado, Marco Rubio, está a ter conversas muito boas com dirigentes cubanos e que Washington quer ver uma Cuba livre. Na ONU, o embaixador cubano classificou o ataque como ilegal e não provocado, e o representante norte-americano defendeu que foi feito para proteger a segurança nacional.",
+   "context": "Os EUA atacaram a 28 de dezembro instalações militares em Havana, alegando que destruíram drones ofensivos. A administração não apresentou provas públicas das suas alegações, e congressistas que receberam informação dos serviços secretos disseram não haver sinais de um ataque planeado contra os EUA.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
-    },
-    {
-     "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/28/trump-justificou-ofensiva-com-arsenal-cubano-de-drones-e-avisa-havana-para-nao-retaliar/"
+     "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba"
     },
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
-    }
-   ]
-  },
-  {
-   "id": "n-20261229-prr-ps",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "PS acusa o Governo de falta de transparência no PRR e chama o ministro da Economia ao Parlamento",
-   "summary": "O relatório final da comissão de acompanhamento mostra que 10% dos investimentos estão por concluir e que não há informação final sobre outros 24%.",
-   "body": "O grupo parlamentar do PS acusa o Governo de não ter dado à Comissão Nacional de Acompanhamento do Plano de Recuperação e Resiliência (PRR) a informação de que precisava, sobretudo para o relatório final. Os socialistas vão pedir a audição do ministro da Economia, Manuel Castro Almeida, e do presidente da comissão, Pedro Dominguinhos. A comissão termina o mandato esta segunda-feira, e o PS queria que continuasse até março.\n\nSegundo o sétimo e último relatório de avaliação, dos 138 investimentos analisados, 31% estão operacionais, 35% em consolidação, 10% por concluir e 24% sem informação final. Dominguinhos defendeu uma reflexão profunda sobre as metas falhadas e admitiu que algumas obras continuem em 2027.",
-   "context": "O PRR é o plano português financiado pelo fundo europeu de recuperação criado depois da pandemia, conhecido como bazuca. Este relatório é a sétima e última avaliação externa feita pela comissão de acompanhamento.",
-   "sources": [
-    {
-     "name": "ECO / Lusa",
-     "url": "https://eco.sapo.pt/2026/12/28/ps-critica-falta-de-transparencia-com-prr-e-pede-audicao-do-ministro-da-economia/"
-    }
-   ]
-  },
-  {
-   "id": "n-20261229-mercados-cuba",
-   "tema": "economia",
-   "edicao": "manhã",
-   "title": "Ataque a Cuba faz cair Wall Street e subir o dólar e as ações da defesa",
-   "summary": "O Nasdaq recuou 0,6% na abertura, as tecnológicas foram as mais penalizadas e o petróleo acalmou depois de uma subida breve.",
-   "body": "Na abertura de segunda-feira, o Nasdaq caiu 0,6%, o S&P 500 0,3% e o Dow Jones 0,2%, com as tecnológicas a perderem mais. As empresas de defesa contrariaram a tendência: a Lockheed Martin subiu 0,7%, a Northrop Grumman 0,4% e a RTX 0,2%.\n\nO dólar valorizou 0,3% e o ouro caiu 1,3%, para cerca de 3593 dólares a onça. O Brent estabilizou nos 90,88 dólares por barril depois de uma subida rápida.",
-   "context": "Em momentos de tensão geopolítica, os investidores costumam procurar ativos considerados seguros, como o dólar, e penalizar setores mais arriscados, como a tecnologia. Já as empresas de armamento tendem a beneficiar da expectativa de mais encomendas militares.",
-   "sources": [
+    },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike"
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
     }
    ]
   },
   {
-   "id": "n-20261229-medicos-legistas",
-   "tema": "saúde",
+   "id": "n-20261230-acelerador-carreiras",
+   "tema": "nacional",
    "edicao": "manhã",
-   "title": "Médicos legistas vão entrar na carreira médica, depois de 17 anos de reivindicações",
-   "summary": "Um acordo entre o Governo e o Sindicato Independente dos Médicos integra os médicos do Instituto de Medicina Legal na carreira especial médica e alarga-lhes o regime de dedicação plena.",
-   "body": "O Ministério da Justiça anunciou na segunda-feira um acordo com o Sindicato Independente dos Médicos (SIM) que integra os médicos do Instituto Nacional de Medicina Legal e Ciências Forenses na carreira especial médica. Passam também a ter acesso, com adaptações, ao regime de dedicação plena do SNS, e serão fixados níveis normais de produção que servirão de referência para pagar o trabalho pericial extra.\n\nEsta carreira tinha ficado de fora das mudanças e incentivos aplicados às outras carreiras médicas. O Governo diz que o acordo pretende tornar estes lugares mais atrativos e facilitar o recrutamento. Foi também aberto um concurso para 23 técnicos auxiliares forenses.",
-   "context": "Os médicos legistas fazem autópsias, avaliam lesões em vítimas de violência e acidentes e dão pareceres aos tribunais, sendo peças-chave da justiça. As negociações para as carreiras técnicas forenses foram relançadas em junho e deverão terminar em 2027.",
+   "title": "Orçamento obriga o Governo a acelerar progressões na função pública, dizem juristas",
+   "summary": "Uma norma proposta pelo PS reduz de oito para seis os pontos de avaliação necessários para subir de posição salarial, e o Governo tem de abrir negociações com os sindicatos até ao fim de março.",
+   "body": "O artigo 28.º do Orçamento do Estado para 2027, acrescentado por proposta do PS e aprovado no Parlamento, reduz de oito para seis os pontos de avaliação de desempenho exigidos para uma progressão obrigatória na função pública. Os trabalhadores que já têm seis ou sete pontos seriam os primeiros a beneficiar.\n\nDois advogados ouvidos pelo ECO defendem que, por estar na lei do Orçamento, a medida é vinculativa e não uma mera recomendação. O Governo tem de iniciar negociações com os sindicatos até ao final de março de 2027, mas a lei não fixa prazo para as concluir nem para os trabalhadores sentirem o efeito. O Ministério das Finanças não respondeu ao ECO. Outra norma, proposta pelo BE, prevê recuperar tempo de serviço congelado entre 2005 e 2007 e entre 2011 e 2017, com fórmula ainda por definir.",
+   "context": "Na função pública, a progressão na carreira depende da acumulação de pontos atribuídos nas avaliações de desempenho. Um acelerador semelhante aprovado em 2023 tinha, segundo estimativas do PS, cerca de 350 mil potenciais beneficiários e um custo de 128 milhões de euros.",
    "sources": [
     {
      "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/28/medicos-legistas-vao-ser-integrados-na-carreira-medica-apos-17-anos-de-reivindicacoes/"
+     "url": "https://eco.sapo.pt/2026/12/29/governo-esta-obrigado-a-aplicar-o-novo-acelerador-de-carreiras-na-funcao-publica/"
     }
    ]
   },
   {
-   "id": "n-20261229-fca-agentes-ia",
-   "tema": "tecnologia",
+   "id": "n-20261230-avaliacao-casas",
+   "tema": "economia",
    "edicao": "manhã",
-   "title": "Regulador britânico avisa: não deem as credenciais do banco a agentes de IA",
-   "summary": "A FCA aconselha os consumidores a limitar o que os agentes de inteligência artificial podem fazer, numa altura em que um em cada oito adultos os deixaria investir sem aprovar cada operação.",
-   "body": "A autoridade de conduta financeira do Reino Unido (FCA) alertou os consumidores para não partilharem palavras-passe ou dados de acesso bancário com agentes de IA. O regulador recomenda verificar o que cada agente consegue fazer, definir limites claros e perceber que ações pode tomar sem voltar a pedir autorização.\n\nUm estudo da FCA concluiu que um em cada oito adultos deixaria um agente investir 100 libras por si sem aprovar cada transação, e que quase um terço dos jovens entre 18 e 24 anos já usou um agente pessoal, contra 16% dos adultos em geral. O HSBC proibiu os clientes de usarem agentes de IA para aceder às contas ou fazer pagamentos.",
-   "context": "Um agente de IA é um programa que não se limita a responder a perguntas: executa tarefas em nome do utilizador, como reservar, comprar ou mover dinheiro. No mês passado, a FCA já tinha avisado as tecnológicas de que podem ser alvo de ação regulatória se os seus agentes entrarem em serviços financeiros regulados, como o aconselhamento.",
+   "title": "Avaliação bancária das casas desce pela primeira vez em três anos",
+   "summary": "Em novembro, o valor mediano caiu 25 euros por metro quadrado, para 2257 euros, segundo o INE, embora ainda esteja 9,6% acima de há um ano.",
+   "body": "O valor mediano de avaliação bancária da habitação fixou-se em 2257 euros por metro quadrado em novembro, menos 25 euros (−1,1%) do que em outubro, quando tinha atingido o máximo de sempre. Segundo o INE, é a primeira descida mensal desde novembro de 2023.\n\nEm termos homólogos, ou seja, face ao mesmo mês do ano anterior, a subida continua, mas abrandou para 9,6%. Para uma casa de 100 metros quadrados, a descida mensal equivale a cerca de 2500 euros, e a subida anual a cerca de 19 700 euros.",
+   "context": "A avaliação bancária é o valor que os bancos atribuem a uma casa quando analisam um pedido de crédito à habitação, e serve de referência para o montante que emprestam. Um mês de descida não define uma tendência, mas pode ser um primeiro sinal de abrandamento depois de vários anos de subidas fortes.",
    "sources": [
     {
-     "name": "Al Jazeera / Reuters",
-     "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+     "name": "ECO / INE",
+     "url": "https://eco.sapo.pt/2026/12/29/avaliacao-bancaria-das-casas-desce-pela-primeira-vez-em-tres-anos/"
     }
    ]
   },
   {
-   "id": "n-20261229-australia-incendios",
-   "tema": "ambiente",
+   "id": "n-20261230-msf-sudao-sul",
+   "tema": "saúde",
    "edicao": "manhã",
-   "title": "Sul da Austrália em alerta de risco catastrófico de incêndio, com proibição total de fogo",
-   "summary": "As autoridades de Victoria e da Austrália do Sul pediram aos moradores das zonas de maior risco que saiam de casa, por causa do calor intenso e do vento forte.",
-   "body": "Partes de Victoria e da Austrália do Sul estão sob aviso de risco catastrófico de incêndio, o nível mais alto, e Melbourne enfrenta perigo extremo. Na terça-feira foram decretadas proibições totais de fogo em partes dos dois estados, e os serviços de emergência pediram aos residentes das zonas mais expostas que abandonem as casas.\n\nNa Austrália do Sul, os moradores foram aconselhados a preparar um plano de sobrevivência para incêndios. O festival Beyond the Valley, a cerca de 90 minutos de Melbourne, cancelou os dois primeiros dias.",
-   "context": "No sistema australiano de avaliação do perigo de incêndio, o nível catastrófico significa que, se um fogo começar, é provável que não possa ser controlado e que ameace vidas; por isso a recomendação é sair antes. Na vizinha Nova Zelândia, um incêndio perto de Christchurch destruiu pelo menos 16 casas no dia de Natal.",
-   "sources": [
-    {
-     "name": "Al Jazeera / AFP",
-     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk"
-    }
-   ]
-  },
-  {
-   "id": "n-20261229-cuba-onu",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Na ONU, os EUA defendem o ataque a Cuba e o Reino Unido diz que não o pode apoiar",
-   "summary": "O embaixador Mike Waltz comparou Cuba aos huthis do Iémen numa reunião de urgência do Conselho de Segurança pedida pela Rússia e pela China.",
-   "body": "Waltz defendeu a ordem de Trump e afirmou que as alegadas armas ofensivas de Havana ameaçavam as rotas marítimas de energia dos EUA, segundo a Al Jazeera. Em Londres, o primeiro-ministro Andy Burnham escreveu que não viu provas que justifiquem a ação americana e que por isso não a pode apoiar, embora sem a condenar. Putin telefonou a Díaz-Canel para lhe manifestar solidariedade, e nos EUA mais de 120 juristas assinaram uma carta aberta de preocupação.",
-   "context": "O ataque de segunda-feira atingiu um estaleiro e uma instalação militar no porto de Havana e levou Cuba a cortar relações com Washington. Segundo a Al Jazeera, as condenações mais diretas vieram sobretudo de governos não ocidentais, como México, Brasil, China e Irão, além de França.",
+   "title": "Médicos Sem Fronteiras suspendem duas clínicas no Sudão do Sul depois de ataques ao pessoal",
+   "summary": "Funcionários da organização foram ameaçados à mão armada em Boma e Maruwa, junto à fronteira com a Etiópia; as clínicas param pelo menos seis semanas.",
+   "body": "Os Médicos Sem Fronteiras (MSF) suspenderam por pelo menos seis semanas as atividades em duas clínicas em Boma e Maruwa, no sudeste do Sudão do Sul, depois de membros da equipa terem sido mantidos sob a mira de armas e assediados a 28 de novembro e 18 de dezembro. A organização só voltará com garantias de segurança credíveis e duradouras das autoridades.\n\nO coordenador no país, Ferdinand Atte, disse que as comunidades vão ficar sem cuidados médicos essenciais durante este período e que os ataques a profissionais de saúde não podem ser normalizados.",
+   "context": "Os combates entre o governo e a oposição têm dificultado a chegada de ajuda, com saques, entregas de comida suspensas e bloqueios militares. Agências da ONU alertaram na semana passada que perto de 8,7 milhões de pessoas podem enfrentar fome aguda entre abril e julho de 2027.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/liveblogs/chefe-da-diplomacia-chinesa-condena-uso-da-forca-pelos-eua-em-cuba/"
+     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks"
     }
    ]
   },
   {
-   "id": "n-20261229-clima-prejuizos",
-   "tema": "ambiente",
-   "edicao": "tarde",
-   "title": "Os dez piores desastres climáticos de 2026 custaram cerca de 127 mil milhões de euros",
-   "summary": "Um relatório da Christian Aid inclui a tempestade Kristin, que em janeiro causou cerca de 4,2 mil milhões de euros de danos em Portugal e Espanha.",
-   "body": "A conta, feita com dados da corretora de seguros Aon, só inclui danos físicos diretos, por isso o custo real deverá ser maior, segundo a Lusa no Observador. As tempestades nos EUA lideram, com mais de 50 mil milhões de euros, seguidas das tempestades e cheias na Europa, com cerca de 25 mil milhões, e da seca europeia, que bateu um recorde em França. O relatório lembra ainda impactos difíceis de contabilizar, como mais de 50 mil mortes nas ondas de calor europeias.",
-   "context": "A Christian Aid publica esta lista todos os anos e usa-a para defender cortes rápidos nas emissões e que os maiores poluidores paguem a recuperação e a adaptação. A organização sublinha que quem menos contribuiu para a crise climática é muitas vezes quem mais sofre com ela.",
+   "id": "n-20261230-spacex-lua",
+   "tema": "ciência",
+   "edicao": "manhã",
+   "title": "SpaceX pede autorização para criar uma rede de comunicações entre a Terra e a Lua",
+   "summary": "O projeto Lunarlink, apresentado ao regulador norte-americano das comunicações, quer dar ligação de alta velocidade à superfície lunar e às naves no caminho entre a Terra e a Lua.",
+   "body": "A SpaceX pediu à Comissão Federal de Comunicações dos EUA (FCC) autorização para lançar e operar uma nova rede chamada Lunarlink, noticiou a Reuters. O sistema daria comunicações de alta capacidade na superfície da Lua e para naves em trânsito entre a Terra e a Lua.\n\nA empresa descreve a Lunarlink como a espinha dorsal das comunicações Terra-Lua, à semelhança do que a Starlink faz na Terra. O pedido não indica, segundo o ECO, o número de satélites nem um calendário. As ações da SpaceX subiam 2,23% ao fim da tarde, depois da notícia.",
+   "context": "O espaço cislunar é a região entre a Terra e a órbita da Lua, onde vão circular as futuras missões tripuladas e de carga. Comunicar com o lado oculto da Lua exige satélites em órbita lunar, porque essa face nunca está virada para a Terra.",
    "sources": [
     {
-     "name": "Observador (Lusa)",
-     "url": "https://observador.pt/2026/12/29/desastres-climaticos-causaram-prejuizos-de-127-mil-milhoes-de-euros-em-2026/"
+     "name": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/29/spacex-quer-criar-rede-de-comunicacoes-entre-a-terra-e-a-lua/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261230-migrantes-espanha",
+   "tema": "sociedade",
+   "edicao": "manhã",
+   "title": "Mais de 5700 pessoas morreram este ano a tentar chegar a Espanha, segundo a Caminando Fronteras",
+   "summary": "A rota atlântica para as Canárias concentra quase 3900 mortes, e cerca de 2700 aconteceram depois de partidas da Gâmbia.",
+   "body": "A organização espanhola Caminando Fronteras contabilizou 5735 mortes de pessoas que tentavam chegar a Espanha até 15 de dezembro. Quase 3900 aconteceram na rota atlântica para as Canárias, das quais cerca de 2700 após partidas da Gâmbia, contra 160 registadas a partir desse país em 2025. Segundo a organização, há barcos com mais de 200 pessoas a bordo.\n\nAs chegadas às Canárias também aumentaram: o Ministério do Interior espanhol registou 29 081 entre janeiro e novembro, contra 16 807 no mesmo período de 2025.",
+   "context": "Na rota atlântica, as embarcações, muitas vezes pirogas de madeira com até cerca de 100 pessoas que partem da África Ocidental, em especial do Senegal, podem levar uma semana a chegar às ilhas. Os números da Caminando Fronteras são de uma organização não governamental e não correspondem a estatísticas oficiais do Estado espanhol.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
     }
    ]
   }
