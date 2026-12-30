@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "updated_at": "2026-12-30T06:12:22+00:00",
+ "updated_at": "2026-12-30T19:09:34+00:00",
  "items": [
   {
    "id": "n-20261230-cuba-vizinhos",
@@ -97,6 +97,40 @@
     {
      "name": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+    }
+   ]
+  },
+  {
+   "id": "n-20261230-vagas-especialistas",
+   "tema": "saúde",
+   "edicao": "tarde",
+   "title": "Ministério da Saúde abre 1099 vagas para novos médicos especialistas no SNS",
+   "summary": "Quase metade, 541, são para medicina geral e familiar, com o Algarve e Amadora-Sintra à frente na distribuição.",
+   "body": "O despacho da ministra Ana Paula Martins, publicado em Diário da República, reserva 536 vagas para áreas hospitalares, com a medicina interna (71), a anestesiologia (28) e a ginecologia e obstetrícia (23) entre as que recebem mais, segundo a Lusa no Observador. As vagas de medicina familiar vão a concurso nacional e as hospitalares a concursos de cada ULS. O documento destina-se a quem acabou a especialidade na época especial de 2026 e a outros especialistas que queiram entrar no SNS, e admite assimetrias significativas na distribuição de médicos.",
+   "context": "Os sindicatos médicos tinham criticado o atraso na publicação, porque os recém-especialistas passaram um mês sem saber a que vagas podiam concorrer. A Ordem dos Médicos estima que faltam cerca de 600 anestesiologistas no SNS.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/30/ministerio-abre-1-099-vagas-para-novos-especialistas-541-para-medicos-de-familia/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261230-ucrania-abudhabi",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Depois de falar com Trump, o Kremlin admite nova ronda de negociações sobre a Ucrânia em janeiro",
+   "summary": "O encontro seria em Abu Dhabi, no mesmo dia em que Rússia e Ucrânia trocaram 350 prisioneiros de cada lado.",
+   "body": "O conselheiro diplomático de Putin, Yuri Ushakov, disse que Trump mostrou interesse numa solução rápida e que os enviados Steve Witkoff e Jared Kushner vão preparar a possível ronda, segundo a Lusa no Observador. A troca desta quarta-feira, com mediação dos Emirados e dos EUA, terá uma segunda fase a 31 de dezembro com mais 350 prisioneiros de cada lado. Está também prevista uma trégua de 48 horas na passagem de ano, depois da de Natal e antes de outra no Natal ortodoxo, a 6 e 7 de janeiro.",
+   "context": "As negociações de novembro em Abu Dhabi resultaram num amplo acordo de troca de prisioneiros, mas as partes continuam divididas sobre os territórios ocupados e as garantias de segurança. Kiev e Washington querem os europeus à mesa, o que Moscovo considera desnecessário.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/30/moscovo-admite-nova-ronda-de-negociacoes-sobre-a-ucrania-em-janeiro/"
+    },
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/30/russia-confirma-nova-troca-de-mais-700-prisioneiros-de-guerra-com-kiev/"
     }
    ]
   }
