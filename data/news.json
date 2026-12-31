@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "updated_at": "2026-12-31T06:12:19+00:00",
+ "updated_at": "2026-12-31T19:09:16+00:00",
  "items": [
   {
    "id": "n-20261231-costa-conselho",
@@ -97,6 +97,44 @@
     {
      "name": "Observador / Lusa",
      "url": "https://observador.pt/2026/12/31/morreu-ativista-irlandesa-pelos-direitos-das-pessoas-adotadas-que-inspirou-filme-philomena/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261231-guterres",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Guterres deixa hoje a liderança da ONU, sem sucessor escolhido",
+   "summary": "O Conselho de Segurança não chegou a acordo e a diplomata guianense Catherine Pollard fica como secretária-geral interina durante dois meses.",
+   "body": "Termina esta quinta-feira o segundo mandato de António Guterres, o único português a liderar as Nações Unidas, que tomou posse a 1 de janeiro de 2017, segundo a Lusa no Observador. Os seus dez anos ficaram marcados pela pandemia, pela invasão russa da Ucrânia, pela guerra em Gaza, pela crise climática e por uma crise de liquidez da organização. Numa entrevista à Lusa, afastou um regresso à vida pública em Portugal e disse que quer voltar a Lisboa e a uma vida normal com a família.",
+   "context": "Nos últimos dias de mandato, Guterres condenou o ataque dos EUA a Havana como violação do direito internacional, e o Conselho de Segurança reuniu-se de urgência sem tomar medidas. Montenegro e o Presidente Seguro elogiaram hoje o seu legado à frente da ONU.",
+   "sources": [
+    {
+     "name": "Observador (Lusa)",
+     "url": "https://observador.pt/2026/12/31/antonio-guterres-encerra-esta-quinta-feira-decada-no-comando-das-nacoes-unidas/"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/31/seguro-agradece-a-guterres-e-elogia-empenho-em-revitalizar-e-fortalecer-as-nacoes-unidas/"
+    }
+   ]
+  },
+  {
+   "id": "n-20261231-isp-reacoes",
+   "tema": "política nacional",
+   "edicao": "tarde",
+   "title": "PSD nega subida dos impostos sobre combustíveis em 2027 e acusa o PS de alarmismo",
+   "summary": "A subida do ISP por um só dia gerou críticas do PS e do Chega, que exige explicações ao Governo.",
+   "body": "O porta-voz do PSD, Sebastião Bugalho, disse que repor os contadores do desconto era necessário para o manter em 2027 e que isso não é um aumento de impostos, garantindo que os preços vão descer na próxima semana, segundo o Observador. O PS fala num truque para evitar que o Parlamento aprove subidas em 2027, e o Chega exigiu explicações, lembrando que a gasolina pode subir até 17,8 cêntimos por litro e o gasóleo até 11 cêntimos durante o dia de hoje. A associação de revendedores Anarec avisa que o setor pode perder milhões e pediu esclarecimentos urgentes.",
+   "context": "Uma portaria sobe hoje o ISP para o máximo legal e volta a baixá-lo a 1 de janeiro, depois de o Parlamento ter fixado a taxa deste dia como teto para o novo ano. Bugalho atribui a necessidade da portaria à aliança entre PS e Chega no Parlamento.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/31/psd-rejeita-aumento-de-impostos-nos-combustiveis-em-2027-e-acusa-socialistas-de-alarmismo-a-credibilidade-do-ps-sofrera-outra-machadada/"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/"
     }
    ]
   }
