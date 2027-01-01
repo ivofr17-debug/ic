@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "updated_at": "2027-01-01T06:12:50+00:00",
+ "updated_at": "2027-01-01T19:09:41+00:00",
  "items": [
   {
    "id": "n-20270101-damasio",
@@ -97,6 +97,36 @@
     {
      "name": "ECO / Lusa",
      "url": "https://eco.sapo.pt/2026/12/31/trump-promulga-proibicao-de-carros-chineses-nos-eua-por-pelo-menos-15-anos/"
+    }
+   ]
+  },
+  {
+   "id": "n-20270101-montenegro-2027",
+   "tema": "política nacional",
+   "edicao": "tarde",
+   "title": "Montenegro deseja um 2027 sem eleições e admite excedente acima do previsto",
+   "summary": "Numa entrevista ao Jornal de Notícias, o primeiro-ministro apontou a saúde e a habitação como os grandes desafios do ano.",
+   "body": "Luís Montenegro disse que 2027 será o primeiro ano de que se lembra sem eleições e que só conta com voltar às urnas em 2029, segundo o Observador. Prevê um resultado excecional nas contas públicas de 2026, com um excedente que pode superar as previsões, e um crescimento de pelo menos 2,3%. Não se comprometeu com novos apoios aos rendimentos no fim do ano, dizendo que dependem da execução orçamental.",
+   "context": "As próximas legislativas estão previstas para 2029, depois de um ciclo com várias eleições seguidas, incluindo as presidenciais de 2026. O Governo entra no ano com polémicas recentes, como a subida do imposto sobre os combustíveis por um só dia.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2027/01/01/montenegro-deseja-2027-sem-eleicoes-e-admite-que-excedente-de-2026-pode-superar-as-previsoes/"
+    }
+   ]
+  },
+  {
+   "id": "n-20270101-gaza",
+   "tema": "internacional",
+   "edicao": "tarde",
+   "title": "Ataques israelitas matam pelo menos 14 pessoas em Gaza na passagem de ano",
+   "summary": "Entre os mortos estão duas crianças e sete familiares de um correspondente da Al Jazeera, apesar do cessar-fogo assinado em outubro de 2025.",
+   "body": "Um bombardeamento de artilharia no bairro de Tuffah, na Cidade de Gaza, pouco antes da meia-noite, matou sete pessoas da mesma família, e um ataque de drone contra um carro em Nuseirat fez mais três mortos na manhã de sexta-feira, segundo a Al Jazeera. Houve ainda mortos a tiro em Jabalia e num abrigo numa escola. Em Israel, o ministro da Defesa disse que, depois de 15 de abril, o país terá mão livre se o Hamas não for desarmado pela força internacional de estabilização.",
+   "context": "O cessar-fogo de outubro de 2025 previa a retirada israelita de posições em Gaza e o início do desarmamento do Hamas, mas desde então morreram mais de 1800 palestinianos, segundo a Al Jazeera. O Ministério da Saúde de Gaza contabiliza 75 mil mortos desde o início da guerra.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
     }
    ]
   }
