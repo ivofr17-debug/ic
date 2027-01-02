@@ -1,132 +1,110 @@
 {
- "date": "2027-01-01",
- "updated_at": "2027-01-01T19:09:41+00:00",
+ "date": "2027-01-02",
+ "updated_at": "2027-01-02T06:12:34+00:00",
  "items": [
   {
-   "id": "n-20270101-damasio",
-   "tema": "ciência e cultura",
-   "edicao": "manhã",
-   "title": "Morreu António Damásio, o neurocientista português que mostrou que não há razão sem emoção",
-   "summary": "Formado em Medicina em Lisboa e investigador nos EUA, o autor de \"O Erro de Descartes\" morreu aos 82 anos; Marcelo chamou-lhe um dos maiores cientistas portugueses contemporâneos.",
-   "body": "António Damásio morreu na quinta-feira, aos 82 anos. Licenciou-se e doutorou-se em Medicina na Faculdade de Lisboa e partiu depois para os EUA, onde investigou neurologia do comportamento com Norman Geschwind, no Aphasia Research Center de Boston. Foi professor de neurologia na Universidade do Iowa e, mais tarde, passou para o Brain and Creativity Institute da Universidade da Califórnia do Sul.\n\nO seu livro mais conhecido, \"O Erro de Descartes\" (1994), contestou a ideia do \"penso, logo existo\" e defendeu que emoção e razão não se separam no cérebro humano. Escreveu também \"O Sentimento de Si\" e \"Ao Encontro de Espinosa\". Recebeu, entre outros, o Prémio Pessoa (1992), o Prémio Príncipe das Astúrias de Investigação Científica e Técnica (2005) e a Medalha Internacional Freud (2017), e foi membro do Conselho de Estado.",
-   "context": "A ideia central de Damásio é que as emoções não são um obstáculo à razão, mas uma parte indispensável da forma como pensamos e decidimos. Para um estudante de Medicina, a sua obra é uma das pontes mais conhecidas entre a neurologia clínica e as grandes perguntas sobre a mente.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/31/morreu-antonio-damasio-o-neurocientista-que-revolucionou-o-estudo-das-emocoes/"
-    },
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/especiais/antonio-damasio-1944-2026-como-um-dos-maiores-neurocientistas-do-mundo-revolucionou-o-nosso-olhar-sobre-a-mente/"
-    }
-   ]
-  },
-  {
-   "id": "n-20270101-isp-reacoes",
-   "tema": "nacional",
-   "edicao": "manhã",
-   "title": "Subida do imposto sobre os combustíveis por um dia: Governo fala em flexibilidade, oposição em truque",
-   "summary": "As Finanças dizem que a manobra serve para manter margem em 2027; PS e Chega acusam o Executivo, e alguns postos subiram mesmo os preços a 31 de dezembro.",
-   "body": "O Ministério das Finanças justificou a subida do ISP apenas a 31 de dezembro com a necessidade de preservar flexibilidade em 2027, depois de o Parlamento, por proposta do PS com o voto do Chega, ter congelado o imposto no valor em vigor nesse dia. O Governo argumentou que, como o imposto só é cobrado quando o combustível sai para venda e os preços mudam às segundas-feiras, os consumidores não deviam sentir a subida. Ainda assim, algumas petrolíferas aumentaram os preços nesse dia.\n\nO PS acusou o Governo de fazer um truque e de deslealdade institucional, e o Chega exigiu explicações, estimando subidas de até 17,8 cêntimos na gasolina e 11 no gasóleo. O PSD acusou o PS de alarmismo e negou que o Governo queira subir o imposto em 2027. A associação de revendedores Anarec alertou para prejuízos de milhões de euros.",
-   "context": "O ISP é um imposto fixo por litro sobre os combustíveis, a que se soma o IVA. Em 2026 o Governo criou um mecanismo que devolve através do ISP o IVA extra cobrado quando os preços sobem, e diz precisar de margem para o manter neutro em 2027.",
-   "sources": [
-    {
-     "name": "Observador",
-     "url": "https://observador.pt/2026/12/31/sobe-e-desce-do-imposto-petrolifero-foi-para-manter-flexibilidade-em-2027-governo-diz-que-sem-introducao-ao-consumo-precos-nao-sobem/"
-    },
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/31/chega-exige-ao-governo-que-explique-decisao-de-aumentar-isp-por-um-unico-dia/"
-    }
-   ]
-  },
-  {
-   "id": "n-20270101-cuba-dissidentes",
+   "id": "n-20270102-irao-ataques",
    "tema": "internacional",
    "edicao": "manhã",
-   "title": "Cuba prende dissidentes depois dos ataques dos EUA; ONU preocupada com desaparecimento de opositor",
-   "summary": "Manuel Cuesta Morúa foi detido em casa horas após os bombardeamentos e o seu paradeiro é desconhecido; pelo menos sete ativistas e religiosos foram presos.",
-   "body": "O regime cubano apertou a repressão depois dos ataques norte-americanos a Havana. Manuel Cuesta Morúa, que lidera o Conselho para a Transição Democrática em Cuba, foi detido em casa e o seu paradeiro continua desconhecido. David Espinosa, ligado a um grupo cristão da oposição, também foi preso, mas já foi libertado, segundo a AP. Ao todo, pelo menos sete ativistas e figuras religiosas foram detidos.\n\nO Comité da ONU sobre Desaparecimentos Forçados classificou o caso de Cuesta Morúa como de preocupação máxima e criticou a falta de informação sobre a sua situação.",
-   "context": "Segundo a AP, o Governo cubano considera-se em estado de guerra e teme que grupos da oposição se mobilizem se Washington abrir a porta a uma mudança de regime, possibilidade que os EUA não excluem. Os ataques de 28 de dezembro atingiram uma instalação militar e um estaleiro naval no porto de Havana.",
+   "title": "EUA e Israel voltam a atacar o Irão em várias cidades; Teerão responde com mísseis",
+   "summary": "A nova ofensiva começou na noite de 1 de janeiro e terá tentado atingir o Líder Supremo; Trump diz que tinha o dever de agir e os democratas querem travar a guerra.",
+   "body": "Os EUA e Israel lançaram na noite de sexta-feira uma nova operação conjunta contra o Irão, com mísseis, aviões e drones. Houve explosões em Teerão, Mashhad, Qom, Karaj e outras cidades, e a imprensa iraniana diz que morreu Saeed Jalili, conselheiro do Líder Supremo, com a mulher e o filho; segundo a Axios, citada pela Al Jazeera, Israel tentou matar Mojtaba Khamenei em Mashhad. O Irão disparou mísseis contra Israel e a Guarda Revolucionária diz ter atingido alvos norte-americanos e israelitas em vários países da região.\n\nTrump justificou o ataque com décadas de ações iranianas contra os EUA e com o programa nuclear, e avisou que, se o Irão atacar infraestruturas energéticas da região, as suas serão destruídas. O primeiro-ministro israelita, Gadi Eisenkot, disse que a operação pode ser longa. Os líderes democratas no Congresso, Hakeem Jeffries e Chuck Schumer, exigiram o fim imediato da guerra.",
+   "context": "A guerra entre os EUA e Israel, de um lado, e o Irão, do outro, começou a 28 de fevereiro de 2026 e já matou milhares de pessoas, incluindo o anterior Líder Supremo, Ali Khamenei. O novo ataque acontece dois dias antes de tomar posse o novo Congresso, em que os democratas têm maioria nas duas câmaras e podem tentar limitar os poderes de guerra do Presidente.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2026/12/31/novo-clima-de-repressao-cuba-aperta-a-malha-apos-ataques-dos-eua-e-prende-dissidentes/"
+     "url": "https://observador.pt/2027/01/02/trump-ataca-irao-como-raramente-se-viu-na-era-militar-moderna-tinha-o-dever-absoluto-de-agir-justifica-presidente-dos-eua/"
+    },
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2027/01/02/eisenkot-diz-que-irao-estava-a-acelerar-capacidades-nucleares-e-que-operacao-militar-pode-ser-longa/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
     }
    ]
   },
   {
-   "id": "n-20270101-prestacao-casa",
-   "tema": "economia",
+   "id": "n-20270102-seguro-ano-novo",
+   "tema": "nacional",
    "edicao": "manhã",
-   "title": "Prestação da casa sobe até 90 euros em janeiro, com a Euribor no máximo de mais de dois anos",
-   "summary": "Num empréstimo de 150 mil euros a 30 anos, a subida vai de 20 euros, para quem está indexado à Euribor a três meses, a 91 euros, para quem está à de 12 meses.",
-   "body": "Segundo as contas do ECO para um crédito de 150 mil euros a 30 anos com spread de 1%, quem tem a prestação indexada à Euribor a três meses passa a pagar mais 20,2 euros, acima de 705 euros. Na Euribor a seis meses, a prestação sobe 46,4 euros, para cerca de 728, e na de 12 meses aumenta 91,2 euros, para 745,37 euros.\n\nAs taxas Euribor estão no valor mais alto em mais de dois anos, porque o BCE já subiu os juros três vezes desde o verão para travar a inflação provocada pelo choque do petróleo. Não se espera mexida na reunião de 4 de fevereiro, mas há quem preveja nova subida em março.",
-   "context": "A Euribor é a taxa a que os bancos da zona euro emprestam dinheiro entre si e acompanha as decisões do BCE. Nos créditos à habitação com taxa variável, a prestação é revista periodicamente, a cada três, seis ou 12 meses, conforme o prazo da Euribor escolhido.",
+   "title": "Seguro promete estabilidade mas exige compromissos duradouros na saúde e na habitação",
+   "summary": "Na primeira mensagem de Ano Novo como Presidente, António José Seguro fez um retrato crítico do país e marcou para 9 de janeiro uma conferência nacional sobre saúde.",
+   "body": "O Presidente da República reafirmou o compromisso com a estabilidade política, no mesmo dia em que o primeiro-ministro, Luís Montenegro, disse desejar que não haja eleições antes de 2029. Seguro avisou, porém, que não quer acordos a qualquer preço nem compromissos que fiquem no papel, e pediu ao Governo, aos partidos, às autarquias e às empresas metas concretas e resultados que se possam medir.\n\nSobre as urgências, disse que a espera dura há demasiados anos e que o país não pode continuar assim. Chamou a pobreza uma chaga social, considerou inaceitável trabalhar e continuar pobre, e anunciou que a próxima Presidência Aberta será dedicada à criação de riqueza.",
+   "context": "O Presidente não governa nem legisla, mas pode usar a sua influência para juntar partidos e parceiros em torno de objetivos comuns. A conferência de 9 de janeiro vai discutir um Pacto Estratégico para a Saúde 2030, coordenado pelo antigo ministro Adalberto Campos Fernandes, que Belém quer fechar até 8 de março.",
    "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2027/01/01/seguro-garante-estabilidade-mas-faz-retrato-critico-do-pais-e-exige-compromissos-duradouros/"
+    },
     {
      "name": "ECO",
-     "url": "https://eco.sapo.pt/2026/12/31/novo-ano-arranca-com-subida-da-prestacao-da-casa-ate-90-euros/"
+     "url": "https://eco.sapo.pt/2027/01/01/urgencias-nao-podemos-continuar-assim-avisa-seguro/"
     }
    ]
   },
   {
-   "id": "n-20270101-anestesistas-sao-jose",
-   "tema": "saúde",
+   "id": "n-20270102-taxa-carbono",
+   "tema": "economia",
    "edicao": "manhã",
-   "title": "Sindicato alerta para falta grave de anestesistas em São José, na Alfredo da Costa e na Estefânia",
-   "summary": "O SIM diz que as equipas têm trabalhado abaixo dos mínimos de segurança e que em janeiro ficará por preencher quase metade dos turnos noturnos.",
-   "body": "O Sindicato Independente dos Médicos (SIM) afirma que as equipas de anestesiologia do Hospital de São José, da Maternidade Alfredo da Costa e do Hospital Dona Estefânia estão há vários dias abaixo dos mínimos de segurança. Para assegurar os oito postos permanentes nos três hospitais são precisos 56 períodos de 24 horas por semana, mas a partir de janeiro só 29 especialistas do quadro farão noites, deixando 27 desses períodos por cobrir. Na Estefânia, há noites com apenas um anestesista, e por vezes nenhum presente.\n\nDesde 2022 saíram 53 anestesistas da unidade local de saúde, 14 logo após terminarem a especialidade. O sindicato exige à administração e ao Ministério da Saúde medidas para contratar e reter profissionais.",
-   "context": "O anestesiologista não serve só para os blocos operatórios: é essencial nas urgências, nos partos (por exemplo nas epidurais e cesarianas) e na reanimação de doentes graves. Um despacho de 29 de dezembro prevê dez vagas desta especialidade para esta unidade.",
-   "sources": [
-    {
-     "name": "Observador / Lusa",
-     "url": "https://observador.pt/2026/12/31/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-em-sao-jose/"
-    }
-   ]
-  },
-  {
-   "id": "n-20270101-eua-carros-chineses",
-   "tema": "mundo",
-   "edicao": "manhã",
-   "title": "Trump assina lei que proíbe carros ligados à China nos EUA durante pelo menos 15 anos",
-   "summary": "A Lei de Segurança dos Veículos Conectados impede importar, fabricar e vender carros e certas tecnologias ligados à China, Rússia, Irão e Coreia do Norte; Pequim promete defender-se.",
-   "body": "Donald Trump assinou a Lei de Segurança dos Veículos Conectados, aprovada pelo Congresso em dezembro com apoio dos dois partidos. A lei proíbe durante pelo menos 15 anos a importação, o fabrico e a venda de veículos ligados à China, Rússia, Irão ou Coreia do Norte, bem como certos componentes de software e hardware automóvel desses países.\n\nA medida foi apoiada pela Ford, GM, Honda e Toyota e por sindicatos, mas críticos avisam que pode manter os preços dos carros elevados. A porta-voz da diplomacia chinesa, Mao Ning, acusou os EUA de esticarem o conceito de segurança nacional e de usarem o comércio como arma.",
-   "context": "Os carros modernos estão ligados à internet e recolhem dados de localização, câmaras e sensores, o que os torna, segundo Washington, um risco de segurança se o software vier de países rivais. A lei surge dias depois de Trump deixar entrar em vigor, sem a assinar, outra lei que restringe a venda de chips avançados à China, numa altura em que os dois países mantêm uma trégua comercial até julho.",
+   "title": "Taxa de carbono sobre os combustíveis sobe cerca de 12% em 2027",
+   "summary": "A taxa passa de 70,04 para 78,29 euros por tonelada de CO2, numa atualização automática que se soma à discussão sobre o imposto petrolífero.",
+   "body": "Desde 1 de janeiro, a taxa de carbono cobrada sobre os combustíveis, por cima do ISP, subiu de 70,0405 para 78,2859 euros por tonelada de CO2, um aumento de cerca de 12%. No ano anterior tinha subido menos de 4%. A taxa aplica-se, entre outros, à gasolina, ao gasóleo, ao GPL, ao gás natural usado como combustível e ao carvão.\n\nAo mesmo tempo, o Orçamento do Estado para 2027 limita as taxas máximas do ISP aos valores de 31 de dezembro, o que dá ao Governo um teto de cerca de 59 cêntimos por litro na gasolina e 40 no gasóleo para este ano.",
+   "context": "A taxa de carbono é atualizada todos os anos pela Autoridade Tributária com base no preço médio das licenças de emissão de CO2 leiloadas no mercado europeu. Em 2022 o Governo do PS congelou-a para travar a inflação, e o aumento só foi retomado de forma gradual a partir de 2023.",
    "sources": [
     {
      "name": "ECO / Lusa",
-     "url": "https://eco.sapo.pt/2026/12/31/trump-promulga-proibicao-de-carros-chineses-nos-eua-por-pelo-menos-15-anos/"
+     "url": "https://eco.sapo.pt/2027/01/01/taxa-de-carbono-sobre-combustiveis-sobe-12/"
     }
    ]
   },
   {
-   "id": "n-20270101-montenegro-2027",
-   "tema": "política nacional",
-   "edicao": "tarde",
-   "title": "Montenegro deseja um 2027 sem eleições e admite excedente acima do previsto",
-   "summary": "Numa entrevista ao Jornal de Notícias, o primeiro-ministro apontou a saúde e a habitação como os grandes desafios do ano.",
-   "body": "Luís Montenegro disse que 2027 será o primeiro ano de que se lembra sem eleições e que só conta com voltar às urnas em 2029, segundo o Observador. Prevê um resultado excecional nas contas públicas de 2026, com um excedente que pode superar as previsões, e um crescimento de pelo menos 2,3%. Não se comprometeu com novos apoios aos rendimentos no fim do ano, dizendo que dependem da execução orçamental.",
-   "context": "As próximas legislativas estão previstas para 2029, depois de um ciclo com várias eleições seguidas, incluindo as presidenciais de 2026. O Governo entra no ano com polémicas recentes, como a subida do imposto sobre os combustíveis por um só dia.",
+   "id": "n-20270102-tabaco-reino-unido",
+   "tema": "saúde",
+   "edicao": "manhã",
+   "title": "Reino Unido proíbe a venda de tabaco a quem nasceu a partir de 2009",
+   "summary": "A lei que quer criar a primeira geração sem fumadores entrou em vigor a 1 de janeiro e prevê multas até 2500 libras para quem vender.",
+   "body": "Desde sexta-feira, é proibido em todo o Reino Unido vender cigarros e outros produtos de tabaco, em lojas ou online, a pessoas nascidas em ou depois de 1 de janeiro de 2009. Como a data de corte fica fixa, a idade mínima para comprar tabaco sobe todos os anos e estas pessoas nunca o poderão comprar legalmente. Quem violar a lei arrisca multas até 2500 libras, cerca de 3000 euros.\n\nO diretor-geral de saúde, Chris Whitty, lembrou que fumar está ligado a vários cancros, doença cardíaca, AVC, doença pulmonar, demência e complicações na gravidez. A ministra da Saúde, Yvette Cooper, diz que a medida tem amplo apoio e foi apoiada por todos os partidos.",
+   "context": "O tabaco é a principal causa evitável de doença e morte prematura em muitos países, e quase todos os fumadores começam na adolescência. Por isso, a ideia de uma proibição por geração é impedir que os jovens comecem, em vez de tentar que os adultos deixem.",
    "sources": [
     {
      "name": "Observador",
-     "url": "https://observador.pt/2027/01/01/montenegro-deseja-2027-sem-eleicoes-e-admite-que-excedente-de-2026-pode-superar-as-previsoes/"
+     "url": "https://observador.pt/2027/01/01/venda-de-tabaco-a-pessoas-que-nasceram-apos-2008-e-agora-proibida-no-reino-unido/"
     }
    ]
   },
   {
-   "id": "n-20270101-gaza",
-   "tema": "internacional",
-   "edicao": "tarde",
-   "title": "Ataques israelitas matam pelo menos 14 pessoas em Gaza na passagem de ano",
-   "summary": "Entre os mortos estão duas crianças e sete familiares de um correspondente da Al Jazeera, apesar do cessar-fogo assinado em outubro de 2025.",
-   "body": "Um bombardeamento de artilharia no bairro de Tuffah, na Cidade de Gaza, pouco antes da meia-noite, matou sete pessoas da mesma família, e um ataque de drone contra um carro em Nuseirat fez mais três mortos na manhã de sexta-feira, segundo a Al Jazeera. Houve ainda mortos a tiro em Jabalia e num abrigo numa escola. Em Israel, o ministro da Defesa disse que, depois de 15 de abril, o país terá mão livre se o Hamas não for desarmado pela força internacional de estabilização.",
-   "context": "O cessar-fogo de outubro de 2025 previa a retirada israelita de posições em Gaza e o início do desarmamento do Hamas, mas desde então morreram mais de 1800 palestinianos, segundo a Al Jazeera. O Ministério da Saúde de Gaza contabiliza 75 mil mortos desde o início da guerra.",
+   "id": "n-20270102-tempestade-eric",
+   "tema": "ambiente",
+   "edicao": "manhã",
+   "title": "Tempestade Eric deixa mais de 550 mil casas sem luz em França",
+   "summary": "Vento forte, chuva e neve atingiram o país a 1 de janeiro; a Gironde e as Landes estiveram em alerta vermelho e houve pelo menos três feridos.",
+   "body": "A tempestade Eric trouxe rajadas acima de 100 km/h, chuva intensa e neve a grande parte de França na sexta-feira. Segundo o primeiro-ministro, Sébastien Lecornu, mais de 550 mil casas ficaram sem eletricidade, sobretudo no leste, norte e noroeste. Na Gironde, onde cerca de 40 estradas foram inundadas ou cortadas, as autoridades classificaram a chuva, o vento e as inundações costeiras como sem precedentes.\n\nHá pelo menos três feridos, dois em estado grave, e nenhuma morte registada. A circulação de comboios teve cancelamentos e limites de velocidade em todo o país, e os condutores foram aconselhados a evitar a estrada até domingo.",
+   "context": "A Gironde e as Landes ficam na costa atlântica do sudoeste de França, a primeira zona exposta às tempestades que chegam do oceano. No sistema francês de alertas, o vermelho é o nível mais alto, acima do laranja que cobriu outras 25 zonas.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children"
+     "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power"
+    }
+   ]
+  },
+  {
+   "id": "n-20270102-louie-perez",
+   "tema": "ciência e cultura",
+   "edicao": "manhã",
+   "title": "Morreu Louie Pérez, cofundador dos Los Lobos e autor de muitas das suas canções",
+   "summary": "O músico norte-americano tinha 73 anos; a banda ficou mundialmente conhecida com a versão de \"La Bamba\" feita para um filme sobre Ritchie Valens.",
+   "body": "Louie Pérez, cofundador e principal compositor dos Los Lobos, ao lado de David Hidalgo, morreu aos 73 anos, vítima de um AVC, meses depois de ter sofrido um enfarte. Tocava percussão e também cantava e tocava guitarra. A morte foi anunciada pela banda, que o descreveu como um irmão ao longo de mais de cinco décadas.\n\nOs Los Lobos, ativos desde 1973, ganharam quatro Grammys, o mais recente em 2022 com \"Native Sons\". A sua versão de \"La Bamba\", canção de Ritchie Valens do final dos anos 50, acabou por ultrapassar o original em popularidade.",
+   "context": "Numa entrevista ao Guardian em 2021, Pérez contou que o sucesso de \"La Bamba\" chegou a provocar na banda uma espécie de crise de identidade.",
+   "sources": [
+    {
+     "name": "Observador",
+     "url": "https://observador.pt/2027/01/01/morreu-o-cantor-louie-perez-cofundador-dos-los-lobos-que-popularizaram-la-bamba-tinha-73-anos/"
     }
    ]
   }
